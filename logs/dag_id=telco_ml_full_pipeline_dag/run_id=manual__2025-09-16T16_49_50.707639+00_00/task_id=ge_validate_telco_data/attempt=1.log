@@ -1,0 +1,213 @@
+[2025-09-16T22:36:17.095+0545] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-09-16T22:36:17.110+0545] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: telco_ml_full_pipeline_dag.ge_validate_telco_data manual__2025-09-16T16:49:50.707639+00:00 [queued]>
+[2025-09-16T22:36:17.118+0545] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: telco_ml_full_pipeline_dag.ge_validate_telco_data manual__2025-09-16T16:49:50.707639+00:00 [queued]>
+[2025-09-16T22:36:17.119+0545] {taskinstance.py:2867} INFO - Starting attempt 1 of 2
+[2025-09-16T22:36:17.158+0545] {taskinstance.py:2890} INFO - Executing <Task(PythonOperator): ge_validate_telco_data> on 2025-09-16 16:49:50.707639+00:00
+[2025-09-16T22:36:17.169+0545] {standard_task_runner.py:72} INFO - Started process 72750 to run task
+[2025-09-16T22:36:17.172+0545] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'telco_ml_full_pipeline_dag', 'ge_validate_telco_data', 'manual__2025-09-16T16:49:50.707639+00:00', '--job-id', '241', '--raw', '--subdir', 'DAGS_FOLDER/telco.py', '--cfg-path', '/tmp/tmpvrnfmqns']
+[2025-09-16T22:36:17.173+0545] {standard_task_runner.py:105} INFO - Job 241: Subtask ge_validate_telco_data
+[2025-09-16T22:36:17.237+0545] {task_command.py:467} INFO - Running <TaskInstance: telco_ml_full_pipeline_dag.ge_validate_telco_data manual__2025-09-16T16:49:50.707639+00:00 [running]> on host kali-MacBookPro12-1
+[2025-09-16T22:36:17.335+0545] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_EMAIL='dipesh_24152362@sunway.edu.np' AIRFLOW_CTX_DAG_OWNER='dipesh' AIRFLOW_CTX_DAG_ID='telco_ml_full_pipeline_dag' AIRFLOW_CTX_TASK_ID='ge_validate_telco_data' AIRFLOW_CTX_EXECUTION_DATE='2025-09-16T16:49:50.707639+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-09-16T16:49:50.707639+00:00'
+[2025-09-16T22:36:17.336+0545] {logging_mixin.py:190} INFO - Task instance is in running state
+[2025-09-16T22:36:17.336+0545] {logging_mixin.py:190} INFO -  Previous state of the Task instance: queued
+[2025-09-16T22:36:17.337+0545] {logging_mixin.py:190} INFO - Current task name:ge_validate_telco_data state:running start_date:2025-09-16 16:51:17.110728+00:00
+[2025-09-16T22:36:17.337+0545] {logging_mixin.py:190} INFO - Dag name:telco_ml_full_pipeline_dag and current dag run status:running
+[2025-09-16T22:36:17.337+0545] {taskinstance.py:732} INFO - ::endgroup::
+[2025-09-16T22:36:17.370+0545] {taskinstance.py:3313} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/pandas/core/indexes/base.py", line 3653, in get_loc
+    return self._engine.get_loc(casted_key)
+  File "pandas/_libs/index.pyx", line 147, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 176, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7080, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7088, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'TotalCharges'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 768, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 734, in _execute_callable
+    return ExecutionCallableRunner(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/baseoperator.py", line 424, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/operators/python.py", line 238, in execute
+    return_value = self.execute_callable()
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/operators/python.py", line 256, in execute_callable
+    return runner.run(*self.op_args, **self.op_kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+  File "/home/kali/airflow/dags/telco.py", line 268, in ge_validation_telco
+    df["TotalCharges"] = pd.to_numeric(df["TotalCharges"], errors="coerce")
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/pandas/core/frame.py", line 3761, in __getitem__
+    indexer = self.columns.get_loc(key)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/pandas/core/indexes/base.py", line 3655, in get_loc
+    raise KeyError(key) from err
+KeyError: 'TotalCharges'
+[2025-09-16T22:36:17.380+0545] {logging_mixin.py:190} INFO - Task instance in failure state
+[2025-09-16T22:36:17.380+0545] {logging_mixin.py:190} INFO - Task start:2025-09-16 16:51:17.110728+00:00 end:2025-09-16 16:51:17.380107+00:00 duration:0.269379
+[2025-09-16T22:36:17.381+0545] {logging_mixin.py:190} INFO - Task:<Task(PythonOperator): ge_validate_telco_data> dag:<DAG: telco_ml_full_pipeline_dag> dagrun:<DagRun telco_ml_full_pipeline_dag @ 2025-09-16 16:49:50.707639+00:00: manual__2025-09-16T16:49:50.707639+00:00, state:running, queued_at: 2025-09-16 16:49:50.722103+00:00. externally triggered: True>
+[2025-09-16T22:36:17.381+0545] {logging_mixin.py:190} INFO - Failure caused by 'TotalCharges'
+[2025-09-16T22:36:17.381+0545] {taskinstance.py:1226} INFO - Marking task as UP_FOR_RETRY. dag_id=telco_ml_full_pipeline_dag, task_id=ge_validate_telco_data, run_id=manual__2025-09-16T16:49:50.707639+00:00, execution_date=20250916T164950, start_date=20250916T165117, end_date=20250916T165117
+[2025-09-16T22:36:17.398+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/email.py:155 RemovedInAirflow3Warning: Fetching SMTP credentials from configuration variables will be deprecated in a future release. Please set credentials using a connection instead.
+[2025-09-16T22:36:17.398+0545] {configuration.py:1074} WARNING - section/key [smtp/smtp_user] not found in config
+[2025-09-16T22:36:17.398+0545] {email.py:272} INFO - Email alerting: attempt 1
+[2025-09-16T22:36:17.401+0545] {configuration.py:1074} WARNING - section/key [smtp/smtp_user] not found in config
+[2025-09-16T22:36:17.402+0545] {email.py:272} INFO - Email alerting: attempt 1
+[2025-09-16T22:36:17.402+0545] {taskinstance.py:1235} ERROR - Failed to send email to: ['dipesh_24152362@sunway.edu.np']
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/pandas/core/indexes/base.py", line 3653, in get_loc
+    return self._engine.get_loc(casted_key)
+  File "pandas/_libs/index.pyx", line 147, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 176, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7080, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7088, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'TotalCharges'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 274, in _run_raw_task
+    TaskInstance._execute_task_with_callbacks(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 3161, in _execute_task_with_callbacks
+    result = self._execute_task(context, task_orig)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 3185, in _execute_task
+    return _execute_task(self, context, task_orig)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 768, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 734, in _execute_callable
+    return ExecutionCallableRunner(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/baseoperator.py", line 424, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/operators/python.py", line 238, in execute
+    return_value = self.execute_callable()
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/operators/python.py", line 256, in execute_callable
+    return runner.run(*self.op_args, **self.op_kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+  File "/home/kali/airflow/dags/telco.py", line 268, in ge_validation_telco
+    df["TotalCharges"] = pd.to_numeric(df["TotalCharges"], errors="coerce")
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/pandas/core/frame.py", line 3761, in __getitem__
+    indexer = self.columns.get_loc(key)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/pandas/core/indexes/base.py", line 3655, in get_loc
+    raise KeyError(key) from err
+KeyError: 'TotalCharges'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 1443, in _email_alert
+    send_email(task.email, subject, html_content)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/email.py", line 80, in send_email
+    return backend(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/email.py", line 155, in send_email_smtp
+    send_mime_email(e_from=mail_from, e_to=recipients, mime_msg=msg, conn_id=conn_id, dryrun=dryrun)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/email.py", line 274, in send_mime_email
+    smtp_conn = _get_smtp_connection(smtp_host, smtp_port, smtp_timeout, smtp_ssl)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/email.py", line 318, in _get_smtp_connection
+    return smtplib.SMTP(host=host, port=port, timeout=timeout)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/smtplib.py", line 339, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/smtplib.py", line 310, in _get_socket
+    return socket.create_connection((host, port), timeout,
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/socket.py", line 820, in create_connection
+    raise err
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/socket.py", line 808, in create_connection
+    sock.connect(sa)
+ConnectionRefusedError: [Errno 111] Connection refused
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 1233, in _handle_failure
+    task_instance.email_alert(error, failure_context["task"])
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 3611, in email_alert
+    _email_alert(task_instance=self, exception=exception, task=task)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 1445, in _email_alert
+    send_email(task.email, subject, html_content_err)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/email.py", line 80, in send_email
+    return backend(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/email.py", line 155, in send_email_smtp
+    send_mime_email(e_from=mail_from, e_to=recipients, mime_msg=msg, conn_id=conn_id, dryrun=dryrun)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/email.py", line 274, in send_mime_email
+    smtp_conn = _get_smtp_connection(smtp_host, smtp_port, smtp_timeout, smtp_ssl)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/email.py", line 318, in _get_smtp_connection
+    return smtplib.SMTP(host=host, port=port, timeout=timeout)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/smtplib.py", line 339, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/smtplib.py", line 310, in _get_socket
+    return socket.create_connection((host, port), timeout,
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/socket.py", line 820, in create_connection
+    raise err
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/socket.py", line 808, in create_connection
+    sock.connect(sa)
+ConnectionRefusedError: [Errno 111] Connection refused
+[2025-09-16T22:36:17.438+0545] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2025-09-16T22:36:17.438+0545] {standard_task_runner.py:124} ERROR - Failed to execute job 241 for task ge_validate_telco_data ('TotalCharges'; 72750)
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/pandas/core/indexes/base.py", line 3653, in get_loc
+    return self._engine.get_loc(casted_key)
+  File "pandas/_libs/index.pyx", line 147, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 176, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7080, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7088, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'TotalCharges'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/task/task_runner/standard_task_runner.py", line 117, in _start_by_fork
+    ret = args.func(args, dag=self.dag)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/cli/cli_config.py", line 49, in command
+    return func(*args, **kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/cli.py", line 116, in wrapper
+    return f(*args, **kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/cli/commands/task_command.py", line 483, in task_run
+    task_return_code = _run_task_by_selected_method(args, _dag, ti)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/cli/commands/task_command.py", line 256, in _run_task_by_selected_method
+    return _run_raw_task(args, ti)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/cli/commands/task_command.py", line 341, in _run_raw_task
+    return ti._run_raw_task(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/session.py", line 97, in wrapper
+    return func(*args, session=session, **kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 3006, in _run_raw_task
+    return _run_raw_task(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 274, in _run_raw_task
+    TaskInstance._execute_task_with_callbacks(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 3161, in _execute_task_with_callbacks
+    result = self._execute_task(context, task_orig)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 3185, in _execute_task
+    return _execute_task(self, context, task_orig)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 768, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 734, in _execute_callable
+    return ExecutionCallableRunner(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/baseoperator.py", line 424, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/operators/python.py", line 238, in execute
+    return_value = self.execute_callable()
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/operators/python.py", line 256, in execute_callable
+    return runner.run(*self.op_args, **self.op_kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+  File "/home/kali/airflow/dags/telco.py", line 268, in ge_validation_telco
+    df["TotalCharges"] = pd.to_numeric(df["TotalCharges"], errors="coerce")
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/pandas/core/frame.py", line 3761, in __getitem__
+    indexer = self.columns.get_loc(key)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/pandas/core/indexes/base.py", line 3655, in get_loc
+    raise KeyError(key) from err
+KeyError: 'TotalCharges'
+[2025-09-16T22:36:17.465+0545] {local_task_job_runner.py:266} INFO - Task exited with return code 1
+[2025-09-16T22:36:17.491+0545] {taskinstance.py:3901} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-09-16T22:36:17.493+0545] {local_task_job_runner.py:245} INFO - ::endgroup::

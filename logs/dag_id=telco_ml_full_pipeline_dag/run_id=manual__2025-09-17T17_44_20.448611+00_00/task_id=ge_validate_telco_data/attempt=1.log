@@ -1,0 +1,411 @@
+[2025-09-17T23:30:07.214+0545] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-09-17T23:30:07.230+0545] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: telco_ml_full_pipeline_dag.ge_validate_telco_data manual__2025-09-17T17:44:20.448611+00:00 [queued]>
+[2025-09-17T23:30:07.237+0545] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: telco_ml_full_pipeline_dag.ge_validate_telco_data manual__2025-09-17T17:44:20.448611+00:00 [queued]>
+[2025-09-17T23:30:07.238+0545] {taskinstance.py:2867} INFO - Starting attempt 1 of 2
+[2025-09-17T23:30:07.273+0545] {taskinstance.py:2890} INFO - Executing <Task(PythonOperator): ge_validate_telco_data> on 2025-09-17 17:44:20.448611+00:00
+[2025-09-17T23:30:07.284+0545] {standard_task_runner.py:72} INFO - Started process 7116 to run task
+[2025-09-17T23:30:07.287+0545] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'telco_ml_full_pipeline_dag', 'ge_validate_telco_data', 'manual__2025-09-17T17:44:20.448611+00:00', '--job-id', '376', '--raw', '--subdir', 'DAGS_FOLDER/telco.py', '--cfg-path', '/tmp/tmpwmuji33a']
+[2025-09-17T23:30:07.288+0545] {standard_task_runner.py:105} INFO - Job 376: Subtask ge_validate_telco_data
+[2025-09-17T23:30:07.344+0545] {task_command.py:467} INFO - Running <TaskInstance: telco_ml_full_pipeline_dag.ge_validate_telco_data manual__2025-09-17T17:44:20.448611+00:00 [running]> on host kali-MacBookPro12-1
+[2025-09-17T23:30:07.450+0545] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_EMAIL='dipesh_24152362@sunway.edu.np' AIRFLOW_CTX_DAG_OWNER='dipesh' AIRFLOW_CTX_DAG_ID='telco_ml_full_pipeline_dag' AIRFLOW_CTX_TASK_ID='ge_validate_telco_data' AIRFLOW_CTX_EXECUTION_DATE='2025-09-17T17:44:20.448611+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-09-17T17:44:20.448611+00:00'
+[2025-09-17T23:30:07.451+0545] {logging_mixin.py:190} INFO - Task instance is in running state
+[2025-09-17T23:30:07.452+0545] {logging_mixin.py:190} INFO -  Previous state of the Task instance: queued
+[2025-09-17T23:30:07.452+0545] {logging_mixin.py:190} INFO - Current task name:ge_validate_telco_data state:running start_date:2025-09-17 17:45:07.230795+00:00
+[2025-09-17T23:30:07.452+0545] {logging_mixin.py:190} INFO - Dag name:telco_ml_full_pipeline_dag and current dag run status:running
+[2025-09-17T23:30:07.452+0545] {taskinstance.py:732} INFO - ::endgroup::
+[2025-09-17T23:30:07.492+0545] {context_factory.py:390} INFO - Could not find local file-backed GX project
+[2025-09-17T23:30:07.493+0545] {base.py:2153} INFO - Created temporary directory '/tmp/tmpguv0poay' for ephemeral docs site
+[2025-09-17T23:30:07.496+0545] {config.py:187} INFO - Loading 'datasources' ->
+[]
+[2025-09-17T23:30:07.666+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1518 UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+[2025-09-17T23:30:07.670+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.670+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.671+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 1163.15it/s]
+[2025-09-17T23:30:07.671+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 715.39it/s] 
+[2025-09-17T23:30:07.672+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1072.16it/s]
+[2025-09-17T23:30:07.672+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 904.92it/s] 
+[2025-09-17T23:30:07.672+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 822.17it/s]
+[2025-09-17T23:30:07.673+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 739.54it/s]
+[2025-09-17T23:30:07.674+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1518 UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+[2025-09-17T23:30:07.676+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.676+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.677+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 1673.04it/s]
+[2025-09-17T23:30:07.678+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 839.53it/s] 
+[2025-09-17T23:30:07.679+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 934.98it/s]
+[2025-09-17T23:30:07.679+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 672.65it/s]
+[2025-09-17T23:30:07.680+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 539.18it/s]
+[2025-09-17T23:30:07.680+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 482.52it/s]
+[2025-09-17T23:30:07.682+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1518 UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+[2025-09-17T23:30:07.684+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.684+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.685+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 1652.60it/s]
+[2025-09-17T23:30:07.685+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 892.79it/s] 
+[2025-09-17T23:30:07.686+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1296.74it/s]
+[2025-09-17T23:30:07.686+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1060.91it/s]
+[2025-09-17T23:30:07.686+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 948.29it/s] 
+[2025-09-17T23:30:07.686+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 856.24it/s]
+[2025-09-17T23:30:07.688+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1518 UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+[2025-09-17T23:30:07.689+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.689+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.690+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 1701.54it/s]
+[2025-09-17T23:30:07.691+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 937.69it/s] 
+[2025-09-17T23:30:07.691+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1321.46it/s]
+[2025-09-17T23:30:07.691+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1084.08it/s]
+[2025-09-17T23:30:07.692+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 969.22it/s] 
+[2025-09-17T23:30:07.692+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 856.33it/s]
+[2025-09-17T23:30:07.693+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1518 UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+[2025-09-17T23:30:07.695+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.696+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.696+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 1160.89it/s]
+[2025-09-17T23:30:07.697+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 586.53it/s] 
+[2025-09-17T23:30:07.698+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 878.02it/s]
+[2025-09-17T23:30:07.698+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 761.42it/s]
+[2025-09-17T23:30:07.698+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 702.62it/s]
+[2025-09-17T23:30:07.699+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 641.63it/s]
+[2025-09-17T23:30:07.700+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1518 UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+[2025-09-17T23:30:07.702+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.702+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.703+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 1726.76it/s]
+[2025-09-17T23:30:07.703+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 934.35it/s] 
+[2025-09-17T23:30:07.703+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1341.75it/s]
+[2025-09-17T23:30:07.704+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1098.27it/s]
+[2025-09-17T23:30:07.704+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 977.69it/s] 
+[2025-09-17T23:30:07.704+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 879.68it/s]
+[2025-09-17T23:30:07.706+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1518 UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+[2025-09-17T23:30:07.707+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.707+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.708+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 1706.39it/s]
+[2025-09-17T23:30:07.708+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 942.96it/s] 
+[2025-09-17T23:30:07.709+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1345.41it/s]
+[2025-09-17T23:30:07.709+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1103.04it/s]
+[2025-09-17T23:30:07.709+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 978.38it/s] 
+[2025-09-17T23:30:07.710+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 879.95it/s]
+[2025-09-17T23:30:07.711+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1518 UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+[2025-09-17T23:30:07.713+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.714+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.714+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 1424.21it/s]
+[2025-09-17T23:30:07.715+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 801.66it/s] 
+[2025-09-17T23:30:07.715+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1151.81it/s]
+[2025-09-17T23:30:07.716+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 935.50it/s] 
+[2025-09-17T23:30:07.716+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 837.52it/s]
+[2025-09-17T23:30:07.716+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 762.95it/s]
+[2025-09-17T23:30:07.718+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1518 UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+[2025-09-17T23:30:07.719+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.719+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.720+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 1734.62it/s]
+[2025-09-17T23:30:07.720+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 951.52it/s] 
+[2025-09-17T23:30:07.721+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1355.19it/s]
+[2025-09-17T23:30:07.721+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1110.34it/s]
+[2025-09-17T23:30:07.721+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 990.51it/s] 
+[2025-09-17T23:30:07.722+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 892.41it/s]
+[2025-09-17T23:30:07.723+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1518 UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+[2025-09-17T23:30:07.724+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.725+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.725+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 1736.05it/s]
+[2025-09-17T23:30:07.726+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 950.23it/s] 
+[2025-09-17T23:30:07.726+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1356.72it/s]
+[2025-09-17T23:30:07.726+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1104.78it/s]
+[2025-09-17T23:30:07.727+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 979.52it/s] 
+[2025-09-17T23:30:07.727+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 879.31it/s]
+[2025-09-17T23:30:07.729+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1518 UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+[2025-09-17T23:30:07.731+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.731+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.732+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 1561.54it/s]
+[2025-09-17T23:30:07.732+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 832.04it/s] 
+[2025-09-17T23:30:07.733+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1190.72it/s]
+[2025-09-17T23:30:07.733+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 994.50it/s] 
+[2025-09-17T23:30:07.733+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 897.27it/s]
+[2025-09-17T23:30:07.734+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 814.19it/s]
+[2025-09-17T23:30:07.735+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1518 UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+[2025-09-17T23:30:07.736+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.737+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.737+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 1722.51it/s]
+[2025-09-17T23:30:07.738+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 955.64it/s] 
+[2025-09-17T23:30:07.738+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1351.48it/s]
+[2025-09-17T23:30:07.738+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1110.19it/s]
+[2025-09-17T23:30:07.739+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 991.33it/s] 
+[2025-09-17T23:30:07.739+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 884.97it/s]
+[2025-09-17T23:30:07.740+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1518 UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+[2025-09-17T23:30:07.742+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.742+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.742+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 1787.85it/s]
+[2025-09-17T23:30:07.743+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 959.14it/s] 
+[2025-09-17T23:30:07.743+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1361.12it/s]
+[2025-09-17T23:30:07.744+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1107.41it/s]
+[2025-09-17T23:30:07.744+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 951.74it/s] 
+[2025-09-17T23:30:07.744+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 809.40it/s]
+[2025-09-17T23:30:07.747+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1518 UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+[2025-09-17T23:30:07.748+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.749+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.749+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 1552.87it/s]
+[2025-09-17T23:30:07.750+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 848.19it/s] 
+[2025-09-17T23:30:07.750+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1224.61it/s]
+[2025-09-17T23:30:07.751+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1017.17it/s]
+[2025-09-17T23:30:07.751+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 905.60it/s] 
+[2025-09-17T23:30:07.751+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 816.41it/s]
+[2025-09-17T23:30:07.753+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1518 UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+[2025-09-17T23:30:07.754+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.754+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.755+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 1717.57it/s]
+[2025-09-17T23:30:07.755+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 945.51it/s] 
+[2025-09-17T23:30:07.756+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1343.90it/s]
+[2025-09-17T23:30:07.756+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1090.00it/s]
+[2025-09-17T23:30:07.756+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 973.72it/s] 
+[2025-09-17T23:30:07.757+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 877.38it/s]
+[2025-09-17T23:30:07.758+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1518 UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+[2025-09-17T23:30:07.759+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.760+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.760+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 1741.10it/s]
+[2025-09-17T23:30:07.761+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 929.59it/s] 
+[2025-09-17T23:30:07.761+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1109.02it/s]
+[2025-09-17T23:30:07.762+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 851.20it/s] 
+[2025-09-17T23:30:07.762+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 737.59it/s]
+[2025-09-17T23:30:07.763+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 621.47it/s]
+[2025-09-17T23:30:07.765+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1518 UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+[2025-09-17T23:30:07.766+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.766+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.767+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 1650.00it/s]
+[2025-09-17T23:30:07.768+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 930.21it/s] 
+[2025-09-17T23:30:07.768+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1327.94it/s]
+[2025-09-17T23:30:07.768+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1093.41it/s]
+[2025-09-17T23:30:07.769+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 978.04it/s] 
+[2025-09-17T23:30:07.769+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 875.00it/s]
+[2025-09-17T23:30:07.770+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1518 UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+[2025-09-17T23:30:07.772+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.772+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.773+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 1643.54it/s]
+[2025-09-17T23:30:07.773+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 881.34it/s] 
+[2025-09-17T23:30:07.774+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1268.69it/s]
+[2025-09-17T23:30:07.774+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1030.16it/s]
+[2025-09-17T23:30:07.774+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 919.30it/s] 
+[2025-09-17T23:30:07.774+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 829.08it/s]
+[2025-09-17T23:30:07.776+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1518 UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+[2025-09-17T23:30:07.778+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.778+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.779+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 1049.10it/s]
+[2025-09-17T23:30:07.780+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 622.39it/s] 
+[2025-09-17T23:30:07.781+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 783.76it/s]
+[2025-09-17T23:30:07.782+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 601.89it/s]
+[2025-09-17T23:30:07.782+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 531.19it/s]
+[2025-09-17T23:30:07.782+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 492.26it/s]
+[2025-09-17T23:30:07.784+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1518 UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+[2025-09-17T23:30:07.792+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/6 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.792+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/6 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.793+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  33%|###3      | 2/6 [00:00<00:00, 2697.30it/s]
+[2025-09-17T23:30:07.795+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  33%|###3      | 2/6 [00:00<00:00, 676.12it/s] 
+[2025-09-17T23:30:07.796+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 3/6 [00:00<00:00, 801.51it/s]
+[2025-09-17T23:30:07.798+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 3/6 [00:00<00:00, 499.64it/s]
+[2025-09-17T23:30:07.800+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  67%|######6   | 4/6 [00:00<00:00, 541.81it/s]
+[2025-09-17T23:30:07.801+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  67%|######6   | 4/6 [00:00<00:00, 445.28it/s]
+[2025-09-17T23:30:07.803+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 6/6 [00:00<00:00, 563.52it/s]
+[2025-09-17T23:30:07.804+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 6/6 [00:00<00:00, 520.37it/s]
+[2025-09-17T23:30:07.804+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 6/6 [00:00<00:00, 507.66it/s]
+[2025-09-17T23:30:07.804+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 6/6 [00:00<00:00, 497.56it/s]
+[2025-09-17T23:30:07.807+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1518 UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+[2025-09-17T23:30:07.816+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/6 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.816+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/6 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.817+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  33%|###3      | 2/6 [00:00<00:00, 2682.64it/s]
+[2025-09-17T23:30:07.819+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  33%|###3      | 2/6 [00:00<00:00, 742.35it/s] 
+[2025-09-17T23:30:07.819+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 3/6 [00:00<00:00, 956.51it/s]
+[2025-09-17T23:30:07.821+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 3/6 [00:00<00:00, 612.04it/s]
+[2025-09-17T23:30:07.822+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  67%|######6   | 4/6 [00:00<00:00, 668.79it/s]
+[2025-09-17T23:30:07.824+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  67%|######6   | 4/6 [00:00<00:00, 533.30it/s]
+[2025-09-17T23:30:07.825+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 6/6 [00:00<00:00, 668.50it/s]
+[2025-09-17T23:30:07.826+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 6/6 [00:00<00:00, 610.75it/s]
+[2025-09-17T23:30:07.826+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 6/6 [00:00<00:00, 596.29it/s]
+[2025-09-17T23:30:07.827+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 6/6 [00:00<00:00, 582.95it/s]
+[2025-09-17T23:30:07.830+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1518 UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+[2025-09-17T23:30:07.844+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.845+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.846+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 1874.13it/s]
+[2025-09-17T23:30:07.850+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 389.88it/s] 
+[2025-09-17T23:30:07.851+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 526.13it/s]
+[2025-09-17T23:30:07.854+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 331.42it/s]
+[2025-09-17T23:30:07.859+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 362.77it/s]
+[2025-09-17T23:30:07.862+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 295.85it/s]
+[2025-09-17T23:30:07.867+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 368.12it/s]
+[2025-09-17T23:30:07.868+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 343.83it/s]
+[2025-09-17T23:30:07.868+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 340.29it/s]
+[2025-09-17T23:30:07.869+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 336.89it/s]
+[2025-09-17T23:30:07.872+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1518 UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+[2025-09-17T23:30:07.888+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.888+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.889+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 2751.27it/s]
+[2025-09-17T23:30:07.893+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 447.01it/s] 
+[2025-09-17T23:30:07.893+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 611.24it/s]
+[2025-09-17T23:30:07.898+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 324.02it/s]
+[2025-09-17T23:30:07.901+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 392.45it/s]
+[2025-09-17T23:30:07.904+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 320.12it/s]
+[2025-09-17T23:30:07.908+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 415.99it/s]
+[2025-09-17T23:30:07.909+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 383.98it/s]
+[2025-09-17T23:30:07.909+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 379.54it/s]
+[2025-09-17T23:30:07.910+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 375.37it/s]
+[2025-09-17T23:30:07.914+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1518 UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+[2025-09-17T23:30:07.918+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/4 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.918+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/4 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.919+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 2/4 [00:00<00:00, 2822.55it/s]
+[2025-09-17T23:30:07.920+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 2/4 [00:00<00:00, 1128.41it/s]
+[2025-09-17T23:30:07.920+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  75%|#######5  | 3/4 [00:00<00:00, 1361.79it/s]
+[2025-09-17T23:30:07.921+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  75%|#######5  | 3/4 [00:00<00:00, 977.85it/s] 
+[2025-09-17T23:30:07.923+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 4/4 [00:00<00:00, 765.31it/s]
+[2025-09-17T23:30:07.924+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 4/4 [00:00<00:00, 676.20it/s]
+[2025-09-17T23:30:07.924+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 4/4 [00:00<00:00, 650.36it/s]
+[2025-09-17T23:30:07.925+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 4/4 [00:00<00:00, 626.83it/s]
+[2025-09-17T23:30:07.927+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1518 UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+[2025-09-17T23:30:07.940+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.941+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.941+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 2778.60it/s]
+[2025-09-17T23:30:07.945+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 466.73it/s] 
+[2025-09-17T23:30:07.946+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 597.54it/s]
+[2025-09-17T23:30:07.949+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 349.25it/s]
+[2025-09-17T23:30:07.954+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 386.71it/s]
+[2025-09-17T23:30:07.956+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 323.30it/s]
+[2025-09-17T23:30:07.960+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 405.21it/s]
+[2025-09-17T23:30:07.962+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 372.72it/s]
+[2025-09-17T23:30:07.963+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 363.80it/s]
+[2025-09-17T23:30:07.963+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 356.15it/s]
+[2025-09-17T23:30:07.967+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1518 UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+[2025-09-17T23:30:07.980+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.981+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-17T23:30:07.982+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 2663.05it/s]
+[2025-09-17T23:30:07.985+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 484.67it/s] 
+[2025-09-17T23:30:07.985+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 648.70it/s]
+[2025-09-17T23:30:07.988+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 391.45it/s]
+[2025-09-17T23:30:07.993+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 424.17it/s]
+[2025-09-17T23:30:07.996+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 338.64it/s]
+[2025-09-17T23:30:08.001+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 404.54it/s]
+[2025-09-17T23:30:08.002+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 378.17it/s]
+[2025-09-17T23:30:08.002+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 373.79it/s]
+[2025-09-17T23:30:08.002+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 369.72it/s]
+[2025-09-17T23:30:08.006+0545] {validator.py:1461} INFO - 	26 expectation(s) included in expectation_suite.
+[2025-09-17T23:30:08.012+0545] {validator.py:1461} INFO - 	26 expectation(s) included in expectation_suite.
+[2025-09-17T23:30:08.101+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/28 [00:00<?, ?it/s]
+[2025-09-17T23:30:08.101+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/28 [00:00<?, ?it/s]
+[2025-09-17T23:30:08.102+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   7%|7         | 2/28 [00:00<00:00, 2734.23it/s]
+[2025-09-17T23:30:08.122+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   7%|7         | 2/28 [00:00<00:00, 98.33it/s]  
+[2025-09-17T23:30:08.122+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  11%|#         | 3/28 [00:00<00:00, 143.37it/s]
+[2025-09-17T23:30:08.139+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  11%|#         | 3/28 [00:00<00:00, 78.54it/s] 
+[2025-09-17T23:30:08.158+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  46%|####6     | 13/28 [00:00<00:00, 231.17it/s]
+[2025-09-17T23:30:08.171+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  46%|####6     | 13/28 [00:00<00:00, 185.56it/s]
+[2025-09-17T23:30:08.190+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 28/28 [00:00<00:00, 316.51it/s]
+[2025-09-17T23:30:08.197+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 28/28 [00:00<00:00, 291.73it/s]
+[2025-09-17T23:30:08.198+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 28/28 [00:00<00:00, 290.58it/s]
+[2025-09-17T23:30:08.198+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 28/28 [00:00<00:00, 289.74it/s]
+[2025-09-17T23:30:08.220+0545] {logging_mixin.py:190} INFO - Validation success: False
+[2025-09-17T23:30:08.220+0545] {logging_mixin.py:190} INFO - Validation statistics: {'evaluated_expectations': 26, 'successful_expectations': 23, 'unsuccessful_expectations': 3, 'success_percent': 88.46153846153845}
+[2025-09-17T23:30:08.221+0545] {logging_mixin.py:190} INFO - 🔹 Expectation 1: expect_column_to_exist
+[2025-09-17T23:30:08.222+0545] {logging_mixin.py:190} INFO -    ➤ Kwargs: {'column': 'customerid', 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}
+[2025-09-17T23:30:08.222+0545] {logging_mixin.py:190} INFO -     Success: True
+[2025-09-17T23:30:08.222+0545] {logging_mixin.py:190} INFO - --------------------------------------------------------------------------------
+[2025-09-17T23:30:08.222+0545] {logging_mixin.py:190} INFO - 🔹 Expectation 2: expect_column_values_to_not_be_null
+[2025-09-17T23:30:08.222+0545] {logging_mixin.py:190} INFO -    ➤ Kwargs: {'column': 'customerid', 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}
+[2025-09-17T23:30:08.222+0545] {logging_mixin.py:190} INFO -     Success: True
+[2025-09-17T23:30:08.223+0545] {logging_mixin.py:190} INFO - --------------------------------------------------------------------------------
+[2025-09-17T23:30:08.223+0545] {logging_mixin.py:190} INFO - 🔹 Expectation 3: expect_column_to_exist
+[2025-09-17T23:30:08.223+0545] {logging_mixin.py:190} INFO -    ➤ Kwargs: {'column': 'gender', 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}
+[2025-09-17T23:30:08.223+0545] {logging_mixin.py:190} INFO -     Success: True
+[2025-09-17T23:30:08.223+0545] {logging_mixin.py:190} INFO - --------------------------------------------------------------------------------
+[2025-09-17T23:30:08.223+0545] {logging_mixin.py:190} INFO - 🔹 Expectation 4: expect_column_distinct_values_to_be_in_set
+[2025-09-17T23:30:08.223+0545] {logging_mixin.py:190} INFO -    ➤ Kwargs: {'column': 'gender', 'value_set': ['male', 'female'], 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}
+[2025-09-17T23:30:08.223+0545] {logging_mixin.py:190} INFO -     Success: False
+[2025-09-17T23:30:08.224+0545] {logging_mixin.py:190} INFO - --------------------------------------------------------------------------------
+[2025-09-17T23:30:08.224+0545] {logging_mixin.py:190} INFO - 🔹 Expectation 5: expect_column_to_exist
+[2025-09-17T23:30:08.224+0545] {logging_mixin.py:190} INFO -    ➤ Kwargs: {'column': 'seniorcitizen', 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}
+[2025-09-17T23:30:08.224+0545] {logging_mixin.py:190} INFO -     Success: True
+[2025-09-17T23:30:08.224+0545] {logging_mixin.py:190} INFO - --------------------------------------------------------------------------------
+[2025-09-17T23:30:08.224+0545] {logging_mixin.py:190} INFO - 🔹 Expectation 6: expect_column_to_exist
+[2025-09-17T23:30:08.224+0545] {logging_mixin.py:190} INFO -    ➤ Kwargs: {'column': 'partner', 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}
+[2025-09-17T23:30:08.225+0545] {logging_mixin.py:190} INFO -     Success: True
+[2025-09-17T23:30:08.225+0545] {logging_mixin.py:190} INFO - --------------------------------------------------------------------------------
+[2025-09-17T23:30:08.225+0545] {logging_mixin.py:190} INFO - 🔹 Expectation 7: expect_column_values_to_be_in_set
+[2025-09-17T23:30:08.225+0545] {logging_mixin.py:190} INFO -    ➤ Kwargs: {'column': 'partner', 'value_set': ['yes', 'no'], 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}
+[2025-09-17T23:30:08.225+0545] {logging_mixin.py:190} INFO -     Success: False
+[2025-09-17T23:30:08.225+0545] {logging_mixin.py:190} INFO -   Unexpected %: 100.00%
+[2025-09-17T23:30:08.225+0545] {logging_mixin.py:190} INFO - --------------------------------------------------------------------------------
+[2025-09-17T23:30:08.226+0545] {logging_mixin.py:190} INFO - 🔹 Expectation 8: expect_column_to_exist
+[2025-09-17T23:30:08.226+0545] {logging_mixin.py:190} INFO -    ➤ Kwargs: {'column': 'dependents', 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}
+[2025-09-17T23:30:08.226+0545] {logging_mixin.py:190} INFO -     Success: True
+[2025-09-17T23:30:08.226+0545] {logging_mixin.py:190} INFO - --------------------------------------------------------------------------------
+[2025-09-17T23:30:08.226+0545] {logging_mixin.py:190} INFO - 🔹 Expectation 9: expect_column_to_exist
+[2025-09-17T23:30:08.226+0545] {logging_mixin.py:190} INFO -    ➤ Kwargs: {'column': 'tenure', 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}
+[2025-09-17T23:30:08.227+0545] {logging_mixin.py:190} INFO -     Success: True
+[2025-09-17T23:30:08.227+0545] {logging_mixin.py:190} INFO - --------------------------------------------------------------------------------
+[2025-09-17T23:30:08.227+0545] {logging_mixin.py:190} INFO - 🔹 Expectation 10: expect_column_values_to_be_between
+[2025-09-17T23:30:08.227+0545] {logging_mixin.py:190} INFO -    ➤ Kwargs: {'min_value': 0, 'max_value': 100, 'mostly': 0.99, 'column': 'tenure', 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}
+[2025-09-17T23:30:08.227+0545] {logging_mixin.py:190} INFO -     Success: True
+[2025-09-17T23:30:08.227+0545] {logging_mixin.py:190} INFO - --------------------------------------------------------------------------------
+[2025-09-17T23:30:08.228+0545] {logging_mixin.py:190} INFO - 🔹 Expectation 11: expect_column_to_exist
+[2025-09-17T23:30:08.228+0545] {logging_mixin.py:190} INFO -    ➤ Kwargs: {'column': 'contract', 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}
+[2025-09-17T23:30:08.228+0545] {logging_mixin.py:190} INFO -     Success: True
+[2025-09-17T23:30:08.228+0545] {logging_mixin.py:190} INFO - --------------------------------------------------------------------------------
+[2025-09-17T23:30:08.228+0545] {logging_mixin.py:190} INFO - 🔹 Expectation 12: expect_column_to_exist
+[2025-09-17T23:30:08.229+0545] {logging_mixin.py:190} INFO -    ➤ Kwargs: {'column': 'paymentmethod', 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}
+[2025-09-17T23:30:08.229+0545] {logging_mixin.py:190} INFO -     Success: True
+[2025-09-17T23:30:08.229+0545] {logging_mixin.py:190} INFO - --------------------------------------------------------------------------------
+[2025-09-17T23:30:08.229+0545] {logging_mixin.py:190} INFO - 🔹 Expectation 13: expect_column_to_exist
+[2025-09-17T23:30:08.229+0545] {logging_mixin.py:190} INFO -    ➤ Kwargs: {'column': 'phoneservice', 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}
+[2025-09-17T23:30:08.230+0545] {logging_mixin.py:190} INFO -     Success: True
+[2025-09-17T23:30:08.230+0545] {logging_mixin.py:190} INFO - --------------------------------------------------------------------------------
+[2025-09-17T23:30:08.230+0545] {logging_mixin.py:190} INFO - 🔹 Expectation 14: expect_column_to_exist
+[2025-09-17T23:30:08.230+0545] {logging_mixin.py:190} INFO -    ➤ Kwargs: {'column': 'multiplelines', 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}
+[2025-09-17T23:30:08.230+0545] {logging_mixin.py:190} INFO -     Success: True
+[2025-09-17T23:30:08.231+0545] {logging_mixin.py:190} INFO - --------------------------------------------------------------------------------
+[2025-09-17T23:30:08.231+0545] {logging_mixin.py:190} INFO - 🔹 Expectation 15: expect_column_to_exist
+[2025-09-17T23:30:08.231+0545] {logging_mixin.py:190} INFO -    ➤ Kwargs: {'column': 'internetservice', 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}
+[2025-09-17T23:30:08.231+0545] {logging_mixin.py:190} INFO -     Success: True
+[2025-09-17T23:30:08.231+0545] {logging_mixin.py:190} INFO - --------------------------------------------------------------------------------
+[2025-09-17T23:30:08.231+0545] {logging_mixin.py:190} INFO - 🔹 Expectation 16: expect_column_to_exist
+[2025-09-17T23:30:08.232+0545] {logging_mixin.py:190} INFO -    ➤ Kwargs: {'column': 'onlinesecurity', 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}
+[2025-09-17T23:30:08.232+0545] {logging_mixin.py:190} INFO -     Success: True
+[2025-09-17T23:30:08.232+0545] {logging_mixin.py:190} INFO - --------------------------------------------------------------------------------
+[2025-09-17T23:30:08.232+0545] {logging_mixin.py:190} INFO - 🔹 Expectation 17: expect_column_to_exist
+[2025-09-17T23:30:08.232+0545] {logging_mixin.py:190} INFO -    ➤ Kwargs: {'column': 'onlinebackup', 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}
+[2025-09-17T23:30:08.233+0545] {logging_mixin.py:190} INFO -     Success: True
+[2025-09-17T23:30:08.233+0545] {logging_mixin.py:190} INFO - --------------------------------------------------------------------------------
+[2025-09-17T23:30:08.233+0545] {logging_mixin.py:190} INFO - 🔹 Expectation 18: expect_column_to_exist
+[2025-09-17T23:30:08.233+0545] {logging_mixin.py:190} INFO -    ➤ Kwargs: {'column': 'deviceprotection', 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}
+[2025-09-17T23:30:08.233+0545] {logging_mixin.py:190} INFO -     Success: True
+[2025-09-17T23:30:08.233+0545] {logging_mixin.py:190} INFO - --------------------------------------------------------------------------------
+[2025-09-17T23:30:08.233+0545] {logging_mixin.py:190} INFO - 🔹 Expectation 19: expect_column_to_exist
+[2025-09-17T23:30:08.234+0545] {logging_mixin.py:190} INFO -    ➤ Kwargs: {'column': 'techsupport', 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}
+[2025-09-17T23:30:08.234+0545] {logging_mixin.py:190} INFO -     Success: True
+[2025-09-17T23:30:08.234+0545] {logging_mixin.py:190} INFO - --------------------------------------------------------------------------------
+[2025-09-17T23:30:08.234+0545] {logging_mixin.py:190} INFO - 🔹 Expectation 20: expect_column_to_exist
+[2025-09-17T23:30:08.234+0545] {logging_mixin.py:190} INFO -    ➤ Kwargs: {'column': 'streamingtv', 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}
+[2025-09-17T23:30:08.234+0545] {logging_mixin.py:190} INFO -     Success: True
+[2025-09-17T23:30:08.234+0545] {logging_mixin.py:190} INFO - --------------------------------------------------------------------------------
+[2025-09-17T23:30:08.235+0545] {logging_mixin.py:190} INFO - 🔹 Expectation 21: expect_column_to_exist
+[2025-09-17T23:30:08.235+0545] {logging_mixin.py:190} INFO -    ➤ Kwargs: {'column': 'streamingmovies', 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}
+[2025-09-17T23:30:08.235+0545] {logging_mixin.py:190} INFO -     Success: True
+[2025-09-17T23:30:08.235+0545] {logging_mixin.py:190} INFO - --------------------------------------------------------------------------------
+[2025-09-17T23:30:08.235+0545] {logging_mixin.py:190} INFO - 🔹 Expectation 22: expect_column_to_exist
+[2025-09-17T23:30:08.235+0545] {logging_mixin.py:190} INFO -    ➤ Kwargs: {'column': 'totalcharges', 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}
+[2025-09-17T23:30:08.235+0545] {logging_mixin.py:190} INFO -     Success: True
+[2025-09-17T23:30:08.235+0545] {logging_mixin.py:190} INFO - --------------------------------------------------------------------------------
+[2025-09-17T23:30:08.236+0545] {logging_mixin.py:190} INFO - 🔹 Expectation 23: expect_column_values_to_be_between
+[2025-09-17T23:30:08.236+0545] {logging_mixin.py:190} INFO -    ➤ Kwargs: {'min_value': 0, 'mostly': 0.99, 'column': 'totalcharges', 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}
+[2025-09-17T23:30:08.236+0545] {logging_mixin.py:190} INFO -     Success: True
+[2025-09-17T23:30:08.236+0545] {logging_mixin.py:190} INFO - --------------------------------------------------------------------------------
+[2025-09-17T23:30:08.236+0545] {logging_mixin.py:190} INFO - 🔹 Expectation 24: expect_column_to_exist
+[2025-09-17T23:30:08.236+0545] {logging_mixin.py:190} INFO -    ➤ Kwargs: {'column': 'churn', 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}
+[2025-09-17T23:30:08.236+0545] {logging_mixin.py:190} INFO -     Success: True
+[2025-09-17T23:30:08.236+0545] {logging_mixin.py:190} INFO - --------------------------------------------------------------------------------
+[2025-09-17T23:30:08.237+0545] {logging_mixin.py:190} INFO - 🔹 Expectation 25: expect_column_values_to_not_be_null
+[2025-09-17T23:30:08.237+0545] {logging_mixin.py:190} INFO -    ➤ Kwargs: {'column': 'churn', 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}
+[2025-09-17T23:30:08.237+0545] {logging_mixin.py:190} INFO -     Success: True
+[2025-09-17T23:30:08.237+0545] {logging_mixin.py:190} INFO - --------------------------------------------------------------------------------
+[2025-09-17T23:30:08.237+0545] {logging_mixin.py:190} INFO - 🔹 Expectation 26: expect_column_values_to_be_in_set
+[2025-09-17T23:30:08.237+0545] {logging_mixin.py:190} INFO -    ➤ Kwargs: {'column': 'churn', 'value_set': ['yes', 'no'], 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}
+[2025-09-17T23:30:08.237+0545] {logging_mixin.py:190} INFO -     Success: False
+[2025-09-17T23:30:08.237+0545] {logging_mixin.py:190} INFO -   Unexpected %: 100.00%
+[2025-09-17T23:30:08.238+0545] {logging_mixin.py:190} INFO - --------------------------------------------------------------------------------
+[2025-09-17T23:30:08.248+0545] {python.py:240} INFO - Done. Returned value was: {'success': False, 'results': [{'success': True, 'expectation_config': {'expectation_type': 'expect_column_to_exist', 'kwargs': {'column': 'customerid', 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}, 'meta': {}}, 'result': {}, 'meta': {}, 'exception_info': {'raised_exception': False, 'exception_traceback': None, 'exception_message': None}}, {'success': True, 'expectation_config': {'expectation_type': 'expect_column_values_to_not_be_null', 'kwargs': {'column': 'customerid', 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}, 'meta': {}}, 'result': {'element_count': 7043, 'unexpected_count': 0, 'unexpected_percent': 0.0, 'partial_unexpected_list': []}, 'meta': {}, 'exception_info': {'raised_exception': False, 'exception_traceback': None, 'exception_message': None}}, {'success': True, 'expectation_config': {'expectation_type': 'expect_column_to_exist', 'kwargs': {'column': 'gender', 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}, 'meta': {}}, 'result': {}, 'meta': {}, 'exception_info': {'raised_exception': False, 'exception_traceback': None, 'exception_message': None}}, {'success': False, 'expectation_config': {'expectation_type': 'expect_column_distinct_values_to_be_in_set', 'kwargs': {'column': 'gender', 'value_set': ['male', 'female'], 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}, 'meta': {}}, 'result': {'observed_value': ['Female', 'Male'], 'details': {'value_counts': [{'value': 'Female', 'count': 3488}, {'value': 'Male', 'count': 3555}]}}, 'meta': {}, 'exception_info': {'raised_exception': False, 'exception_traceback': None, 'exception_message': None}}, {'success': True, 'expectation_config': {'expectation_type': 'expect_column_to_exist', 'kwargs': {'column': 'seniorcitizen', 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}, 'meta': {}}, 'result': {}, 'meta': {}, 'exception_info': {'raised_exception': False, 'exception_traceback': None, 'exception_message': None}}, {'success': True, 'expectation_config': {'expectation_type': 'expect_column_to_exist', 'kwargs': {'column': 'partner', 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}, 'meta': {}}, 'result': {}, 'meta': {}, 'exception_info': {'raised_exception': False, 'exception_traceback': None, 'exception_message': None}}, {'success': False, 'expectation_config': {'expectation_type': 'expect_column_values_to_be_in_set', 'kwargs': {'column': 'partner', 'value_set': ['yes', 'no'], 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}, 'meta': {}}, 'result': {'element_count': 7043, 'unexpected_count': 7043, 'unexpected_percent': 100.0, 'partial_unexpected_list': ['Yes', 'No', 'No', 'No', 'No', 'No', 'No', 'No', 'Yes', 'No', 'Yes', 'No', 'Yes', 'No', 'No', 'Yes', 'No', 'No', 'Yes', 'No'], 'missing_count': 0, 'missing_percent': 0.0, 'unexpected_percent_total': 100.0, 'unexpected_percent_nonmissing': 100.0}, 'meta': {}, 'exception_info': {'raised_exception': False, 'exception_traceback': None, 'exception_message': None}}, {'success': True, 'expectation_config': {'expectation_type': 'expect_column_to_exist', 'kwargs': {'column': 'dependents', 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}, 'meta': {}}, 'result': {}, 'meta': {}, 'exception_info': {'raised_exception': False, 'exception_traceback': None, 'exception_message': None}}, {'success': True, 'expectation_config': {'expectation_type': 'expect_column_to_exist', 'kwargs': {'column': 'tenure', 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}, 'meta': {}}, 'result': {}, 'meta': {}, 'exception_info': {'raised_exception': False, 'exception_traceback': None, 'exception_message': None}}, {'success': True, 'expectation_config': {'expectation_type': 'expect_column_values_to_be_between', 'kwargs': {'min_value': 0, 'max_value': 100, 'mostly': 0.99, 'column': 'tenure', 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}, 'meta': {}}, 'result': {'element_count': 7043, 'unexpected_count': 0, 'unexpected_percent': 0.0, 'partial_unexpected_list': [], 'missing_count': 0, 'missing_percent': 0.0, 'unexpected_percent_total': 0.0, 'unexpected_percent_nonmissing': 0.0}, 'meta': {}, 'exception_info': {'raised_exception': False, 'exception_traceback': None, 'exception_message': None}}, {'success': True, 'expectation_config': {'expectation_type': 'expect_column_to_exist', 'kwargs': {'column': 'contract', 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}, 'meta': {}}, 'result': {}, 'meta': {}, 'exception_info': {'raised_exception': False, 'exception_traceback': None, 'exception_message': None}}, {'success': True, 'expectation_config': {'expectation_type': 'expect_column_to_exist', 'kwargs': {'column': 'paymentmethod', 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}, 'meta': {}}, 'result': {}, 'meta': {}, 'exception_info': {'raised_exception': False, 'exception_traceback': None, 'exception_message': None}}, {'success': True, 'expectation_config': {'expectation_type': 'expect_column_to_exist', 'kwargs': {'column': 'phoneservice', 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}, 'meta': {}}, 'result': {}, 'meta': {}, 'exception_info': {'raised_exception': False, 'exception_traceback': None, 'exception_message': None}}, {'success': True, 'expectation_config': {'expectation_type': 'expect_column_to_exist', 'kwargs': {'column': 'multiplelines', 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}, 'meta': {}}, 'result': {}, 'meta': {}, 'exception_info': {'raised_exception': False, 'exception_traceback': None, 'exception_message': None}}, {'success': True, 'expectation_config': {'expectation_type': 'expect_column_to_exist', 'kwargs': {'column': 'internetservice', 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}, 'meta': {}}, 'result': {}, 'meta': {}, 'exception_info': {'raised_exception': False, 'exception_traceback': None, 'exception_message': None}}, {'success': True, 'expectation_config': {'expectation_type': 'expect_column_to_exist', 'kwargs': {'column': 'onlinesecurity', 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}, 'meta': {}}, 'result': {}, 'meta': {}, 'exception_info': {'raised_exception': False, 'exception_traceback': None, 'exception_message': None}}, {'success': True, 'expectation_config': {'expectation_type': 'expect_column_to_exist', 'kwargs': {'column': 'onlinebackup', 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}, 'meta': {}}, 'result': {}, 'meta': {}, 'exception_info': {'raised_exception': False, 'exception_traceback': None, 'exception_message': None}}, {'success': True, 'expectation_config': {'expectation_type': 'expect_column_to_exist', 'kwargs': {'column': 'deviceprotection', 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}, 'meta': {}}, 'result': {}, 'meta': {}, 'exception_info': {'raised_exception': False, 'exception_traceback': None, 'exception_message': None}}, {'success': True, 'expectation_config': {'expectation_type': 'expect_column_to_exist', 'kwargs': {'column': 'techsupport', 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}, 'meta': {}}, 'result': {}, 'meta': {}, 'exception_info': {'raised_exception': False, 'exception_traceback': None, 'exception_message': None}}, {'success': True, 'expectation_config': {'expectation_type': 'expect_column_to_exist', 'kwargs': {'column': 'streamingtv', 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}, 'meta': {}}, 'result': {}, 'meta': {}, 'exception_info': {'raised_exception': False, 'exception_traceback': None, 'exception_message': None}}, {'success': True, 'expectation_config': {'expectation_type': 'expect_column_to_exist', 'kwargs': {'column': 'streamingmovies', 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}, 'meta': {}}, 'result': {}, 'meta': {}, 'exception_info': {'raised_exception': False, 'exception_traceback': None, 'exception_message': None}}, {'success': True, 'expectation_config': {'expectation_type': 'expect_column_to_exist', 'kwargs': {'column': 'totalcharges', 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}, 'meta': {}}, 'result': {}, 'meta': {}, 'exception_info': {'raised_exception': False, 'exception_traceback': None, 'exception_message': None}}, {'success': True, 'expectation_config': {'expectation_type': 'expect_column_values_to_be_between', 'kwargs': {'min_value': 0, 'mostly': 0.99, 'column': 'totalcharges', 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}, 'meta': {}}, 'result': {'element_count': 7043, 'unexpected_count': 0, 'unexpected_percent': 0.0, 'partial_unexpected_list': [], 'missing_count': 11, 'missing_percent': 0.1561834445548772, 'unexpected_percent_total': 0.0, 'unexpected_percent_nonmissing': 0.0}, 'meta': {}, 'exception_info': {'raised_exception': False, 'exception_traceback': None, 'exception_message': None}}, {'success': True, 'expectation_config': {'expectation_type': 'expect_column_to_exist', 'kwargs': {'column': 'churn', 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}, 'meta': {}}, 'result': {}, 'meta': {}, 'exception_info': {'raised_exception': False, 'exception_traceback': None, 'exception_message': None}}, {'success': True, 'expectation_config': {'expectation_type': 'expect_column_values_to_not_be_null', 'kwargs': {'column': 'churn', 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}, 'meta': {}}, 'result': {'element_count': 7043, 'unexpected_count': 0, 'unexpected_percent': 0.0, 'partial_unexpected_list': []}, 'meta': {}, 'exception_info': {'raised_exception': False, 'exception_traceback': None, 'exception_message': None}}, {'success': False, 'expectation_config': {'expectation_type': 'expect_column_values_to_be_in_set', 'kwargs': {'column': 'churn', 'value_set': ['yes', 'no'], 'batch_id': '3fc6858f72a8920d7496198dce6a70ba'}, 'meta': {}}, 'result': {'element_count': 7043, 'unexpected_count': 7043, 'unexpected_percent': 100.0, 'partial_unexpected_list': ['No', 'No', 'Yes', 'No', 'Yes', 'Yes', 'No', 'No', 'Yes', 'No', 'No', 'No', 'No', 'Yes', 'No', 'No', 'No', 'No', 'Yes', 'No'], 'missing_count': 0, 'missing_percent': 0.0, 'unexpected_percent_total': 100.0, 'unexpected_percent_nonmissing': 100.0}, 'meta': {}, 'exception_info': {'raised_exception': False, 'exception_traceback': None, 'exception_message': None}}], 'evaluation_parameters': {}, 'statistics': {'evaluated_expectations': 26, 'successful_expectations': 23, 'unsuccessful_expectations': 3, 'success_percent': 88.46153846153845}, 'meta': {'great_expectations_version': '0.18.13', 'expectation_suite_name': 'telco_expectation_suite', 'run_id': {'run_name': None, 'run_time': '2025-09-17T23:30:08.012134+05:45'}, 'batch_spec': {'data_asset_name': 'telco_data', 'batch_data': 'PandasDataFrame'}, 'batch_markers': {'ge_load_time': '20250917T174507.631448Z', 'pandas_data_fingerprint': '7c9f93fbdff9e873697f0beaa5e2518b'}, 'active_batch_definition': {'datasource_name': 'telco_pandas_datasource', 'data_connector_name': 'default_runtime_data_connector_name', 'data_asset_name': 'telco_data', 'batch_identifiers': {'default_identifier_name': 'default_identifier'}}, 'validation_time': '20250917T174508.012019Z', 'checkpoint_name': None}}
+[2025-09-17T23:30:08.288+0545] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2025-09-17T23:30:08.288+0545] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=telco_ml_full_pipeline_dag, task_id=ge_validate_telco_data, run_id=manual__2025-09-17T17:44:20.448611+00:00, execution_date=20250917T174420, start_date=20250917T174507, end_date=20250917T174508
+[2025-09-17T23:30:08.347+0545] {logging_mixin.py:190} INFO - Task instance in success state
+[2025-09-17T23:30:08.347+0545] {logging_mixin.py:190} INFO -  Previous state of the Task instance: running
+[2025-09-17T23:30:08.348+0545] {logging_mixin.py:190} INFO - Dag name:telco_ml_full_pipeline_dag queued_at:2025-09-17 17:44:20.471705+00:00
+[2025-09-17T23:30:08.348+0545] {logging_mixin.py:190} INFO - Task hostname:kali-MacBookPro12-1 operator:PythonOperator
+[2025-09-17T23:30:08.382+0545] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2025-09-17T23:30:08.404+0545] {taskinstance.py:3901} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-09-17T23:30:08.431+0545] {local_task_job_runner.py:245} INFO - ::endgroup::

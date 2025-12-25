@@ -1,0 +1,521 @@
+[2025-09-16T10:17:18.403+0545] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-09-16T10:17:18.420+0545] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: telco_ml_full_pipeline_dag.ge_validate_telco_data manual__2025-09-16T04:31:31.997030+00:00 [queued]>
+[2025-09-16T10:17:18.431+0545] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: telco_ml_full_pipeline_dag.ge_validate_telco_data manual__2025-09-16T04:31:31.997030+00:00 [queued]>
+[2025-09-16T10:17:18.432+0545] {taskinstance.py:2867} INFO - Starting attempt 1 of 2
+[2025-09-16T10:17:18.475+0545] {taskinstance.py:2890} INFO - Executing <Task(PythonOperator): ge_validate_telco_data> on 2025-09-16 04:31:31.997030+00:00
+[2025-09-16T10:17:18.485+0545] {standard_task_runner.py:72} INFO - Started process 23870 to run task
+[2025-09-16T10:17:18.489+0545] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'telco_ml_full_pipeline_dag', 'ge_validate_telco_data', 'manual__2025-09-16T04:31:31.997030+00:00', '--job-id', '165', '--raw', '--subdir', 'DAGS_FOLDER/telco.py', '--cfg-path', '/tmp/tmp81whccis']
+[2025-09-16T10:17:18.490+0545] {standard_task_runner.py:105} INFO - Job 165: Subtask ge_validate_telco_data
+[2025-09-16T10:17:18.559+0545] {task_command.py:467} INFO - Running <TaskInstance: telco_ml_full_pipeline_dag.ge_validate_telco_data manual__2025-09-16T04:31:31.997030+00:00 [running]> on host kali-MacBookPro12-1
+[2025-09-16T10:17:18.676+0545] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_EMAIL='dipesh_24152362@sunway.edu.np' AIRFLOW_CTX_DAG_OWNER='dipesh' AIRFLOW_CTX_DAG_ID='telco_ml_full_pipeline_dag' AIRFLOW_CTX_TASK_ID='ge_validate_telco_data' AIRFLOW_CTX_EXECUTION_DATE='2025-09-16T04:31:31.997030+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-09-16T04:31:31.997030+00:00'
+[2025-09-16T10:17:18.678+0545] {logging_mixin.py:190} INFO - Task instance is in running state
+[2025-09-16T10:17:18.678+0545] {logging_mixin.py:190} INFO -  Previous state of the Task instance: queued
+[2025-09-16T10:17:18.678+0545] {logging_mixin.py:190} INFO - Current task name:ge_validate_telco_data state:running start_date:2025-09-16 04:32:18.421244+00:00
+[2025-09-16T10:17:18.678+0545] {logging_mixin.py:190} INFO - Dag name:telco_ml_full_pipeline_dag and current dag run status:running
+[2025-09-16T10:17:18.678+0545] {taskinstance.py:732} INFO - ::endgroup::
+[2025-09-16T10:17:18.712+0545] {context_factory.py:390} INFO - Could not find local file-backed GX project
+[2025-09-16T10:17:18.713+0545] {base.py:2153} INFO - Created temporary directory '/tmp/tmp05so3gt9' for ephemeral docs site
+[2025-09-16T10:17:18.715+0545] {config.py:187} INFO - Loading 'datasources' ->
+[]
+[2025-09-16T10:17:18.881+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1518 UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+[2025-09-16T10:17:18.884+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-16T10:17:18.884+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-16T10:17:18.885+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 1283.45it/s]
+[2025-09-16T10:17:18.885+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 752.21it/s] 
+[2025-09-16T10:17:18.886+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1112.25it/s]
+[2025-09-16T10:17:18.886+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 902.10it/s] 
+[2025-09-16T10:17:18.887+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 770.94it/s]
+[2025-09-16T10:17:18.887+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 608.97it/s]
+[2025-09-16T10:17:18.890+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1518 UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+[2025-09-16T10:17:18.892+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-16T10:17:18.892+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-16T10:17:18.892+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 1637.12it/s]
+[2025-09-16T10:17:18.893+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 912.20it/s] 
+[2025-09-16T10:17:18.893+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1290.36it/s]
+[2025-09-16T10:17:18.894+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1062.52it/s]
+[2025-09-16T10:17:18.894+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 946.90it/s] 
+[2025-09-16T10:17:18.894+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 849.05it/s]
+[2025-09-16T10:17:18.896+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1518 UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+[2025-09-16T10:17:18.897+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-16T10:17:18.897+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-16T10:17:18.898+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 1754.20it/s]
+[2025-09-16T10:17:18.898+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 940.22it/s] 
+[2025-09-16T10:17:18.899+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1345.41it/s]
+[2025-09-16T10:17:18.899+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1095.98it/s]
+[2025-09-16T10:17:18.899+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 980.21it/s] 
+[2025-09-16T10:17:18.900+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 883.66it/s]
+[2025-09-16T10:17:18.901+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1518 UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+[2025-09-16T10:17:18.902+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-16T10:17:18.903+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-16T10:17:18.904+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 1105.22it/s]
+[2025-09-16T10:17:18.905+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 513.13it/s] 
+[2025-09-16T10:17:18.906+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 704.33it/s]
+[2025-09-16T10:17:18.906+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 555.68it/s]
+[2025-09-16T10:17:18.907+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 502.40it/s]
+[2025-09-16T10:17:18.907+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 473.16it/s]
+[2025-09-16T10:17:18.909+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1518 UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+[2025-09-16T10:17:18.910+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-16T10:17:18.910+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-16T10:17:18.911+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 1738.21it/s]
+[2025-09-16T10:17:18.911+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 934.77it/s] 
+[2025-09-16T10:17:18.912+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1335.55it/s]
+[2025-09-16T10:17:18.912+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1092.41it/s]
+[2025-09-16T10:17:18.912+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 975.08it/s] 
+[2025-09-16T10:17:18.913+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 879.68it/s]
+[2025-09-16T10:17:18.914+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1518 UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+[2025-09-16T10:17:18.915+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-16T10:17:18.916+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-16T10:17:18.916+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 1754.94it/s]
+[2025-09-16T10:17:18.917+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 968.44it/s] 
+[2025-09-16T10:17:18.917+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1374.28it/s]
+[2025-09-16T10:17:18.917+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1125.08it/s]
+[2025-09-16T10:17:18.918+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1003.90it/s]
+[2025-09-16T10:17:18.918+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 902.78it/s] 
+[2025-09-16T10:17:18.919+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1518 UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+[2025-09-16T10:17:18.921+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-16T10:17:18.922+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-16T10:17:18.923+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 1076.84it/s]
+[2025-09-16T10:17:18.923+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 642.90it/s] 
+[2025-09-16T10:17:18.924+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 958.59it/s]
+[2025-09-16T10:17:18.924+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 803.97it/s]
+[2025-09-16T10:17:18.925+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 733.72it/s]
+[2025-09-16T10:17:18.925+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 676.77it/s]
+[2025-09-16T10:17:18.926+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1518 UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+[2025-09-16T10:17:18.928+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-16T10:17:18.928+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-16T10:17:18.928+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 1621.30it/s]
+[2025-09-16T10:17:18.929+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 915.39it/s] 
+[2025-09-16T10:17:18.929+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1307.86it/s]
+[2025-09-16T10:17:18.930+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1081.98it/s]
+[2025-09-16T10:17:18.930+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 969.89it/s] 
+[2025-09-16T10:17:18.930+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 869.65it/s]
+[2025-09-16T10:17:18.932+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1518 UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+[2025-09-16T10:17:18.933+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-16T10:17:18.933+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-16T10:17:18.934+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 1763.79it/s]
+[2025-09-16T10:17:18.934+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 958.26it/s] 
+[2025-09-16T10:17:18.935+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1373.61it/s]
+[2025-09-16T10:17:18.935+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1119.97it/s]
+[2025-09-16T10:17:18.935+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 999.00it/s] 
+[2025-09-16T10:17:18.936+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 899.29it/s]
+[2025-09-16T10:17:18.937+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1518 UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+[2025-09-16T10:17:18.939+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-16T10:17:18.940+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-16T10:17:18.940+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 1493.70it/s]
+[2025-09-16T10:17:18.941+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 772.72it/s] 
+[2025-09-16T10:17:18.941+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1121.92it/s]
+[2025-09-16T10:17:18.942+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 937.07it/s] 
+[2025-09-16T10:17:18.942+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 842.06it/s]
+[2025-09-16T10:17:18.942+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 763.78it/s]
+[2025-09-16T10:17:18.944+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1518 UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+[2025-09-16T10:17:18.945+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-16T10:17:18.945+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-16T10:17:18.946+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 1779.51it/s]
+[2025-09-16T10:17:18.946+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 957.60it/s] 
+[2025-09-16T10:17:18.947+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1370.02it/s]
+[2025-09-16T10:17:18.947+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1115.95it/s]
+[2025-09-16T10:17:18.947+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 996.39it/s] 
+[2025-09-16T10:17:18.948+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 896.79it/s]
+[2025-09-16T10:17:18.949+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1518 UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+[2025-09-16T10:17:18.950+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-16T10:17:18.951+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-16T10:17:18.951+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 1751.28it/s]
+[2025-09-16T10:17:18.952+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 964.65it/s] 
+[2025-09-16T10:17:18.952+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1371.14it/s]
+[2025-09-16T10:17:18.952+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1124.63it/s]
+[2025-09-16T10:17:18.953+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1004.14it/s]
+[2025-09-16T10:17:18.953+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 903.07it/s] 
+[2025-09-16T10:17:18.955+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1518 UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+[2025-09-16T10:17:18.957+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-16T10:17:18.957+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-16T10:17:18.958+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 1346.49it/s]
+[2025-09-16T10:17:18.959+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 781.79it/s] 
+[2025-09-16T10:17:18.959+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1103.33it/s]
+[2025-09-16T10:17:18.959+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 919.70it/s] 
+[2025-09-16T10:17:18.960+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 828.10it/s]
+[2025-09-16T10:17:18.960+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 751.26it/s]
+[2025-09-16T10:17:18.961+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1518 UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+[2025-09-16T10:17:18.963+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-16T10:17:18.963+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-16T10:17:18.964+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 1663.75it/s]
+[2025-09-16T10:17:18.964+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 916.99it/s] 
+[2025-09-16T10:17:18.965+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1314.01it/s]
+[2025-09-16T10:17:18.965+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1073.26it/s]
+[2025-09-16T10:17:18.965+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 954.44it/s] 
+[2025-09-16T10:17:18.965+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 858.08it/s]
+[2025-09-16T10:17:18.967+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1518 UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+[2025-09-16T10:17:18.968+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-16T10:17:18.969+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-16T10:17:18.969+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 1660.45it/s]
+[2025-09-16T10:17:18.970+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 920.81it/s] 
+[2025-09-16T10:17:18.970+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1118.03it/s]
+[2025-09-16T10:17:18.971+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 787.74it/s] 
+[2025-09-16T10:17:18.972+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 670.50it/s]
+[2025-09-16T10:17:18.972+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 597.56it/s]
+[2025-09-16T10:17:18.974+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1518 UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+[2025-09-16T10:17:18.975+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-16T10:17:18.976+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-16T10:17:18.976+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 1711.96it/s]
+[2025-09-16T10:17:18.977+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 938.32it/s] 
+[2025-09-16T10:17:18.977+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1337.90it/s]
+[2025-09-16T10:17:18.977+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1101.01it/s]
+[2025-09-16T10:17:18.978+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 984.58it/s] 
+[2025-09-16T10:17:18.978+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 887.78it/s]
+[2025-09-16T10:17:18.979+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1518 UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+[2025-09-16T10:17:18.981+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-16T10:17:18.981+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-16T10:17:18.981+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 1731.75it/s]
+[2025-09-16T10:17:18.982+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 964.87it/s] 
+[2025-09-16T10:17:18.982+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1365.56it/s]
+[2025-09-16T10:17:18.983+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1121.62it/s]
+[2025-09-16T10:17:18.983+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 998.17it/s] 
+[2025-09-16T10:17:18.983+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 890.60it/s]
+[2025-09-16T10:17:18.985+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1518 UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+[2025-09-16T10:17:18.986+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-16T10:17:18.986+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-16T10:17:18.987+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 979.75it/s]
+[2025-09-16T10:17:18.988+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 549.64it/s]
+[2025-09-16T10:17:18.989+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 801.13it/s]
+[2025-09-16T10:17:18.990+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 639.47it/s]
+[2025-09-16T10:17:18.990+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 583.76it/s]
+[2025-09-16T10:17:18.990+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 542.43it/s]
+[2025-09-16T10:17:18.992+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1518 UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+[2025-09-16T10:17:18.993+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-16T10:17:18.993+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/2 [00:00<?, ?it/s]
+[2025-09-16T10:17:18.994+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 1696.04it/s]
+[2025-09-16T10:17:18.994+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 1/2 [00:00<00:00, 917.19it/s] 
+[2025-09-16T10:17:18.995+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1331.31it/s]
+[2025-09-16T10:17:18.995+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 1091.70it/s]
+[2025-09-16T10:17:18.995+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 977.81it/s] 
+[2025-09-16T10:17:18.996+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 2/2 [00:00<00:00, 881.90it/s]
+[2025-09-16T10:17:18.997+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1518 UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+[2025-09-16T10:17:19.006+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/6 [00:00<?, ?it/s]
+[2025-09-16T10:17:19.007+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/6 [00:00<?, ?it/s]
+[2025-09-16T10:17:19.008+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  33%|###3      | 2/6 [00:00<00:00, 2248.96it/s]
+[2025-09-16T10:17:19.010+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  33%|###3      | 2/6 [00:00<00:00, 683.89it/s] 
+[2025-09-16T10:17:19.010+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 3/6 [00:00<00:00, 882.76it/s]
+[2025-09-16T10:17:19.012+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 3/6 [00:00<00:00, 578.63it/s]
+[2025-09-16T10:17:19.013+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  67%|######6   | 4/6 [00:00<00:00, 626.53it/s]
+[2025-09-16T10:17:19.015+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  67%|######6   | 4/6 [00:00<00:00, 505.35it/s]
+[2025-09-16T10:17:19.016+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 6/6 [00:00<00:00, 626.00it/s]
+[2025-09-16T10:17:19.017+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 6/6 [00:00<00:00, 573.91it/s]
+[2025-09-16T10:17:19.017+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 6/6 [00:00<00:00, 561.32it/s]
+[2025-09-16T10:17:19.018+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 6/6 [00:00<00:00, 549.53it/s]
+[2025-09-16T10:17:19.021+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1518 UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+[2025-09-16T10:17:19.030+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/6 [00:00<?, ?it/s]
+[2025-09-16T10:17:19.030+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/6 [00:00<?, ?it/s]
+[2025-09-16T10:17:19.031+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  33%|###3      | 2/6 [00:00<00:00, 2812.14it/s]
+[2025-09-16T10:17:19.033+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  33%|###3      | 2/6 [00:00<00:00, 759.15it/s] 
+[2025-09-16T10:17:19.033+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 3/6 [00:00<00:00, 979.60it/s]
+[2025-09-16T10:17:19.035+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  50%|#####     | 3/6 [00:00<00:00, 623.81it/s]
+[2025-09-16T10:17:19.036+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  67%|######6   | 4/6 [00:00<00:00, 681.83it/s]
+[2025-09-16T10:17:19.038+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  67%|######6   | 4/6 [00:00<00:00, 497.65it/s]
+[2025-09-16T10:17:19.040+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 6/6 [00:00<00:00, 596.23it/s]
+[2025-09-16T10:17:19.041+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 6/6 [00:00<00:00, 540.26it/s]
+[2025-09-16T10:17:19.042+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 6/6 [00:00<00:00, 527.09it/s]
+[2025-09-16T10:17:19.042+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 6/6 [00:00<00:00, 516.39it/s]
+[2025-09-16T10:17:19.045+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1518 UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+[2025-09-16T10:17:19.060+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-16T10:17:19.060+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-16T10:17:19.061+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 2283.24it/s]
+[2025-09-16T10:17:19.065+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 432.78it/s] 
+[2025-09-16T10:17:19.065+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 590.03it/s]
+[2025-09-16T10:17:19.068+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 356.54it/s]
+[2025-09-16T10:17:19.072+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 404.46it/s]
+[2025-09-16T10:17:19.076+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  62%|######2   | 5/8 [00:00<00:00, 323.23it/s]
+[2025-09-16T10:17:19.079+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 423.68it/s]
+[2025-09-16T10:17:19.080+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 392.43it/s]
+[2025-09-16T10:17:19.081+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 387.88it/s]
+[2025-09-16T10:17:19.081+0545] {logging_mixin.py:190} WARNING - Calculating Metrics: 100%|##########| 8/8 [00:00<00:00, 383.58it/s]
+[2025-09-16T10:17:19.085+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py:1518 UserWarning: `result_format` configured at the Validator-level will not be persisted. Please add the configuration to your Checkpoint config or checkpoint_run() method instead.
+[2025-09-16T10:17:19.100+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-16T10:17:19.101+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]
+[2025-09-16T10:17:19.101+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 2801.81it/s]
+[2025-09-16T10:17:19.106+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  25%|##5       | 2/8 [00:00<00:00, 370.62it/s] 
+[2025-09-16T10:17:19.107+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 498.02it/s]
+[2025-09-16T10:17:19.111+0545] {logging_mixin.py:190} WARNING - Calculating Metrics:  38%|###7      | 3/8 [00:00<00:00, 300.37it/s]
+[2025-09-16T10:17:19.115+0545] {taskinstance.py:3313} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/execution_engine/execution_engine.py", line 548, in _process_direct_and_bundled_metric_computation_configurations
+    ] = metric_computation_configuration.metric_fn(  # type: ignore[misc] # F not callable
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/metrics/metric_provider.py", line 100, in inner_func
+    return metric_fn(*args, **kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/metrics/map_metric_provider/column_condition_partial.py", line 119, in inner_func
+    meets_expectation_series = metric_fn(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/metrics/column_map_metrics/column_values_between.py", line 154, in _pandas
+    return temp_column.map(is_between)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/pandas/core/series.py", line 4397, in map
+    new_values = self._map_values(arg, na_action=na_action)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/pandas/core/base.py", line 924, in _map_values
+    new_values = map_f(values, mapper)
+  File "pandas/_libs/lib.pyx", line 2834, in pandas._libs.lib.map_infer
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/metrics/column_map_metrics/column_values_between.py", line 142, in is_between
+    raise TypeError(
+TypeError: Column values, min_value, and max_value must either be None or of the same type.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 768, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 734, in _execute_callable
+    return ExecutionCallableRunner(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/baseoperator.py", line 424, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/operators/python.py", line 238, in execute
+    return_value = self.execute_callable()
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/operators/python.py", line 256, in execute_callable
+    return runner.run(*self.op_args, **self.op_kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+  File "/home/kali/airflow/dags/telco.py", line 272, in ge_validation_telco
+    validator.expect_column_values_to_be_between("TotalCharges", min_value=0, mostly=0.99)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/validator/validator.py", line 590, in inst_expectation
+    raise err
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/validator/validator.py", line 553, in inst_expectation
+    validation_result = expectation.validate(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py", line 1314, in validate
+    ] = validator.graph_validate(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/validator/validator.py", line 1065, in graph_validate
+    raise err
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/validator/validator.py", line 1044, in graph_validate
+    ) = self._resolve_suite_level_graph_and_process_metric_evaluation_errors(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/validator/validator.py", line 1200, in _resolve_suite_level_graph_and_process_metric_evaluation_errors
+    ) = self._metrics_calculator.resolve_validation_graph(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/validator/metrics_calculator.py", line 274, in resolve_validation_graph
+    resolved_metrics, aborted_metrics_info = graph.resolve(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/validator/validation_graph.py", line 202, in resolve
+    aborted_metrics_info: _AbortedMetricsInfoDict = self._resolve(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/validator/validation_graph.py", line 302, in _resolve
+    raise err
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/validator/validation_graph.py", line 269, in _resolve
+    self._execution_engine.resolve_metrics(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/execution_engine/execution_engine.py", line 283, in resolve_metrics
+    return self._process_direct_and_bundled_metric_computation_configurations(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/execution_engine/execution_engine.py", line 552, in _process_direct_and_bundled_metric_computation_configurations
+    raise gx_exceptions.MetricResolutionError(
+great_expectations.exceptions.exceptions.MetricResolutionError: Column values, min_value, and max_value must either be None or of the same type.
+[2025-09-16T10:17:19.128+0545] {logging_mixin.py:190} INFO - Task instance in failure state
+[2025-09-16T10:17:19.128+0545] {logging_mixin.py:190} INFO - Task start:2025-09-16 04:32:18.421244+00:00 end:2025-09-16 04:32:19.128143+00:00 duration:0.706899
+[2025-09-16T10:17:19.129+0545] {logging_mixin.py:190} INFO - Task:<Task(PythonOperator): ge_validate_telco_data> dag:<DAG: telco_ml_full_pipeline_dag> dagrun:<DagRun telco_ml_full_pipeline_dag @ 2025-09-16 04:31:31.997030+00:00: manual__2025-09-16T04:31:31.997030+00:00, state:running, queued_at: 2025-09-16 04:31:32.018174+00:00. externally triggered: True>
+[2025-09-16T10:17:19.129+0545] {logging_mixin.py:190} INFO - Failure caused by Column values, min_value, and max_value must either be None or of the same type.
+[2025-09-16T10:17:19.129+0545] {taskinstance.py:1226} INFO - Marking task as UP_FOR_RETRY. dag_id=telco_ml_full_pipeline_dag, task_id=ge_validate_telco_data, run_id=manual__2025-09-16T04:31:31.997030+00:00, execution_date=20250916T043131, start_date=20250916T043218, end_date=20250916T043219
+[2025-09-16T10:17:19.141+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/email.py:155 RemovedInAirflow3Warning: Fetching SMTP credentials from configuration variables will be deprecated in a future release. Please set credentials using a connection instead.
+[2025-09-16T10:17:19.142+0545] {configuration.py:1074} WARNING - section/key [smtp/smtp_user] not found in config
+[2025-09-16T10:17:19.142+0545] {email.py:272} INFO - Email alerting: attempt 1
+[2025-09-16T10:17:19.145+0545] {configuration.py:1074} WARNING - section/key [smtp/smtp_user] not found in config
+[2025-09-16T10:17:19.145+0545] {email.py:272} INFO - Email alerting: attempt 1
+[2025-09-16T10:17:19.145+0545] {taskinstance.py:1235} ERROR - Failed to send email to: ['dipesh_24152362@sunway.edu.np']
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/execution_engine/execution_engine.py", line 548, in _process_direct_and_bundled_metric_computation_configurations
+    ] = metric_computation_configuration.metric_fn(  # type: ignore[misc] # F not callable
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/metrics/metric_provider.py", line 100, in inner_func
+    return metric_fn(*args, **kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/metrics/map_metric_provider/column_condition_partial.py", line 119, in inner_func
+    meets_expectation_series = metric_fn(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/metrics/column_map_metrics/column_values_between.py", line 154, in _pandas
+    return temp_column.map(is_between)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/pandas/core/series.py", line 4397, in map
+    new_values = self._map_values(arg, na_action=na_action)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/pandas/core/base.py", line 924, in _map_values
+    new_values = map_f(values, mapper)
+  File "pandas/_libs/lib.pyx", line 2834, in pandas._libs.lib.map_infer
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/metrics/column_map_metrics/column_values_between.py", line 142, in is_between
+    raise TypeError(
+TypeError: Column values, min_value, and max_value must either be None or of the same type.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 274, in _run_raw_task
+    TaskInstance._execute_task_with_callbacks(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 3161, in _execute_task_with_callbacks
+    result = self._execute_task(context, task_orig)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 3185, in _execute_task
+    return _execute_task(self, context, task_orig)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 768, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 734, in _execute_callable
+    return ExecutionCallableRunner(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/baseoperator.py", line 424, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/operators/python.py", line 238, in execute
+    return_value = self.execute_callable()
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/operators/python.py", line 256, in execute_callable
+    return runner.run(*self.op_args, **self.op_kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+  File "/home/kali/airflow/dags/telco.py", line 272, in ge_validation_telco
+    validator.expect_column_values_to_be_between("TotalCharges", min_value=0, mostly=0.99)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/validator/validator.py", line 590, in inst_expectation
+    raise err
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/validator/validator.py", line 553, in inst_expectation
+    validation_result = expectation.validate(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py", line 1314, in validate
+    ] = validator.graph_validate(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/validator/validator.py", line 1065, in graph_validate
+    raise err
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/validator/validator.py", line 1044, in graph_validate
+    ) = self._resolve_suite_level_graph_and_process_metric_evaluation_errors(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/validator/validator.py", line 1200, in _resolve_suite_level_graph_and_process_metric_evaluation_errors
+    ) = self._metrics_calculator.resolve_validation_graph(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/validator/metrics_calculator.py", line 274, in resolve_validation_graph
+    resolved_metrics, aborted_metrics_info = graph.resolve(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/validator/validation_graph.py", line 202, in resolve
+    aborted_metrics_info: _AbortedMetricsInfoDict = self._resolve(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/validator/validation_graph.py", line 302, in _resolve
+    raise err
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/validator/validation_graph.py", line 269, in _resolve
+    self._execution_engine.resolve_metrics(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/execution_engine/execution_engine.py", line 283, in resolve_metrics
+    return self._process_direct_and_bundled_metric_computation_configurations(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/execution_engine/execution_engine.py", line 552, in _process_direct_and_bundled_metric_computation_configurations
+    raise gx_exceptions.MetricResolutionError(
+great_expectations.exceptions.exceptions.MetricResolutionError: Column values, min_value, and max_value must either be None or of the same type.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 1443, in _email_alert
+    send_email(task.email, subject, html_content)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/email.py", line 80, in send_email
+    return backend(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/email.py", line 155, in send_email_smtp
+    send_mime_email(e_from=mail_from, e_to=recipients, mime_msg=msg, conn_id=conn_id, dryrun=dryrun)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/email.py", line 274, in send_mime_email
+    smtp_conn = _get_smtp_connection(smtp_host, smtp_port, smtp_timeout, smtp_ssl)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/email.py", line 318, in _get_smtp_connection
+    return smtplib.SMTP(host=host, port=port, timeout=timeout)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/smtplib.py", line 339, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/smtplib.py", line 310, in _get_socket
+    return socket.create_connection((host, port), timeout,
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/socket.py", line 820, in create_connection
+    raise err
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/socket.py", line 808, in create_connection
+    sock.connect(sa)
+ConnectionRefusedError: [Errno 111] Connection refused
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 1233, in _handle_failure
+    task_instance.email_alert(error, failure_context["task"])
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 3611, in email_alert
+    _email_alert(task_instance=self, exception=exception, task=task)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 1445, in _email_alert
+    send_email(task.email, subject, html_content_err)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/email.py", line 80, in send_email
+    return backend(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/email.py", line 155, in send_email_smtp
+    send_mime_email(e_from=mail_from, e_to=recipients, mime_msg=msg, conn_id=conn_id, dryrun=dryrun)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/email.py", line 274, in send_mime_email
+    smtp_conn = _get_smtp_connection(smtp_host, smtp_port, smtp_timeout, smtp_ssl)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/email.py", line 318, in _get_smtp_connection
+    return smtplib.SMTP(host=host, port=port, timeout=timeout)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/smtplib.py", line 339, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/smtplib.py", line 310, in _get_socket
+    return socket.create_connection((host, port), timeout,
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/socket.py", line 820, in create_connection
+    raise err
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/socket.py", line 808, in create_connection
+    sock.connect(sa)
+ConnectionRefusedError: [Errno 111] Connection refused
+[2025-09-16T10:17:19.182+0545] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2025-09-16T10:17:19.182+0545] {standard_task_runner.py:124} ERROR - Failed to execute job 165 for task ge_validate_telco_data (Column values, min_value, and max_value must either be None or of the same type.; 23870)
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/execution_engine/execution_engine.py", line 548, in _process_direct_and_bundled_metric_computation_configurations
+    ] = metric_computation_configuration.metric_fn(  # type: ignore[misc] # F not callable
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/metrics/metric_provider.py", line 100, in inner_func
+    return metric_fn(*args, **kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/metrics/map_metric_provider/column_condition_partial.py", line 119, in inner_func
+    meets_expectation_series = metric_fn(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/metrics/column_map_metrics/column_values_between.py", line 154, in _pandas
+    return temp_column.map(is_between)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/pandas/core/series.py", line 4397, in map
+    new_values = self._map_values(arg, na_action=na_action)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/pandas/core/base.py", line 924, in _map_values
+    new_values = map_f(values, mapper)
+  File "pandas/_libs/lib.pyx", line 2834, in pandas._libs.lib.map_infer
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/metrics/column_map_metrics/column_values_between.py", line 142, in is_between
+    raise TypeError(
+TypeError: Column values, min_value, and max_value must either be None or of the same type.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/task/task_runner/standard_task_runner.py", line 117, in _start_by_fork
+    ret = args.func(args, dag=self.dag)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/cli/cli_config.py", line 49, in command
+    return func(*args, **kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/cli.py", line 116, in wrapper
+    return f(*args, **kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/cli/commands/task_command.py", line 483, in task_run
+    task_return_code = _run_task_by_selected_method(args, _dag, ti)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/cli/commands/task_command.py", line 256, in _run_task_by_selected_method
+    return _run_raw_task(args, ti)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/cli/commands/task_command.py", line 341, in _run_raw_task
+    return ti._run_raw_task(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/session.py", line 97, in wrapper
+    return func(*args, session=session, **kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 3006, in _run_raw_task
+    return _run_raw_task(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 274, in _run_raw_task
+    TaskInstance._execute_task_with_callbacks(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 3161, in _execute_task_with_callbacks
+    result = self._execute_task(context, task_orig)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 3185, in _execute_task
+    return _execute_task(self, context, task_orig)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 768, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 734, in _execute_callable
+    return ExecutionCallableRunner(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/baseoperator.py", line 424, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/operators/python.py", line 238, in execute
+    return_value = self.execute_callable()
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/operators/python.py", line 256, in execute_callable
+    return runner.run(*self.op_args, **self.op_kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+  File "/home/kali/airflow/dags/telco.py", line 272, in ge_validation_telco
+    validator.expect_column_values_to_be_between("TotalCharges", min_value=0, mostly=0.99)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/validator/validator.py", line 590, in inst_expectation
+    raise err
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/validator/validator.py", line 553, in inst_expectation
+    validation_result = expectation.validate(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/expectations/expectation.py", line 1314, in validate
+    ] = validator.graph_validate(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/validator/validator.py", line 1065, in graph_validate
+    raise err
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/validator/validator.py", line 1044, in graph_validate
+    ) = self._resolve_suite_level_graph_and_process_metric_evaluation_errors(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/validator/validator.py", line 1200, in _resolve_suite_level_graph_and_process_metric_evaluation_errors
+    ) = self._metrics_calculator.resolve_validation_graph(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/validator/metrics_calculator.py", line 274, in resolve_validation_graph
+    resolved_metrics, aborted_metrics_info = graph.resolve(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/validator/validation_graph.py", line 202, in resolve
+    aborted_metrics_info: _AbortedMetricsInfoDict = self._resolve(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/validator/validation_graph.py", line 302, in _resolve
+    raise err
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/validator/validation_graph.py", line 269, in _resolve
+    self._execution_engine.resolve_metrics(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/execution_engine/execution_engine.py", line 283, in resolve_metrics
+    return self._process_direct_and_bundled_metric_computation_configurations(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/great_expectations/execution_engine/execution_engine.py", line 552, in _process_direct_and_bundled_metric_computation_configurations
+    raise gx_exceptions.MetricResolutionError(
+great_expectations.exceptions.exceptions.MetricResolutionError: Column values, min_value, and max_value must either be None or of the same type.
+[2025-09-16T10:17:19.223+0545] {local_task_job_runner.py:266} INFO - Task exited with return code 1
+[2025-09-16T10:17:19.262+0545] {taskinstance.py:3901} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-09-16T10:17:19.263+0545] {local_task_job_runner.py:245} INFO - ::endgroup::

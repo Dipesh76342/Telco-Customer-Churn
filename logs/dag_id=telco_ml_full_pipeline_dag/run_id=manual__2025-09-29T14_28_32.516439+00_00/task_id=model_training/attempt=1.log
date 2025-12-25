@@ -1,0 +1,36 @@
+[2025-09-29T20:14:34.176+0545] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-09-29T20:14:34.189+0545] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: telco_ml_full_pipeline_dag.model_training manual__2025-09-29T14:28:32.516439+00:00 [queued]>
+[2025-09-29T20:14:34.197+0545] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: telco_ml_full_pipeline_dag.model_training manual__2025-09-29T14:28:32.516439+00:00 [queued]>
+[2025-09-29T20:14:34.197+0545] {taskinstance.py:2867} INFO - Starting attempt 1 of 2
+[2025-09-29T20:14:34.232+0545] {taskinstance.py:2890} INFO - Executing <Task(PythonOperator): model_training> on 2025-09-29 14:28:32.516439+00:00
+[2025-09-29T20:14:34.240+0545] {standard_task_runner.py:72} INFO - Started process 5766 to run task
+[2025-09-29T20:14:34.244+0545] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'telco_ml_full_pipeline_dag', 'model_training', 'manual__2025-09-29T14:28:32.516439+00:00', '--job-id', '930', '--raw', '--subdir', 'DAGS_FOLDER/telco.py', '--cfg-path', '/tmp/tmpb8qwxz_e']
+[2025-09-29T20:14:34.245+0545] {standard_task_runner.py:105} INFO - Job 930: Subtask model_training
+[2025-09-29T20:14:34.304+0545] {task_command.py:467} INFO - Running <TaskInstance: telco_ml_full_pipeline_dag.model_training manual__2025-09-29T14:28:32.516439+00:00 [running]> on host kali-MacBookPro12-1
+[2025-09-29T20:14:34.422+0545] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_EMAIL='dipesh_24152362@sunway.edu.np' AIRFLOW_CTX_DAG_OWNER='dipesh' AIRFLOW_CTX_DAG_ID='telco_ml_full_pipeline_dag' AIRFLOW_CTX_TASK_ID='model_training' AIRFLOW_CTX_EXECUTION_DATE='2025-09-29T14:28:32.516439+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-09-29T14:28:32.516439+00:00'
+[2025-09-29T20:14:34.424+0545] {logging_mixin.py:190} INFO - Task instance is in running state
+[2025-09-29T20:14:34.424+0545] {logging_mixin.py:190} INFO -  Previous state of the Task instance: queued
+[2025-09-29T20:14:34.424+0545] {logging_mixin.py:190} INFO - Current task name:model_training state:running start_date:2025-09-29 14:29:34.190121+00:00
+[2025-09-29T20:14:34.425+0545] {logging_mixin.py:190} INFO - Dag name:telco_ml_full_pipeline_dag and current dag run status:running
+[2025-09-29T20:14:34.425+0545] {taskinstance.py:732} INFO - ::endgroup::
+[2025-09-29T20:14:34.429+0545] {telco.py:295} INFO - Redis cache cleared
+[2025-09-29T20:14:34.467+0545] {telco.py:314} INFO - Cached train/test data in Redis
+[2025-09-29T20:14:34.576+0545] {telco.py:319} INFO - Started MLflow run: 8c78d643500f4ec5a20344601f1a59d5
+[2025-09-29T20:14:34.594+0545] {logging_mixin.py:190} INFO - Fitting 3 folds for each of 8 candidates, totalling 24 fits
+[2025-09-29T20:14:41.563+0545] {telco.py:362} INFO - Best Params: {'xgb__colsample_bytree': 0.85, 'xgb__learning_rate': 0.07, 'xgb__max_depth': 5, 'xgb__n_estimators': 300, 'xgb__reg_alpha': 0.05, 'xgb__reg_lambda': 1, 'xgb__subsample': 0.85}, CV F1: 0.8051497699876314
+[2025-09-29T20:14:41.630+0545] {telco.py:371} INFO - Model cached in Redis
+[2025-09-29T20:14:47.239+0545] {logging_mixin.py:190} WARNING - 2025/09/29 20:14:47 WARNING mlflow.models.model: Model logged without a signature and input example. Please set `input_example` parameter when logging the model to auto infer the model signature.
+[2025-09-29T20:14:47.279+0545] {logging_mixin.py:190} WARNING - Registered model 'Telco_XGB_Model' already exists. Creating a new version of this model...
+[2025-09-29T20:14:47.310+0545] {logging_mixin.py:190} WARNING - Created version '5' of model 'Telco_XGB_Model'.
+[2025-09-29T20:14:47.321+0545] {logging_mixin.py:190} WARNING - /home/kali/airflow/dags/telco.py:376 FutureWarning: ``mlflow.tracking.client.MlflowClient.get_latest_versions`` is deprecated since 2.9.0. Model registry stages will be removed in a future major release. To learn more about the deprecation of model registry stages, see our migration guide here: https://mlflow.org/docs/latest/model-registry.html#migrating-from-stages
+[2025-09-29T20:14:47.650+0545] {telco.py:423} INFO - Model training completed successfully with XGBoost + GridSearchCV
+[2025-09-29T20:14:47.656+0545] {python.py:240} INFO - Done. Returned value was: True
+[2025-09-29T20:14:47.735+0545] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2025-09-29T20:14:47.735+0545] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=telco_ml_full_pipeline_dag, task_id=model_training, run_id=manual__2025-09-29T14:28:32.516439+00:00, execution_date=20250929T142832, start_date=20250929T142934, end_date=20250929T142947
+[2025-09-29T20:14:47.850+0545] {logging_mixin.py:190} INFO - Task instance in success state
+[2025-09-29T20:14:47.851+0545] {logging_mixin.py:190} INFO -  Previous state of the Task instance: running
+[2025-09-29T20:14:47.851+0545] {logging_mixin.py:190} INFO - Dag name:telco_ml_full_pipeline_dag queued_at:2025-09-29 14:28:32.542159+00:00
+[2025-09-29T20:14:47.852+0545] {logging_mixin.py:190} INFO - Task hostname:kali-MacBookPro12-1 operator:PythonOperator
+[2025-09-29T20:14:47.908+0545] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2025-09-29T20:14:47.951+0545] {taskinstance.py:3901} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-09-29T20:14:47.986+0545] {local_task_job_runner.py:245} INFO - ::endgroup::

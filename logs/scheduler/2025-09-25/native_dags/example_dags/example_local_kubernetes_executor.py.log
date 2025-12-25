@@ -1,0 +1,1001 @@
+[2025-09-25T12:12:00.417+0545] {processor.py:186} INFO - Started process (PID=11935) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:12:00.417+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T12:12:00.419+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:12:00.419+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:12:00.422+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:12:00.422+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T12:12:00.422+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:12:00.422+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T12:12:00.423+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:12:00.432+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.021 seconds
+[2025-09-25T12:13:17.692+0545] {processor.py:186} INFO - Started process (PID=12107) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:13:17.694+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T12:13:17.696+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:13:17.696+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:13:17.701+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:13:17.700+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T12:13:17.701+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:13:17.701+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T12:13:17.702+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:13:17.710+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.026 seconds
+[2025-09-25T12:14:34.965+0545] {processor.py:186} INFO - Started process (PID=12261) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:14:34.967+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T12:14:34.969+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:14:34.969+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:14:34.974+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:14:34.973+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T12:14:34.974+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:14:34.974+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T12:14:34.974+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:14:34.983+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.023 seconds
+[2025-09-25T12:15:43.888+0545] {processor.py:186} INFO - Started process (PID=12392) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:15:43.890+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T12:15:43.893+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:15:43.893+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:15:43.896+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:15:43.896+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T12:15:43.897+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:15:43.897+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T12:15:43.897+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:15:43.905+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.023 seconds
+[2025-09-25T12:16:55.951+0545] {processor.py:186} INFO - Started process (PID=12543) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:16:55.953+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T12:16:55.956+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:16:55.955+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:16:55.959+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:16:55.959+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T12:16:55.960+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:16:55.959+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T12:16:55.960+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:16:55.971+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.028 seconds
+[2025-09-25T12:18:06.630+0545] {processor.py:186} INFO - Started process (PID=12651) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:18:06.631+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T12:18:06.633+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:18:06.632+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:18:06.636+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:18:06.636+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T12:18:06.636+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:18:06.636+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T12:18:06.637+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:18:06.646+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.023 seconds
+[2025-09-25T12:19:15.386+0545] {processor.py:186} INFO - Started process (PID=12739) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:19:15.388+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T12:19:15.391+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:19:15.390+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:19:15.394+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:19:15.394+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T12:19:15.394+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:19:15.394+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T12:19:15.395+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:19:15.405+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.028 seconds
+[2025-09-25T12:20:22.004+0545] {processor.py:186} INFO - Started process (PID=12839) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:20:22.007+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T12:20:22.010+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:20:22.010+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:20:22.016+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:20:22.015+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T12:20:22.016+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:20:22.016+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T12:20:22.017+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:20:22.031+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.038 seconds
+[2025-09-25T12:21:24.625+0545] {processor.py:186} INFO - Started process (PID=12933) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:21:24.627+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T12:21:24.629+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:21:24.629+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:21:24.633+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:21:24.632+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T12:21:24.633+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:21:24.633+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T12:21:24.633+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:21:24.642+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.024 seconds
+[2025-09-25T12:22:34.227+0545] {processor.py:186} INFO - Started process (PID=13027) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:22:34.229+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T12:22:34.232+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:22:34.232+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:22:34.236+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:22:34.236+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T12:22:34.237+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:22:34.237+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T12:22:34.237+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:22:34.252+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.033 seconds
+[2025-09-25T12:23:54.176+0545] {processor.py:186} INFO - Started process (PID=13126) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:23:54.178+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T12:23:54.180+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:23:54.179+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:23:54.183+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:23:54.183+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T12:23:54.184+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:23:54.184+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T12:23:54.184+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:23:54.193+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.022 seconds
+[2025-09-25T12:25:06.575+0545] {processor.py:186} INFO - Started process (PID=13260) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:25:06.576+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T12:25:06.578+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:25:06.578+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:25:06.581+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:25:06.581+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T12:25:06.581+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:25:06.581+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T12:25:06.582+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:25:06.592+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.024 seconds
+[2025-09-25T12:26:08.746+0545] {processor.py:186} INFO - Started process (PID=13347) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:26:08.748+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T12:26:08.751+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:26:08.750+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:26:08.754+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:26:08.754+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T12:26:08.754+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:26:08.754+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T12:26:08.755+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:26:08.764+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.025 seconds
+[2025-09-25T12:27:23.845+0545] {processor.py:186} INFO - Started process (PID=13455) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:27:23.847+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T12:27:23.849+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:27:23.849+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:27:23.853+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:27:23.852+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T12:27:23.853+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:27:23.853+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T12:27:23.853+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:27:23.861+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.021 seconds
+[2025-09-25T12:28:27.168+0545] {processor.py:186} INFO - Started process (PID=13542) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:28:27.170+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T12:28:27.173+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:28:27.173+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:28:27.179+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:28:27.178+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T12:28:27.179+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:28:27.179+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T12:28:27.179+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:28:27.193+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.033 seconds
+[2025-09-25T12:29:40.210+0545] {processor.py:186} INFO - Started process (PID=13636) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:29:40.212+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T12:29:40.215+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:29:40.214+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:29:40.218+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:29:40.217+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T12:29:40.218+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:29:40.218+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T12:29:40.219+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:29:40.228+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.025 seconds
+[2025-09-25T12:30:47.518+0545] {processor.py:186} INFO - Started process (PID=13736) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:30:47.520+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T12:30:47.523+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:30:47.522+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:30:47.526+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:30:47.526+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T12:30:47.526+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:30:47.526+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T12:30:47.527+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:30:47.537+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.026 seconds
+[2025-09-25T12:31:56.218+0545] {processor.py:186} INFO - Started process (PID=13837) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:31:56.220+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T12:31:56.222+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:31:56.222+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:31:56.226+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:31:56.225+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T12:31:56.226+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:31:56.226+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T12:31:56.226+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:31:56.236+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.025 seconds
+[2025-09-25T12:33:02.589+0545] {processor.py:186} INFO - Started process (PID=13925) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:33:02.591+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T12:33:02.593+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:33:02.592+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:33:02.596+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:33:02.596+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T12:33:02.596+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:33:02.596+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T12:33:02.597+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:33:02.605+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.023 seconds
+[2025-09-25T12:34:14.300+0545] {processor.py:186} INFO - Started process (PID=14014) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:34:14.302+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T12:34:14.304+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:34:14.304+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:34:14.308+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:34:14.307+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T12:34:14.308+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:34:14.308+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T12:34:14.308+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:34:14.318+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.025 seconds
+[2025-09-25T12:35:30.826+0545] {processor.py:186} INFO - Started process (PID=14137) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:35:30.828+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T12:35:30.830+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:35:30.830+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:35:30.833+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:35:30.833+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T12:35:30.834+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:35:30.834+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T12:35:30.834+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:35:30.844+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.025 seconds
+[2025-09-25T12:36:44.147+0545] {processor.py:186} INFO - Started process (PID=14243) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:36:44.149+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T12:36:44.151+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:36:44.151+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:36:44.157+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:36:44.156+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T12:36:44.157+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:36:44.157+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T12:36:44.158+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:36:44.177+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.043 seconds
+[2025-09-25T12:37:54.113+0545] {processor.py:186} INFO - Started process (PID=14662) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:37:54.115+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T12:37:54.117+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:37:54.117+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:37:54.121+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:37:54.121+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T12:37:54.121+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:37:54.121+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T12:37:54.122+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:37:54.132+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.026 seconds
+[2025-09-25T12:39:05.395+0545] {processor.py:186} INFO - Started process (PID=14757) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:39:05.397+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T12:39:05.399+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:39:05.399+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:39:05.402+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:39:05.402+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T12:39:05.403+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:39:05.403+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T12:39:05.403+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:39:05.413+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.025 seconds
+[2025-09-25T12:40:19.404+0545] {processor.py:186} INFO - Started process (PID=14859) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:40:19.406+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T12:40:19.408+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:40:19.408+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:40:19.412+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:40:19.411+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T12:40:19.412+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:40:19.412+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T12:40:19.412+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:40:19.422+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.025 seconds
+[2025-09-25T12:41:31.118+0545] {processor.py:186} INFO - Started process (PID=15006) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:41:31.120+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T12:41:31.122+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:41:31.121+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:41:31.124+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:41:31.124+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T12:41:31.125+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:41:31.125+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T12:41:31.125+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:41:31.133+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.021 seconds
+[2025-09-25T12:42:41.368+0545] {processor.py:186} INFO - Started process (PID=15296) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:42:41.370+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T12:42:41.372+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:42:41.372+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:42:41.376+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:42:41.375+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T12:42:41.376+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:42:41.376+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T12:42:41.376+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:42:41.391+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.028 seconds
+[2025-09-25T12:43:58.916+0545] {processor.py:186} INFO - Started process (PID=15634) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:43:58.918+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T12:43:58.920+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:43:58.920+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:43:58.923+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:43:58.923+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T12:43:58.923+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:43:58.923+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T12:43:58.924+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:43:58.932+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.022 seconds
+[2025-09-25T12:45:06.972+0545] {processor.py:186} INFO - Started process (PID=15760) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:45:06.974+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T12:45:06.977+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:45:06.976+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:45:06.980+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:45:06.980+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T12:45:06.980+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:45:06.980+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T12:45:06.981+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:45:06.991+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.026 seconds
+[2025-09-25T12:46:19.177+0545] {processor.py:186} INFO - Started process (PID=15923) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:46:19.179+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T12:46:19.181+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:46:19.181+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:46:19.185+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:46:19.184+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T12:46:19.185+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:46:19.185+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T12:46:19.186+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:46:19.195+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.025 seconds
+[2025-09-25T12:47:29.712+0545] {processor.py:186} INFO - Started process (PID=16045) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:47:29.714+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T12:47:29.717+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:47:29.716+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:47:29.720+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:47:29.720+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T12:47:29.721+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:47:29.720+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T12:47:29.721+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:47:29.730+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.026 seconds
+[2025-09-25T12:48:40.853+0545] {processor.py:186} INFO - Started process (PID=16169) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:48:40.855+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T12:48:40.858+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:48:40.857+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:48:40.861+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:48:40.861+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T12:48:40.862+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:48:40.862+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T12:48:40.862+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:48:40.872+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.026 seconds
+[2025-09-25T12:49:51.391+0545] {processor.py:186} INFO - Started process (PID=16286) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:49:51.393+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T12:49:51.395+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:49:51.395+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:49:51.399+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:49:51.398+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T12:49:51.399+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:49:51.399+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T12:49:51.399+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:49:51.409+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.025 seconds
+[2025-09-25T12:51:08.922+0545] {processor.py:186} INFO - Started process (PID=16416) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:51:08.924+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T12:51:08.926+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:51:08.925+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:51:08.929+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:51:08.929+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T12:51:08.930+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:51:08.929+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T12:51:08.930+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:51:08.939+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.024 seconds
+[2025-09-25T12:52:23.014+0545] {processor.py:186} INFO - Started process (PID=16596) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:52:23.016+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T12:52:23.019+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:52:23.018+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:52:23.022+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:52:23.022+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T12:52:23.023+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:52:23.023+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T12:52:23.023+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:52:23.033+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.026 seconds
+[2025-09-25T12:53:39.674+0545] {processor.py:186} INFO - Started process (PID=16738) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:53:39.676+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T12:53:39.678+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:53:39.678+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:53:39.681+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:53:39.681+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T12:53:39.682+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:53:39.682+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T12:53:39.682+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:53:39.692+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.025 seconds
+[2025-09-25T12:54:46.891+0545] {processor.py:186} INFO - Started process (PID=16857) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:54:46.893+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T12:54:46.895+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:54:46.895+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:54:46.900+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:54:46.899+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T12:54:46.902+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:54:46.901+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T12:54:46.903+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:54:46.912+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.029 seconds
+[2025-09-25T12:56:02.168+0545] {processor.py:186} INFO - Started process (PID=17080) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:56:02.170+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T12:56:02.173+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:56:02.172+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:56:02.177+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:56:02.176+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T12:56:02.178+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:56:02.178+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T12:56:02.178+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:56:02.191+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.030 seconds
+[2025-09-25T12:57:21.325+0545] {processor.py:186} INFO - Started process (PID=17455) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:57:21.326+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T12:57:21.329+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:57:21.328+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:57:21.332+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:57:21.332+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T12:57:21.333+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:57:21.332+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T12:57:21.333+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:57:21.342+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.023 seconds
+[2025-09-25T12:58:42.384+0545] {processor.py:186} INFO - Started process (PID=17718) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:58:42.386+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T12:58:42.388+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:58:42.388+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:58:42.392+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:58:42.392+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T12:58:42.392+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:58:42.392+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T12:58:42.393+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:58:42.402+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.026 seconds
+[2025-09-25T12:59:54.175+0545] {processor.py:186} INFO - Started process (PID=17839) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:59:54.177+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T12:59:54.185+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:59:54.184+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:59:54.195+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:59:54.193+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T12:59:54.196+0545] {logging_mixin.py:190} INFO - [2025-09-25T12:59:54.196+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T12:59:54.196+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T12:59:54.208+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.041 seconds
+[2025-09-25T13:01:08.133+0545] {processor.py:186} INFO - Started process (PID=17963) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:01:08.135+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T13:01:08.138+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:01:08.138+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:01:08.141+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:01:08.141+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T13:01:08.142+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:01:08.142+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T13:01:08.142+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:01:08.151+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.025 seconds
+[2025-09-25T13:02:21.635+0545] {processor.py:186} INFO - Started process (PID=18080) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:02:21.637+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T13:02:21.640+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:02:21.639+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:02:21.643+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:02:21.643+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T13:02:21.643+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:02:21.643+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T13:02:21.644+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:02:21.653+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.025 seconds
+[2025-09-25T13:03:37.594+0545] {processor.py:186} INFO - Started process (PID=18201) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:03:37.596+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T13:03:37.598+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:03:37.598+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:03:37.602+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:03:37.601+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T13:03:37.602+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:03:37.602+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T13:03:37.602+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:03:37.612+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.025 seconds
+[2025-09-25T13:04:52.462+0545] {processor.py:186} INFO - Started process (PID=18316) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:04:52.463+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T13:04:52.466+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:04:52.465+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:04:52.469+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:04:52.469+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T13:04:52.469+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:04:52.469+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T13:04:52.470+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:04:52.479+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.024 seconds
+[2025-09-25T13:06:07.372+0545] {processor.py:186} INFO - Started process (PID=18520) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:06:07.375+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T13:06:07.381+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:06:07.379+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:06:07.387+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:06:07.386+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T13:06:07.387+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:06:07.387+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T13:06:07.387+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:06:07.402+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.049 seconds
+[2025-09-25T13:07:25.499+0545] {processor.py:186} INFO - Started process (PID=18658) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:07:25.501+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T13:07:25.503+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:07:25.503+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:07:25.507+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:07:25.506+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T13:07:25.507+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:07:25.507+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T13:07:25.508+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:07:25.521+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.032 seconds
+[2025-09-25T13:08:39.707+0545] {processor.py:186} INFO - Started process (PID=18778) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:08:39.709+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T13:08:39.712+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:08:39.711+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:08:39.715+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:08:39.715+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T13:08:39.716+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:08:39.716+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T13:08:39.716+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:08:39.726+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.027 seconds
+[2025-09-25T13:09:57.334+0545] {processor.py:186} INFO - Started process (PID=18904) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:09:57.336+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T13:09:57.339+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:09:57.338+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:09:57.343+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:09:57.342+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T13:09:57.343+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:09:57.343+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T13:09:57.344+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:09:57.354+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.027 seconds
+[2025-09-25T13:11:05.059+0545] {processor.py:186} INFO - Started process (PID=19020) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:11:05.061+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T13:11:05.063+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:11:05.063+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:11:05.067+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:11:05.066+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T13:11:05.067+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:11:05.067+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T13:11:05.068+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:11:05.078+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.027 seconds
+[2025-09-25T13:12:23.675+0545] {processor.py:186} INFO - Started process (PID=19142) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:12:23.677+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T13:12:23.679+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:12:23.679+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:12:23.682+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:12:23.682+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T13:12:23.683+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:12:23.682+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T13:12:23.683+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:12:23.693+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.025 seconds
+[2025-09-25T13:13:34.852+0545] {processor.py:186} INFO - Started process (PID=19264) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:13:34.854+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T13:13:34.856+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:13:34.856+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:13:34.861+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:13:34.860+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T13:13:34.861+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:13:34.861+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T13:13:34.861+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:13:34.872+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.029 seconds
+[2025-09-25T13:14:46.922+0545] {processor.py:186} INFO - Started process (PID=19377) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:14:46.923+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T13:14:46.926+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:14:46.925+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:14:46.930+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:14:46.929+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T13:14:46.930+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:14:46.930+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T13:14:46.930+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:14:46.940+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.026 seconds
+[2025-09-25T13:15:57.302+0545] {processor.py:186} INFO - Started process (PID=19496) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:15:57.304+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T13:15:57.306+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:15:57.306+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:15:57.309+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:15:57.309+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T13:15:57.310+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:15:57.310+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T13:15:57.310+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:15:57.322+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.029 seconds
+[2025-09-25T13:17:10.483+0545] {processor.py:186} INFO - Started process (PID=19694) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:17:10.485+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T13:17:10.487+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:17:10.487+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:17:10.491+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:17:10.491+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T13:17:10.492+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:17:10.491+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T13:17:10.492+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:17:10.502+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.026 seconds
+[2025-09-25T13:18:28.855+0545] {processor.py:186} INFO - Started process (PID=19819) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:18:28.857+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T13:18:28.859+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:18:28.858+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:18:28.862+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:18:28.861+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T13:18:28.862+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:18:28.862+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T13:18:28.862+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:18:28.871+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.022 seconds
+[2025-09-25T13:19:41.410+0545] {processor.py:186} INFO - Started process (PID=19968) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:19:41.412+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T13:19:41.415+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:19:41.414+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:19:41.418+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:19:41.418+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T13:19:41.419+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:19:41.419+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T13:19:41.419+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:19:41.429+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.027 seconds
+[2025-09-25T13:20:53.969+0545] {processor.py:186} INFO - Started process (PID=20090) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:20:53.970+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T13:20:53.972+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:20:53.971+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:20:53.975+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:20:53.974+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T13:20:53.975+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:20:53.975+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T13:20:53.975+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:20:53.984+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.022 seconds
+[2025-09-25T13:22:02.312+0545] {processor.py:186} INFO - Started process (PID=20238) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:22:02.314+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T13:22:02.316+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:22:02.316+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:22:02.319+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:22:02.319+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T13:22:02.319+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:22:02.319+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T13:22:02.320+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:22:02.328+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.023 seconds
+[2025-09-25T13:23:09.815+0545] {processor.py:186} INFO - Started process (PID=20326) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:23:09.817+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T13:23:09.820+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:23:09.819+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:23:09.824+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:23:09.823+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T13:23:09.824+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:23:09.824+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T13:23:09.824+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:23:09.834+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.025 seconds
+[2025-09-25T13:24:17.964+0545] {processor.py:186} INFO - Started process (PID=20426) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:24:17.966+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T13:24:17.968+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:24:17.968+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:24:17.972+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:24:17.972+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T13:24:17.973+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:24:17.973+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T13:24:17.973+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:24:17.983+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.026 seconds
+[2025-09-25T13:25:25.656+0545] {processor.py:186} INFO - Started process (PID=20547) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:25:25.658+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T13:25:25.660+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:25:25.660+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:25:25.663+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:25:25.662+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T13:25:25.663+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:25:25.663+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T13:25:25.663+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:25:25.671+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.020 seconds
+[2025-09-25T13:26:32.287+0545] {processor.py:186} INFO - Started process (PID=20715) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:26:32.290+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T13:26:32.292+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:26:32.292+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:26:32.299+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:26:32.297+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T13:26:32.301+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:26:32.300+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T13:26:32.302+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:26:32.315+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.039 seconds
+[2025-09-25T13:27:47.840+0545] {processor.py:186} INFO - Started process (PID=20825) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:27:47.842+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T13:27:47.845+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:27:47.845+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:27:47.849+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:27:47.849+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T13:27:47.849+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:27:47.849+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T13:27:47.850+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:27:47.859+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.026 seconds
+[2025-09-25T13:29:03.921+0545] {processor.py:186} INFO - Started process (PID=20941) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:29:03.923+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T13:29:03.925+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:29:03.925+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:29:03.928+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:29:03.928+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T13:29:03.929+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:29:03.929+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T13:29:03.929+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:29:03.937+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.023 seconds
+[2025-09-25T13:30:21.753+0545] {processor.py:186} INFO - Started process (PID=21103) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:30:21.755+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T13:30:21.757+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:30:21.757+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:30:21.761+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:30:21.760+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T13:30:21.761+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:30:21.761+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T13:30:21.762+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:30:21.771+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.026 seconds
+[2025-09-25T13:31:11.887+0545] {processor.py:186} INFO - Started process (PID=21351) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:31:11.889+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T13:31:11.891+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:31:11.891+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:31:11.894+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:31:11.894+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T13:31:11.895+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:31:11.894+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T13:31:11.895+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:31:11.905+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.025 seconds
+[2025-09-25T13:34:00.746+0545] {processor.py:186} INFO - Started process (PID=21934) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:34:00.747+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T13:34:00.749+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:34:00.748+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:34:00.752+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:34:00.752+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T13:34:00.753+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:34:00.752+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T13:34:00.753+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:34:00.763+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.023 seconds
+[2025-09-25T13:35:21.504+0545] {processor.py:186} INFO - Started process (PID=22315) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:35:21.506+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T13:35:21.510+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:35:21.508+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:35:21.514+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:35:21.513+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T13:35:21.514+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:35:21.514+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T13:35:21.515+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:35:21.524+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.028 seconds
+[2025-09-25T13:36:34.253+0545] {processor.py:186} INFO - Started process (PID=22530) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:36:34.255+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T13:36:34.257+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:36:34.257+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:36:34.264+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:36:34.264+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T13:36:34.265+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:36:34.265+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T13:36:34.265+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:36:34.280+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.036 seconds
+[2025-09-25T13:37:44.246+0545] {processor.py:186} INFO - Started process (PID=22684) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:37:44.248+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T13:37:44.250+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:37:44.249+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:37:44.254+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:37:44.253+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T13:37:44.254+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:37:44.254+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T13:37:44.254+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:37:44.266+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.027 seconds
+[2025-09-25T13:38:54.258+0545] {processor.py:186} INFO - Started process (PID=22808) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:38:54.260+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T13:38:54.263+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:38:54.262+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:38:54.268+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:38:54.268+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T13:38:54.269+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:38:54.269+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T13:38:54.269+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:38:54.281+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.030 seconds
+[2025-09-25T13:40:11.813+0545] {processor.py:186} INFO - Started process (PID=22944) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:40:11.815+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T13:40:11.817+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:40:11.816+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:40:11.821+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:40:11.821+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T13:40:11.822+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:40:11.821+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T13:40:11.822+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:40:11.833+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.027 seconds
+[2025-09-25T13:41:26.572+0545] {processor.py:186} INFO - Started process (PID=23065) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:41:26.574+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T13:41:26.576+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:41:26.575+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:41:26.579+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:41:26.579+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T13:41:26.580+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:41:26.580+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T13:41:26.580+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:41:26.590+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.025 seconds
+[2025-09-25T13:42:40.412+0545] {processor.py:186} INFO - Started process (PID=23175) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:42:40.415+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T13:42:40.418+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:42:40.417+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:42:40.422+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:42:40.421+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T13:42:40.422+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:42:40.422+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T13:42:40.422+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:42:40.433+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.028 seconds
+[2025-09-25T13:43:51.568+0545] {processor.py:186} INFO - Started process (PID=23293) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:43:51.570+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T13:43:51.571+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:43:51.570+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:43:51.574+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:43:51.573+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T13:43:51.574+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:43:51.574+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T13:43:51.574+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:43:51.583+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.022 seconds
+[2025-09-25T13:45:00.906+0545] {processor.py:186} INFO - Started process (PID=23389) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:45:00.908+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T13:45:00.910+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:45:00.910+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:45:00.922+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:45:00.920+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T13:45:00.922+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:45:00.922+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T13:45:00.923+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:45:00.943+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.057 seconds
+[2025-09-25T13:46:15.718+0545] {processor.py:186} INFO - Started process (PID=23498) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:46:15.720+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T13:46:15.722+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:46:15.722+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:46:15.726+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:46:15.725+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T13:46:15.726+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:46:15.726+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T13:46:15.727+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:46:15.737+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.027 seconds
+[2025-09-25T13:47:58.135+0545] {processor.py:186} INFO - Started process (PID=23752) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:47:58.136+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T13:47:58.138+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:47:58.137+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:47:58.143+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:47:58.142+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T13:47:58.143+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:47:58.143+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T13:47:58.143+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:47:58.154+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.025 seconds
+[2025-09-25T13:49:38.570+0545] {processor.py:186} INFO - Started process (PID=24007) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:49:38.571+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T13:49:38.573+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:49:38.573+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:49:38.577+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:49:38.577+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T13:49:38.578+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:49:38.578+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T13:49:38.578+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:49:38.589+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.027 seconds
+[2025-09-25T13:50:50.593+0545] {processor.py:186} INFO - Started process (PID=24173) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:50:50.595+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T13:50:50.596+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:50:50.596+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:50:50.600+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:50:50.600+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T13:50:50.601+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:50:50.600+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T13:50:50.601+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:50:50.611+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.026 seconds
+[2025-09-25T13:52:00.318+0545] {processor.py:186} INFO - Started process (PID=24297) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:52:00.320+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T13:52:00.321+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:52:00.321+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:52:00.325+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:52:00.325+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T13:52:00.325+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:52:00.325+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T13:52:00.326+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:52:00.338+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.029 seconds
+[2025-09-25T13:53:14.333+0545] {processor.py:186} INFO - Started process (PID=24437) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:53:14.335+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T13:53:14.336+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:53:14.336+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:53:14.341+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:53:14.340+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T13:53:14.341+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:53:14.341+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T13:53:14.342+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:53:14.352+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.025 seconds
+[2025-09-25T13:54:26.187+0545] {processor.py:186} INFO - Started process (PID=24599) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:54:26.189+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T13:54:26.191+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:54:26.190+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:54:26.195+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:54:26.194+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T13:54:26.195+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:54:26.195+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T13:54:26.195+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:54:26.204+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.024 seconds
+[2025-09-25T13:55:35.469+0545] {processor.py:186} INFO - Started process (PID=24729) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:55:35.471+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T13:55:35.474+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:55:35.473+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:55:35.485+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:55:35.482+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T13:55:35.486+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:55:35.486+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T13:55:35.487+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:55:35.504+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.045 seconds
+[2025-09-25T13:56:45.335+0545] {processor.py:186} INFO - Started process (PID=24858) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:56:45.337+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T13:56:45.339+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:56:45.338+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:56:45.342+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:56:45.342+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T13:56:45.343+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:56:45.343+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T13:56:45.343+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:56:45.354+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.026 seconds
+[2025-09-25T13:57:59.173+0545] {processor.py:186} INFO - Started process (PID=24992) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:57:59.176+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T13:57:59.178+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:57:59.177+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:57:59.186+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:57:59.185+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T13:57:59.187+0545] {logging_mixin.py:190} INFO - [2025-09-25T13:57:59.186+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T13:57:59.187+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T13:57:59.200+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.034 seconds
+[2025-09-25T14:00:25.981+0545] {processor.py:186} INFO - Started process (PID=25608) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T14:00:25.983+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T14:00:25.984+0545] {logging_mixin.py:190} INFO - [2025-09-25T14:00:25.984+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T14:00:25.989+0545] {logging_mixin.py:190} INFO - [2025-09-25T14:00:25.988+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T14:00:25.989+0545] {logging_mixin.py:190} INFO - [2025-09-25T14:00:25.989+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T14:00:25.990+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T14:00:26.002+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.031 seconds
+[2025-09-25T14:01:36.216+0545] {processor.py:186} INFO - Started process (PID=25706) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T14:01:36.218+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T14:01:36.219+0545] {logging_mixin.py:190} INFO - [2025-09-25T14:01:36.219+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T14:01:36.223+0545] {logging_mixin.py:190} INFO - [2025-09-25T14:01:36.223+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T14:01:36.223+0545] {logging_mixin.py:190} INFO - [2025-09-25T14:01:36.223+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T14:01:36.224+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T14:01:36.234+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.026 seconds
+[2025-09-25T14:02:54.422+0545] {processor.py:186} INFO - Started process (PID=25938) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T14:02:54.424+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T14:02:54.425+0545] {logging_mixin.py:190} INFO - [2025-09-25T14:02:54.425+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T14:02:54.429+0545] {logging_mixin.py:190} INFO - [2025-09-25T14:02:54.429+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T14:02:54.430+0545] {logging_mixin.py:190} INFO - [2025-09-25T14:02:54.429+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T14:02:54.430+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T14:02:54.442+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.029 seconds
+[2025-09-25T14:04:12.779+0545] {processor.py:186} INFO - Started process (PID=26076) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T14:04:12.781+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py for tasks to queue
+[2025-09-25T14:04:12.783+0545] {logging_mixin.py:190} INFO - [2025-09-25T14:04:12.782+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T14:04:12.786+0545] {logging_mixin.py:190} INFO - [2025-09-25T14:04:12.785+0545] {example_local_kubernetes_executor.py:40} WARNING - Could not import DAGs in example_local_kubernetes_executor.py
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py", line 38, in <module>
+    from kubernetes.client import models as k8s
+ModuleNotFoundError: No module named 'kubernetes'
+[2025-09-25T14:04:12.786+0545] {logging_mixin.py:190} INFO - [2025-09-25T14:04:12.786+0545] {example_local_kubernetes_executor.py:41} WARNING - Install Kubernetes dependencies with: pip install apache-airflow[cncf.kubernetes]
+[2025-09-25T14:04:12.786+0545] {processor.py:927} WARNING - No viable dags retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py
+[2025-09-25T14:04:12.795+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_local_kubernetes_executor.py took 0.021 seconds

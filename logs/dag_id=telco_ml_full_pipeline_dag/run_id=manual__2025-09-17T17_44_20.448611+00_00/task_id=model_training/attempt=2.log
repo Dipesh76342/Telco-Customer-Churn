@@ -1,0 +1,477 @@
+[2025-09-17T23:33:09.437+0545] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-09-17T23:33:09.455+0545] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: telco_ml_full_pipeline_dag.model_training manual__2025-09-17T17:44:20.448611+00:00 [queued]>
+[2025-09-17T23:33:09.467+0545] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: telco_ml_full_pipeline_dag.model_training manual__2025-09-17T17:44:20.448611+00:00 [queued]>
+[2025-09-17T23:33:09.468+0545] {taskinstance.py:2867} INFO - Starting attempt 2 of 2
+[2025-09-17T23:33:09.501+0545] {taskinstance.py:2890} INFO - Executing <Task(PythonOperator): model_training> on 2025-09-17 17:44:20.448611+00:00
+[2025-09-17T23:33:09.510+0545] {standard_task_runner.py:72} INFO - Started process 7580 to run task
+[2025-09-17T23:33:09.513+0545] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'telco_ml_full_pipeline_dag', 'model_training', 'manual__2025-09-17T17:44:20.448611+00:00', '--job-id', '380', '--raw', '--subdir', 'DAGS_FOLDER/telco.py', '--cfg-path', '/tmp/tmpd81omnps']
+[2025-09-17T23:33:09.514+0545] {standard_task_runner.py:105} INFO - Job 380: Subtask model_training
+[2025-09-17T23:33:09.566+0545] {task_command.py:467} INFO - Running <TaskInstance: telco_ml_full_pipeline_dag.model_training manual__2025-09-17T17:44:20.448611+00:00 [running]> on host kali-MacBookPro12-1
+[2025-09-17T23:33:09.642+0545] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_EMAIL='dipesh_24152362@sunway.edu.np' AIRFLOW_CTX_DAG_OWNER='dipesh' AIRFLOW_CTX_DAG_ID='telco_ml_full_pipeline_dag' AIRFLOW_CTX_TASK_ID='model_training' AIRFLOW_CTX_EXECUTION_DATE='2025-09-17T17:44:20.448611+00:00' AIRFLOW_CTX_TRY_NUMBER='2' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-09-17T17:44:20.448611+00:00'
+[2025-09-17T23:33:09.643+0545] {logging_mixin.py:190} INFO - Task instance is in running state
+[2025-09-17T23:33:09.644+0545] {logging_mixin.py:190} INFO -  Previous state of the Task instance: queued
+[2025-09-17T23:33:09.644+0545] {logging_mixin.py:190} INFO - Current task name:model_training state:running start_date:2025-09-17 17:48:09.455778+00:00
+[2025-09-17T23:33:09.644+0545] {logging_mixin.py:190} INFO - Dag name:telco_ml_full_pipeline_dag and current dag run status:running
+[2025-09-17T23:33:09.644+0545] {taskinstance.py:732} INFO - ::endgroup::
+[2025-09-17T23:33:09.679+0545] {logging_mixin.py:190} WARNING - /home/kali/airflow/dags/telco.py:331 FutureWarning: suggest_loguniform has been deprecated in v3.0.0. This feature will be removed in v6.0.0. See https://github.com/optuna/optuna/releases/tag/v3.0.0. Use suggest_float(..., log=True) instead.
+[2025-09-17T23:33:09.681+0545] {logging_mixin.py:190} WARNING - /home/kali/airflow/dags/telco.py:332 FutureWarning: suggest_loguniform has been deprecated in v3.0.0. This feature will be removed in v6.0.0. See https://github.com/optuna/optuna/releases/tag/v3.0.0. Use suggest_float(..., log=True) instead.
+[2025-09-17T23:33:10.266+0545] {logging_mixin.py:190} WARNING - /home/kali/airflow/dags/telco.py:331 FutureWarning: suggest_loguniform has been deprecated in v3.0.0. This feature will be removed in v6.0.0. See https://github.com/optuna/optuna/releases/tag/v3.0.0. Use suggest_float(..., log=True) instead.
+[2025-09-17T23:33:10.269+0545] {logging_mixin.py:190} WARNING - /home/kali/airflow/dags/telco.py:332 FutureWarning: suggest_loguniform has been deprecated in v3.0.0. This feature will be removed in v6.0.0. See https://github.com/optuna/optuna/releases/tag/v3.0.0. Use suggest_float(..., log=True) instead.
+[2025-09-17T23:33:12.336+0545] {logging_mixin.py:190} WARNING - /home/kali/airflow/dags/telco.py:331 FutureWarning: suggest_loguniform has been deprecated in v3.0.0. This feature will be removed in v6.0.0. See https://github.com/optuna/optuna/releases/tag/v3.0.0. Use suggest_float(..., log=True) instead.
+[2025-09-17T23:33:12.339+0545] {logging_mixin.py:190} WARNING - /home/kali/airflow/dags/telco.py:332 FutureWarning: suggest_loguniform has been deprecated in v3.0.0. This feature will be removed in v6.0.0. See https://github.com/optuna/optuna/releases/tag/v3.0.0. Use suggest_float(..., log=True) instead.
+[2025-09-17T23:33:12.564+0545] {logging_mixin.py:190} WARNING - /home/kali/airflow/dags/telco.py:331 FutureWarning: suggest_loguniform has been deprecated in v3.0.0. This feature will be removed in v6.0.0. See https://github.com/optuna/optuna/releases/tag/v3.0.0. Use suggest_float(..., log=True) instead.
+[2025-09-17T23:33:12.566+0545] {logging_mixin.py:190} WARNING - /home/kali/airflow/dags/telco.py:332 FutureWarning: suggest_loguniform has been deprecated in v3.0.0. This feature will be removed in v6.0.0. See https://github.com/optuna/optuna/releases/tag/v3.0.0. Use suggest_float(..., log=True) instead.
+[2025-09-17T23:33:14.875+0545] {logging_mixin.py:190} WARNING - /home/kali/airflow/dags/telco.py:331 FutureWarning: suggest_loguniform has been deprecated in v3.0.0. This feature will be removed in v6.0.0. See https://github.com/optuna/optuna/releases/tag/v3.0.0. Use suggest_float(..., log=True) instead.
+[2025-09-17T23:33:14.878+0545] {logging_mixin.py:190} WARNING - /home/kali/airflow/dags/telco.py:332 FutureWarning: suggest_loguniform has been deprecated in v3.0.0. This feature will be removed in v6.0.0. See https://github.com/optuna/optuna/releases/tag/v3.0.0. Use suggest_float(..., log=True) instead.
+[2025-09-17T23:33:15.904+0545] {logging_mixin.py:190} WARNING - /home/kali/airflow/dags/telco.py:331 FutureWarning: suggest_loguniform has been deprecated in v3.0.0. This feature will be removed in v6.0.0. See https://github.com/optuna/optuna/releases/tag/v3.0.0. Use suggest_float(..., log=True) instead.
+[2025-09-17T23:33:15.906+0545] {logging_mixin.py:190} WARNING - /home/kali/airflow/dags/telco.py:332 FutureWarning: suggest_loguniform has been deprecated in v3.0.0. This feature will be removed in v6.0.0. See https://github.com/optuna/optuna/releases/tag/v3.0.0. Use suggest_float(..., log=True) instead.
+[2025-09-17T23:33:16.280+0545] {logging_mixin.py:190} WARNING - /home/kali/airflow/dags/telco.py:331 FutureWarning: suggest_loguniform has been deprecated in v3.0.0. This feature will be removed in v6.0.0. See https://github.com/optuna/optuna/releases/tag/v3.0.0. Use suggest_float(..., log=True) instead.
+[2025-09-17T23:33:16.283+0545] {logging_mixin.py:190} WARNING - /home/kali/airflow/dags/telco.py:332 FutureWarning: suggest_loguniform has been deprecated in v3.0.0. This feature will be removed in v6.0.0. See https://github.com/optuna/optuna/releases/tag/v3.0.0. Use suggest_float(..., log=True) instead.
+[2025-09-17T23:33:16.561+0545] {logging_mixin.py:190} WARNING - /home/kali/airflow/dags/telco.py:331 FutureWarning: suggest_loguniform has been deprecated in v3.0.0. This feature will be removed in v6.0.0. See https://github.com/optuna/optuna/releases/tag/v3.0.0. Use suggest_float(..., log=True) instead.
+[2025-09-17T23:33:16.564+0545] {logging_mixin.py:190} WARNING - /home/kali/airflow/dags/telco.py:332 FutureWarning: suggest_loguniform has been deprecated in v3.0.0. This feature will be removed in v6.0.0. See https://github.com/optuna/optuna/releases/tag/v3.0.0. Use suggest_float(..., log=True) instead.
+[2025-09-17T23:33:18.707+0545] {logging_mixin.py:190} WARNING - /home/kali/airflow/dags/telco.py:331 FutureWarning: suggest_loguniform has been deprecated in v3.0.0. This feature will be removed in v6.0.0. See https://github.com/optuna/optuna/releases/tag/v3.0.0. Use suggest_float(..., log=True) instead.
+[2025-09-17T23:33:18.709+0545] {logging_mixin.py:190} WARNING - /home/kali/airflow/dags/telco.py:332 FutureWarning: suggest_loguniform has been deprecated in v3.0.0. This feature will be removed in v6.0.0. See https://github.com/optuna/optuna/releases/tag/v3.0.0. Use suggest_float(..., log=True) instead.
+[2025-09-17T23:33:19.058+0545] {logging_mixin.py:190} WARNING - /home/kali/airflow/dags/telco.py:331 FutureWarning: suggest_loguniform has been deprecated in v3.0.0. This feature will be removed in v6.0.0. See https://github.com/optuna/optuna/releases/tag/v3.0.0. Use suggest_float(..., log=True) instead.
+[2025-09-17T23:33:19.060+0545] {logging_mixin.py:190} WARNING - /home/kali/airflow/dags/telco.py:332 FutureWarning: suggest_loguniform has been deprecated in v3.0.0. This feature will be removed in v6.0.0. See https://github.com/optuna/optuna/releases/tag/v3.0.0. Use suggest_float(..., log=True) instead.
+[2025-09-17T23:33:19.997+0545] {logging_mixin.py:190} WARNING - /home/kali/airflow/dags/telco.py:331 FutureWarning: suggest_loguniform has been deprecated in v3.0.0. This feature will be removed in v6.0.0. See https://github.com/optuna/optuna/releases/tag/v3.0.0. Use suggest_float(..., log=True) instead.
+[2025-09-17T23:33:20.000+0545] {logging_mixin.py:190} WARNING - /home/kali/airflow/dags/telco.py:332 FutureWarning: suggest_loguniform has been deprecated in v3.0.0. This feature will be removed in v6.0.0. See https://github.com/optuna/optuna/releases/tag/v3.0.0. Use suggest_float(..., log=True) instead.
+[2025-09-17T23:33:21.760+0545] {logging_mixin.py:190} WARNING - /home/kali/airflow/dags/telco.py:331 FutureWarning: suggest_loguniform has been deprecated in v3.0.0. This feature will be removed in v6.0.0. See https://github.com/optuna/optuna/releases/tag/v3.0.0. Use suggest_float(..., log=True) instead.
+[2025-09-17T23:33:21.764+0545] {logging_mixin.py:190} WARNING - /home/kali/airflow/dags/telco.py:332 FutureWarning: suggest_loguniform has been deprecated in v3.0.0. This feature will be removed in v6.0.0. See https://github.com/optuna/optuna/releases/tag/v3.0.0. Use suggest_float(..., log=True) instead.
+[2025-09-17T23:33:22.954+0545] {logging_mixin.py:190} WARNING - /home/kali/airflow/dags/telco.py:331 FutureWarning: suggest_loguniform has been deprecated in v3.0.0. This feature will be removed in v6.0.0. See https://github.com/optuna/optuna/releases/tag/v3.0.0. Use suggest_float(..., log=True) instead.
+[2025-09-17T23:33:22.957+0545] {logging_mixin.py:190} WARNING - /home/kali/airflow/dags/telco.py:332 FutureWarning: suggest_loguniform has been deprecated in v3.0.0. This feature will be removed in v6.0.0. See https://github.com/optuna/optuna/releases/tag/v3.0.0. Use suggest_float(..., log=True) instead.
+[2025-09-17T23:33:24.053+0545] {logging_mixin.py:190} WARNING - /home/kali/airflow/dags/telco.py:331 FutureWarning: suggest_loguniform has been deprecated in v3.0.0. This feature will be removed in v6.0.0. See https://github.com/optuna/optuna/releases/tag/v3.0.0. Use suggest_float(..., log=True) instead.
+[2025-09-17T23:33:24.057+0545] {logging_mixin.py:190} WARNING - /home/kali/airflow/dags/telco.py:332 FutureWarning: suggest_loguniform has been deprecated in v3.0.0. This feature will be removed in v6.0.0. See https://github.com/optuna/optuna/releases/tag/v3.0.0. Use suggest_float(..., log=True) instead.
+[2025-09-17T23:33:26.583+0545] {logging_mixin.py:190} WARNING - /home/kali/airflow/dags/telco.py:331 FutureWarning: suggest_loguniform has been deprecated in v3.0.0. This feature will be removed in v6.0.0. See https://github.com/optuna/optuna/releases/tag/v3.0.0. Use suggest_float(..., log=True) instead.
+[2025-09-17T23:33:26.586+0545] {logging_mixin.py:190} WARNING - /home/kali/airflow/dags/telco.py:332 FutureWarning: suggest_loguniform has been deprecated in v3.0.0. This feature will be removed in v6.0.0. See https://github.com/optuna/optuna/releases/tag/v3.0.0. Use suggest_float(..., log=True) instead.
+[2025-09-17T23:33:29.242+0545] {logging_mixin.py:190} WARNING - /home/kali/airflow/dags/telco.py:331 FutureWarning: suggest_loguniform has been deprecated in v3.0.0. This feature will be removed in v6.0.0. See https://github.com/optuna/optuna/releases/tag/v3.0.0. Use suggest_float(..., log=True) instead.
+[2025-09-17T23:33:29.245+0545] {logging_mixin.py:190} WARNING - /home/kali/airflow/dags/telco.py:332 FutureWarning: suggest_loguniform has been deprecated in v3.0.0. This feature will be removed in v6.0.0. See https://github.com/optuna/optuna/releases/tag/v3.0.0. Use suggest_float(..., log=True) instead.
+[2025-09-17T23:33:32.591+0545] {logging_mixin.py:190} WARNING - /home/kali/airflow/dags/telco.py:331 FutureWarning: suggest_loguniform has been deprecated in v3.0.0. This feature will be removed in v6.0.0. See https://github.com/optuna/optuna/releases/tag/v3.0.0. Use suggest_float(..., log=True) instead.
+[2025-09-17T23:33:32.594+0545] {logging_mixin.py:190} WARNING - /home/kali/airflow/dags/telco.py:332 FutureWarning: suggest_loguniform has been deprecated in v3.0.0. This feature will be removed in v6.0.0. See https://github.com/optuna/optuna/releases/tag/v3.0.0. Use suggest_float(..., log=True) instead.
+[2025-09-17T23:33:33.717+0545] {logging_mixin.py:190} WARNING - /home/kali/airflow/dags/telco.py:331 FutureWarning: suggest_loguniform has been deprecated in v3.0.0. This feature will be removed in v6.0.0. See https://github.com/optuna/optuna/releases/tag/v3.0.0. Use suggest_float(..., log=True) instead.
+[2025-09-17T23:33:33.720+0545] {logging_mixin.py:190} WARNING - /home/kali/airflow/dags/telco.py:332 FutureWarning: suggest_loguniform has been deprecated in v3.0.0. This feature will be removed in v6.0.0. See https://github.com/optuna/optuna/releases/tag/v3.0.0. Use suggest_float(..., log=True) instead.
+[2025-09-17T23:33:36.308+0545] {logging_mixin.py:190} WARNING - /home/kali/airflow/dags/telco.py:331 FutureWarning: suggest_loguniform has been deprecated in v3.0.0. This feature will be removed in v6.0.0. See https://github.com/optuna/optuna/releases/tag/v3.0.0. Use suggest_float(..., log=True) instead.
+[2025-09-17T23:33:36.311+0545] {logging_mixin.py:190} WARNING - /home/kali/airflow/dags/telco.py:332 FutureWarning: suggest_loguniform has been deprecated in v3.0.0. This feature will be removed in v6.0.0. See https://github.com/optuna/optuna/releases/tag/v3.0.0. Use suggest_float(..., log=True) instead.
+[2025-09-17T23:33:37.665+0545] {logging_mixin.py:190} WARNING - /home/kali/airflow/dags/telco.py:331 FutureWarning: suggest_loguniform has been deprecated in v3.0.0. This feature will be removed in v6.0.0. See https://github.com/optuna/optuna/releases/tag/v3.0.0. Use suggest_float(..., log=True) instead.
+[2025-09-17T23:33:37.669+0545] {logging_mixin.py:190} WARNING - /home/kali/airflow/dags/telco.py:332 FutureWarning: suggest_loguniform has been deprecated in v3.0.0. This feature will be removed in v6.0.0. See https://github.com/optuna/optuna/releases/tag/v3.0.0. Use suggest_float(..., log=True) instead.
+[2025-09-17T23:33:38.768+0545] {logging_mixin.py:190} INFO - Best hyperparameters: {'iterations': 348, 'depth': 9, 'learning_rate': 0.09552431977628037, 'l2_leaf_reg': 0.19348861429519337, 'border_count': 254}
+[2025-09-17T23:33:38.790+0545] {logging_mixin.py:190} INFO - 0:	learn: 0.6647468	total: 6.62ms	remaining: 2.29s
+[2025-09-17T23:33:38.798+0545] {logging_mixin.py:190} INFO - 1:	learn: 0.6309011	total: 13.6ms	remaining: 2.35s
+[2025-09-17T23:33:38.805+0545] {logging_mixin.py:190} INFO - 2:	learn: 0.6059184	total: 20.2ms	remaining: 2.32s
+[2025-09-17T23:33:38.812+0545] {logging_mixin.py:190} INFO - 3:	learn: 0.5883205	total: 27.2ms	remaining: 2.34s
+[2025-09-17T23:33:38.820+0545] {logging_mixin.py:190} INFO - 4:	learn: 0.5719664	total: 33.8ms	remaining: 2.32s
+[2025-09-17T23:33:38.827+0545] {logging_mixin.py:190} INFO - 5:	learn: 0.5569632	total: 40.5ms	remaining: 2.31s
+[2025-09-17T23:33:38.834+0545] {logging_mixin.py:190} INFO - 6:	learn: 0.5451188	total: 47.1ms	remaining: 2.3s
+[2025-09-17T23:33:38.841+0545] {logging_mixin.py:190} INFO - 7:	learn: 0.5370154	total: 53.9ms	remaining: 2.29s
+[2025-09-17T23:33:38.849+0545] {logging_mixin.py:190} INFO - 8:	learn: 0.5287122	total: 60.7ms	remaining: 2.29s
+[2025-09-17T23:33:38.856+0545] {logging_mixin.py:190} INFO - 9:	learn: 0.5204215	total: 67.5ms	remaining: 2.28s
+[2025-09-17T23:33:38.863+0545] {logging_mixin.py:190} INFO - 10:	learn: 0.5161263	total: 74.3ms	remaining: 2.27s
+[2025-09-17T23:33:38.871+0545] {logging_mixin.py:190} INFO - 11:	learn: 0.5104597	total: 81.2ms	remaining: 2.27s
+[2025-09-17T23:33:38.879+0545] {logging_mixin.py:190} INFO - 12:	learn: 0.5050403	total: 88.5ms	remaining: 2.28s
+[2025-09-17T23:33:38.886+0545] {logging_mixin.py:190} INFO - 13:	learn: 0.5002868	total: 95.2ms	remaining: 2.27s
+[2025-09-17T23:33:38.890+0545] {logging_mixin.py:190} INFO - 14:	learn: 0.4982615	total: 98.6ms	remaining: 2.19s
+[2025-09-17T23:33:38.897+0545] {logging_mixin.py:190} INFO - 15:	learn: 0.4937100	total: 105ms	remaining: 2.19s
+[2025-09-17T23:33:38.905+0545] {logging_mixin.py:190} INFO - 16:	learn: 0.4888403	total: 112ms	remaining: 2.19s
+[2025-09-17T23:33:38.912+0545] {logging_mixin.py:190} INFO - 17:	learn: 0.4854575	total: 119ms	remaining: 2.19s
+[2025-09-17T23:33:38.920+0545] {logging_mixin.py:190} INFO - 18:	learn: 0.4828781	total: 126ms	remaining: 2.18s
+[2025-09-17T23:33:38.928+0545] {logging_mixin.py:190} INFO - 19:	learn: 0.4789063	total: 133ms	remaining: 2.19s
+[2025-09-17T23:33:38.935+0545] {logging_mixin.py:190} INFO - 20:	learn: 0.4751908	total: 140ms	remaining: 2.18s
+[2025-09-17T23:33:38.942+0545] {logging_mixin.py:190} INFO - 21:	learn: 0.4724168	total: 147ms	remaining: 2.17s
+[2025-09-17T23:33:38.949+0545] {logging_mixin.py:190} INFO - 22:	learn: 0.4696211	total: 153ms	remaining: 2.17s
+[2025-09-17T23:33:38.957+0545] {logging_mixin.py:190} INFO - 23:	learn: 0.4679058	total: 160ms	remaining: 2.16s
+[2025-09-17T23:33:38.964+0545] {logging_mixin.py:190} INFO - 24:	learn: 0.4655328	total: 167ms	remaining: 2.16s
+[2025-09-17T23:33:38.972+0545] {logging_mixin.py:190} INFO - 25:	learn: 0.4621175	total: 174ms	remaining: 2.15s
+[2025-09-17T23:33:38.979+0545] {logging_mixin.py:190} INFO - 26:	learn: 0.4588472	total: 181ms	remaining: 2.15s
+[2025-09-17T23:33:38.986+0545] {logging_mixin.py:190} INFO - 27:	learn: 0.4548733	total: 187ms	remaining: 2.14s
+[2025-09-17T23:33:38.994+0545] {logging_mixin.py:190} INFO - 28:	learn: 0.4524745	total: 194ms	remaining: 2.14s
+[2025-09-17T23:33:39.001+0545] {logging_mixin.py:190} INFO - 29:	learn: 0.4510151	total: 201ms	remaining: 2.13s
+[2025-09-17T23:33:39.009+0545] {logging_mixin.py:190} INFO - 30:	learn: 0.4497926	total: 208ms	remaining: 2.13s
+[2025-09-17T23:33:39.016+0545] {logging_mixin.py:190} INFO - 31:	learn: 0.4477739	total: 215ms	remaining: 2.12s
+[2025-09-17T23:33:39.023+0545] {logging_mixin.py:190} INFO - 32:	learn: 0.4454835	total: 221ms	remaining: 2.11s
+[2025-09-17T23:33:39.030+0545] {logging_mixin.py:190} INFO - 33:	learn: 0.4425435	total: 228ms	remaining: 2.11s
+[2025-09-17T23:33:39.038+0545] {logging_mixin.py:190} INFO - 34:	learn: 0.4403041	total: 235ms	remaining: 2.1s
+[2025-09-17T23:33:39.045+0545] {logging_mixin.py:190} INFO - 35:	learn: 0.4387293	total: 242ms	remaining: 2.09s
+[2025-09-17T23:33:39.053+0545] {logging_mixin.py:190} INFO - 36:	learn: 0.4355781	total: 249ms	remaining: 2.09s
+[2025-09-17T23:33:39.060+0545] {logging_mixin.py:190} INFO - 37:	learn: 0.4330070	total: 256ms	remaining: 2.09s
+[2025-09-17T23:33:39.068+0545] {logging_mixin.py:190} INFO - 38:	learn: 0.4299877	total: 263ms	remaining: 2.08s
+[2025-09-17T23:33:39.076+0545] {logging_mixin.py:190} INFO - 39:	learn: 0.4274729	total: 270ms	remaining: 2.08s
+[2025-09-17T23:33:39.083+0545] {logging_mixin.py:190} INFO - 40:	learn: 0.4255246	total: 276ms	remaining: 2.07s
+[2025-09-17T23:33:39.090+0545] {logging_mixin.py:190} INFO - 41:	learn: 0.4245271	total: 283ms	remaining: 2.06s
+[2025-09-17T23:33:39.098+0545] {logging_mixin.py:190} INFO - 42:	learn: 0.4225962	total: 290ms	remaining: 2.06s
+[2025-09-17T23:33:39.105+0545] {logging_mixin.py:190} INFO - 43:	learn: 0.4206070	total: 297ms	remaining: 2.05s
+[2025-09-17T23:33:39.112+0545] {logging_mixin.py:190} INFO - 44:	learn: 0.4189252	total: 304ms	remaining: 2.04s
+[2025-09-17T23:33:39.120+0545] {logging_mixin.py:190} INFO - 45:	learn: 0.4174753	total: 310ms	remaining: 2.04s
+[2025-09-17T23:33:39.127+0545] {logging_mixin.py:190} INFO - 46:	learn: 0.4157224	total: 317ms	remaining: 2.03s
+[2025-09-17T23:33:39.134+0545] {logging_mixin.py:190} INFO - 47:	learn: 0.4142305	total: 324ms	remaining: 2.02s
+[2025-09-17T23:33:39.142+0545] {logging_mixin.py:190} INFO - 48:	learn: 0.4120728	total: 331ms	remaining: 2.02s
+[2025-09-17T23:33:39.149+0545] {logging_mixin.py:190} INFO - 49:	learn: 0.4103758	total: 338ms	remaining: 2.01s
+[2025-09-17T23:33:39.157+0545] {logging_mixin.py:190} INFO - 50:	learn: 0.4081208	total: 345ms	remaining: 2.01s
+[2025-09-17T23:33:39.165+0545] {logging_mixin.py:190} INFO - 51:	learn: 0.4070271	total: 352ms	remaining: 2s
+[2025-09-17T23:33:39.172+0545] {logging_mixin.py:190} INFO - 52:	learn: 0.4046939	total: 359ms	remaining: 2s
+[2025-09-17T23:33:39.179+0545] {logging_mixin.py:190} INFO - 53:	learn: 0.4028303	total: 365ms	remaining: 1.99s
+[2025-09-17T23:33:39.186+0545] {logging_mixin.py:190} INFO - 54:	learn: 0.4014636	total: 372ms	remaining: 1.98s
+[2025-09-17T23:33:39.194+0545] {logging_mixin.py:190} INFO - 55:	learn: 0.3997140	total: 379ms	remaining: 1.98s
+[2025-09-17T23:33:39.201+0545] {logging_mixin.py:190} INFO - 56:	learn: 0.3980244	total: 386ms	remaining: 1.97s
+[2025-09-17T23:33:39.209+0545] {logging_mixin.py:190} INFO - 57:	learn: 0.3962290	total: 393ms	remaining: 1.96s
+[2025-09-17T23:33:39.216+0545] {logging_mixin.py:190} INFO - 58:	learn: 0.3943037	total: 399ms	remaining: 1.96s
+[2025-09-17T23:33:39.224+0545] {logging_mixin.py:190} INFO - 59:	learn: 0.3931660	total: 407ms	remaining: 1.95s
+[2025-09-17T23:33:39.232+0545] {logging_mixin.py:190} INFO - 60:	learn: 0.3916003	total: 414ms	remaining: 1.95s
+[2025-09-17T23:33:39.239+0545] {logging_mixin.py:190} INFO - 61:	learn: 0.3897941	total: 421ms	remaining: 1.94s
+[2025-09-17T23:33:39.246+0545] {logging_mixin.py:190} INFO - 62:	learn: 0.3884491	total: 427ms	remaining: 1.93s
+[2025-09-17T23:33:39.254+0545] {logging_mixin.py:190} INFO - 63:	learn: 0.3871122	total: 434ms	remaining: 1.93s
+[2025-09-17T23:33:39.261+0545] {logging_mixin.py:190} INFO - 64:	learn: 0.3858729	total: 441ms	remaining: 1.92s
+[2025-09-17T23:33:39.269+0545] {logging_mixin.py:190} INFO - 65:	learn: 0.3850842	total: 448ms	remaining: 1.91s
+[2025-09-17T23:33:39.278+0545] {logging_mixin.py:190} INFO - 66:	learn: 0.3838149	total: 457ms	remaining: 1.91s
+[2025-09-17T23:33:39.288+0545] {logging_mixin.py:190} INFO - 67:	learn: 0.3820068	total: 466ms	remaining: 1.92s
+[2025-09-17T23:33:39.297+0545] {logging_mixin.py:190} INFO - 68:	learn: 0.3805553	total: 475ms	remaining: 1.92s
+[2025-09-17T23:33:39.305+0545] {logging_mixin.py:190} INFO - 69:	learn: 0.3793910	total: 482ms	remaining: 1.91s
+[2025-09-17T23:33:39.312+0545] {logging_mixin.py:190} INFO - 70:	learn: 0.3779117	total: 489ms	remaining: 1.91s
+[2025-09-17T23:33:39.320+0545] {logging_mixin.py:190} INFO - 71:	learn: 0.3766054	total: 495ms	remaining: 1.9s
+[2025-09-17T23:33:39.327+0545] {logging_mixin.py:190} INFO - 72:	learn: 0.3746847	total: 502ms	remaining: 1.89s
+[2025-09-17T23:33:39.334+0545] {logging_mixin.py:190} INFO - 73:	learn: 0.3731440	total: 509ms	remaining: 1.88s
+[2025-09-17T23:33:39.342+0545] {logging_mixin.py:190} INFO - 74:	learn: 0.3720966	total: 516ms	remaining: 1.88s
+[2025-09-17T23:33:39.350+0545] {logging_mixin.py:190} INFO - 75:	learn: 0.3708362	total: 523ms	remaining: 1.87s
+[2025-09-17T23:33:39.357+0545] {logging_mixin.py:190} INFO - 76:	learn: 0.3694619	total: 530ms	remaining: 1.87s
+[2025-09-17T23:33:39.365+0545] {logging_mixin.py:190} INFO - 77:	learn: 0.3675927	total: 537ms	remaining: 1.86s
+[2025-09-17T23:33:39.372+0545] {logging_mixin.py:190} INFO - 78:	learn: 0.3664274	total: 544ms	remaining: 1.85s
+[2025-09-17T23:33:39.380+0545] {logging_mixin.py:190} INFO - 79:	learn: 0.3651245	total: 551ms	remaining: 1.84s
+[2025-09-17T23:33:39.387+0545] {logging_mixin.py:190} INFO - 80:	learn: 0.3636843	total: 558ms	remaining: 1.84s
+[2025-09-17T23:33:39.394+0545] {logging_mixin.py:190} INFO - 81:	learn: 0.3618812	total: 564ms	remaining: 1.83s
+[2025-09-17T23:33:39.402+0545] {logging_mixin.py:190} INFO - 82:	learn: 0.3608057	total: 571ms	remaining: 1.82s
+[2025-09-17T23:33:39.409+0545] {logging_mixin.py:190} INFO - 83:	learn: 0.3593052	total: 578ms	remaining: 1.82s
+[2025-09-17T23:33:39.416+0545] {logging_mixin.py:190} INFO - 84:	learn: 0.3580730	total: 585ms	remaining: 1.81s
+[2025-09-17T23:33:39.424+0545] {logging_mixin.py:190} INFO - 85:	learn: 0.3563289	total: 591ms	remaining: 1.8s
+[2025-09-17T23:33:39.431+0545] {logging_mixin.py:190} INFO - 86:	learn: 0.3550336	total: 598ms	remaining: 1.79s
+[2025-09-17T23:33:39.438+0545] {logging_mixin.py:190} INFO - 87:	learn: 0.3530771	total: 605ms	remaining: 1.79s
+[2025-09-17T23:33:39.446+0545] {logging_mixin.py:190} INFO - 88:	learn: 0.3517071	total: 612ms	remaining: 1.78s
+[2025-09-17T23:33:39.454+0545] {logging_mixin.py:190} INFO - 89:	learn: 0.3503995	total: 619ms	remaining: 1.77s
+[2025-09-17T23:33:39.461+0545] {logging_mixin.py:190} INFO - 90:	learn: 0.3493214	total: 626ms	remaining: 1.77s
+[2025-09-17T23:33:39.469+0545] {logging_mixin.py:190} INFO - 91:	learn: 0.3477542	total: 633ms	remaining: 1.76s
+[2025-09-17T23:33:39.476+0545] {logging_mixin.py:190} INFO - 92:	learn: 0.3464105	total: 640ms	remaining: 1.75s
+[2025-09-17T23:33:39.483+0545] {logging_mixin.py:190} INFO - 93:	learn: 0.3443682	total: 647ms	remaining: 1.75s
+[2025-09-17T23:33:39.491+0545] {logging_mixin.py:190} INFO - 94:	learn: 0.3430797	total: 653ms	remaining: 1.74s
+[2025-09-17T23:33:39.498+0545] {logging_mixin.py:190} INFO - 95:	learn: 0.3415498	total: 660ms	remaining: 1.73s
+[2025-09-17T23:33:39.506+0545] {logging_mixin.py:190} INFO - 96:	learn: 0.3401843	total: 667ms	remaining: 1.73s
+[2025-09-17T23:33:39.513+0545] {logging_mixin.py:190} INFO - 97:	learn: 0.3389411	total: 674ms	remaining: 1.72s
+[2025-09-17T23:33:39.520+0545] {logging_mixin.py:190} INFO - 98:	learn: 0.3379936	total: 681ms	remaining: 1.71s
+[2025-09-17T23:33:39.527+0545] {logging_mixin.py:190} INFO - 99:	learn: 0.3357621	total: 687ms	remaining: 1.7s
+[2025-09-17T23:33:39.535+0545] {logging_mixin.py:190} INFO - 100:	learn: 0.3342764	total: 694ms	remaining: 1.7s
+[2025-09-17T23:33:39.542+0545] {logging_mixin.py:190} INFO - 101:	learn: 0.3327292	total: 701ms	remaining: 1.69s
+[2025-09-17T23:33:39.550+0545] {logging_mixin.py:190} INFO - 102:	learn: 0.3312320	total: 708ms	remaining: 1.68s
+[2025-09-17T23:33:39.558+0545] {logging_mixin.py:190} INFO - 103:	learn: 0.3297209	total: 715ms	remaining: 1.68s
+[2025-09-17T23:33:39.565+0545] {logging_mixin.py:190} INFO - 104:	learn: 0.3280897	total: 722ms	remaining: 1.67s
+[2025-09-17T23:33:39.572+0545] {logging_mixin.py:190} INFO - 105:	learn: 0.3266428	total: 729ms	remaining: 1.66s
+[2025-09-17T23:33:39.580+0545] {logging_mixin.py:190} INFO - 106:	learn: 0.3246334	total: 736ms	remaining: 1.66s
+[2025-09-17T23:33:39.587+0545] {logging_mixin.py:190} INFO - 107:	learn: 0.3230621	total: 742ms	remaining: 1.65s
+[2025-09-17T23:33:39.594+0545] {logging_mixin.py:190} INFO - 108:	learn: 0.3226537	total: 749ms	remaining: 1.64s
+[2025-09-17T23:33:39.602+0545] {logging_mixin.py:190} INFO - 109:	learn: 0.3207058	total: 756ms	remaining: 1.64s
+[2025-09-17T23:33:39.609+0545] {logging_mixin.py:190} INFO - 110:	learn: 0.3191292	total: 763ms	remaining: 1.63s
+[2025-09-17T23:33:39.617+0545] {logging_mixin.py:190} INFO - 111:	learn: 0.3173299	total: 770ms	remaining: 1.62s
+[2025-09-17T23:33:39.624+0545] {logging_mixin.py:190} INFO - 112:	learn: 0.3158634	total: 777ms	remaining: 1.61s
+[2025-09-17T23:33:39.632+0545] {logging_mixin.py:190} INFO - 113:	learn: 0.3147458	total: 784ms	remaining: 1.61s
+[2025-09-17T23:33:39.639+0545] {logging_mixin.py:190} INFO - 114:	learn: 0.3128867	total: 790ms	remaining: 1.6s
+[2025-09-17T23:33:39.647+0545] {logging_mixin.py:190} INFO - 115:	learn: 0.3113454	total: 797ms	remaining: 1.59s
+[2025-09-17T23:33:39.654+0545] {logging_mixin.py:190} INFO - 116:	learn: 0.3081396	total: 804ms	remaining: 1.59s
+[2025-09-17T23:33:39.661+0545] {logging_mixin.py:190} INFO - 117:	learn: 0.3069893	total: 811ms	remaining: 1.58s
+[2025-09-17T23:33:39.669+0545] {logging_mixin.py:190} INFO - 118:	learn: 0.3048144	total: 818ms	remaining: 1.57s
+[2025-09-17T23:33:39.676+0545] {logging_mixin.py:190} INFO - 119:	learn: 0.3007103	total: 825ms	remaining: 1.57s
+[2025-09-17T23:33:39.684+0545] {logging_mixin.py:190} INFO - 120:	learn: 0.2993605	total: 832ms	remaining: 1.56s
+[2025-09-17T23:33:39.692+0545] {logging_mixin.py:190} INFO - 121:	learn: 0.2981099	total: 839ms	remaining: 1.55s
+[2025-09-17T23:33:39.699+0545] {logging_mixin.py:190} INFO - 122:	learn: 0.2966734	total: 845ms	remaining: 1.55s
+[2025-09-17T23:33:39.706+0545] {logging_mixin.py:190} INFO - 123:	learn: 0.2956542	total: 852ms	remaining: 1.54s
+[2025-09-17T23:33:39.714+0545] {logging_mixin.py:190} INFO - 124:	learn: 0.2934519	total: 859ms	remaining: 1.53s
+[2025-09-17T23:33:39.721+0545] {logging_mixin.py:190} INFO - 125:	learn: 0.2923532	total: 866ms	remaining: 1.52s
+[2025-09-17T23:33:39.729+0545] {logging_mixin.py:190} INFO - 126:	learn: 0.2913260	total: 873ms	remaining: 1.52s
+[2025-09-17T23:33:39.736+0545] {logging_mixin.py:190} INFO - 127:	learn: 0.2893841	total: 880ms	remaining: 1.51s
+[2025-09-17T23:33:39.744+0545] {logging_mixin.py:190} INFO - 128:	learn: 0.2876996	total: 887ms	remaining: 1.5s
+[2025-09-17T23:33:39.751+0545] {logging_mixin.py:190} INFO - 129:	learn: 0.2869030	total: 893ms	remaining: 1.5s
+[2025-09-17T23:33:39.759+0545] {logging_mixin.py:190} INFO - 130:	learn: 0.2849663	total: 900ms	remaining: 1.49s
+[2025-09-17T23:33:39.766+0545] {logging_mixin.py:190} INFO - 131:	learn: 0.2834876	total: 907ms	remaining: 1.48s
+[2025-09-17T23:33:39.773+0545] {logging_mixin.py:190} INFO - 132:	learn: 0.2821596	total: 914ms	remaining: 1.48s
+[2025-09-17T23:33:39.782+0545] {logging_mixin.py:190} INFO - 133:	learn: 0.2800299	total: 922ms	remaining: 1.47s
+[2025-09-17T23:33:39.792+0545] {logging_mixin.py:190} INFO - 134:	learn: 0.2785756	total: 932ms	remaining: 1.47s
+[2025-09-17T23:33:39.801+0545] {logging_mixin.py:190} INFO - 135:	learn: 0.2775420	total: 940ms	remaining: 1.46s
+[2025-09-17T23:33:39.808+0545] {logging_mixin.py:190} INFO - 136:	learn: 0.2761460	total: 946ms	remaining: 1.46s
+[2025-09-17T23:33:39.815+0545] {logging_mixin.py:190} INFO - 137:	learn: 0.2748819	total: 953ms	remaining: 1.45s
+[2025-09-17T23:33:39.823+0545] {logging_mixin.py:190} INFO - 138:	learn: 0.2737024	total: 960ms	remaining: 1.44s
+[2025-09-17T23:33:39.830+0545] {logging_mixin.py:190} INFO - 139:	learn: 0.2724683	total: 967ms	remaining: 1.44s
+[2025-09-17T23:33:39.837+0545] {logging_mixin.py:190} INFO - 140:	learn: 0.2708605	total: 973ms	remaining: 1.43s
+[2025-09-17T23:33:39.845+0545] {logging_mixin.py:190} INFO - 141:	learn: 0.2695389	total: 980ms	remaining: 1.42s
+[2025-09-17T23:33:39.852+0545] {logging_mixin.py:190} INFO - 142:	learn: 0.2686696	total: 987ms	remaining: 1.41s
+[2025-09-17T23:33:39.859+0545] {logging_mixin.py:190} INFO - 143:	learn: 0.2671822	total: 994ms	remaining: 1.41s
+[2025-09-17T23:33:39.867+0545] {logging_mixin.py:190} INFO - 144:	learn: 0.2662818	total: 1s	remaining: 1.4s
+[2025-09-17T23:33:39.874+0545] {logging_mixin.py:190} INFO - 145:	learn: 0.2645695	total: 1.01s	remaining: 1.39s
+[2025-09-17T23:33:39.882+0545] {logging_mixin.py:190} INFO - 146:	learn: 0.2637981	total: 1.01s	remaining: 1.39s
+[2025-09-17T23:33:39.889+0545] {logging_mixin.py:190} INFO - 147:	learn: 0.2626636	total: 1.02s	remaining: 1.38s
+[2025-09-17T23:33:39.896+0545] {logging_mixin.py:190} INFO - 148:	learn: 0.2614258	total: 1.03s	remaining: 1.37s
+[2025-09-17T23:33:39.903+0545] {logging_mixin.py:190} INFO - 149:	learn: 0.2602210	total: 1.03s	remaining: 1.36s
+[2025-09-17T23:33:39.911+0545] {logging_mixin.py:190} INFO - 150:	learn: 0.2591423	total: 1.04s	remaining: 1.36s
+[2025-09-17T23:33:39.918+0545] {logging_mixin.py:190} INFO - 151:	learn: 0.2581772	total: 1.05s	remaining: 1.35s
+[2025-09-17T23:33:39.925+0545] {logging_mixin.py:190} INFO - 152:	learn: 0.2573989	total: 1.05s	remaining: 1.34s
+[2025-09-17T23:33:39.932+0545] {logging_mixin.py:190} INFO - 153:	learn: 0.2560103	total: 1.06s	remaining: 1.34s
+[2025-09-17T23:33:39.940+0545] {logging_mixin.py:190} INFO - 154:	learn: 0.2549985	total: 1.07s	remaining: 1.33s
+[2025-09-17T23:33:39.948+0545] {logging_mixin.py:190} INFO - 155:	learn: 0.2544254	total: 1.07s	remaining: 1.32s
+[2025-09-17T23:33:39.956+0545] {logging_mixin.py:190} INFO - 156:	learn: 0.2536132	total: 1.08s	remaining: 1.32s
+[2025-09-17T23:33:39.964+0545] {logging_mixin.py:190} INFO - 157:	learn: 0.2525946	total: 1.09s	remaining: 1.31s
+[2025-09-17T23:33:39.971+0545] {logging_mixin.py:190} INFO - 158:	learn: 0.2512404	total: 1.1s	remaining: 1.3s
+[2025-09-17T23:33:39.979+0545] {logging_mixin.py:190} INFO - 159:	learn: 0.2501267	total: 1.1s	remaining: 1.3s
+[2025-09-17T23:33:39.986+0545] {logging_mixin.py:190} INFO - 160:	learn: 0.2489738	total: 1.11s	remaining: 1.29s
+[2025-09-17T23:33:39.994+0545] {logging_mixin.py:190} INFO - 161:	learn: 0.2473556	total: 1.12s	remaining: 1.28s
+[2025-09-17T23:33:40.001+0545] {logging_mixin.py:190} INFO - 162:	learn: 0.2464881	total: 1.12s	remaining: 1.28s
+[2025-09-17T23:33:40.008+0545] {logging_mixin.py:190} INFO - 163:	learn: 0.2455698	total: 1.13s	remaining: 1.27s
+[2025-09-17T23:33:40.015+0545] {logging_mixin.py:190} INFO - 164:	learn: 0.2446706	total: 1.14s	remaining: 1.26s
+[2025-09-17T23:33:40.024+0545] {logging_mixin.py:190} INFO - 165:	learn: 0.2439461	total: 1.15s	remaining: 1.26s
+[2025-09-17T23:33:40.034+0545] {logging_mixin.py:190} INFO - 166:	learn: 0.2428916	total: 1.15s	remaining: 1.25s
+[2025-09-17T23:33:40.041+0545] {logging_mixin.py:190} INFO - 167:	learn: 0.2417684	total: 1.16s	remaining: 1.24s
+[2025-09-17T23:33:40.049+0545] {logging_mixin.py:190} INFO - 168:	learn: 0.2404291	total: 1.17s	remaining: 1.24s
+[2025-09-17T23:33:40.057+0545] {logging_mixin.py:190} INFO - 169:	learn: 0.2395280	total: 1.18s	remaining: 1.23s
+[2025-09-17T23:33:40.064+0545] {logging_mixin.py:190} INFO - 170:	learn: 0.2388123	total: 1.18s	remaining: 1.22s
+[2025-09-17T23:33:40.071+0545] {logging_mixin.py:190} INFO - 171:	learn: 0.2378481	total: 1.19s	remaining: 1.22s
+[2025-09-17T23:33:40.079+0545] {logging_mixin.py:190} INFO - 172:	learn: 0.2367356	total: 1.2s	remaining: 1.21s
+[2025-09-17T23:33:40.086+0545] {logging_mixin.py:190} INFO - 173:	learn: 0.2358290	total: 1.2s	remaining: 1.2s
+[2025-09-17T23:33:40.094+0545] {logging_mixin.py:190} INFO - 174:	learn: 0.2349119	total: 1.21s	remaining: 1.2s
+[2025-09-17T23:33:40.101+0545] {logging_mixin.py:190} INFO - 175:	learn: 0.2337614	total: 1.22s	remaining: 1.19s
+[2025-09-17T23:33:40.108+0545] {logging_mixin.py:190} INFO - 176:	learn: 0.2329371	total: 1.22s	remaining: 1.18s
+[2025-09-17T23:33:40.115+0545] {logging_mixin.py:190} INFO - 177:	learn: 0.2321829	total: 1.23s	remaining: 1.18s
+[2025-09-17T23:33:40.123+0545] {logging_mixin.py:190} INFO - 178:	learn: 0.2313016	total: 1.24s	remaining: 1.17s
+[2025-09-17T23:33:40.130+0545] {logging_mixin.py:190} INFO - 179:	learn: 0.2301586	total: 1.24s	remaining: 1.16s
+[2025-09-17T23:33:40.137+0545] {logging_mixin.py:190} INFO - 180:	learn: 0.2289537	total: 1.25s	remaining: 1.15s
+[2025-09-17T23:33:40.145+0545] {logging_mixin.py:190} INFO - 181:	learn: 0.2281712	total: 1.26s	remaining: 1.15s
+[2025-09-17T23:33:40.152+0545] {logging_mixin.py:190} INFO - 182:	learn: 0.2273692	total: 1.26s	remaining: 1.14s
+[2025-09-17T23:33:40.159+0545] {logging_mixin.py:190} INFO - 183:	learn: 0.2267375	total: 1.27s	remaining: 1.13s
+[2025-09-17T23:33:40.167+0545] {logging_mixin.py:190} INFO - 184:	learn: 0.2256209	total: 1.28s	remaining: 1.13s
+[2025-09-17T23:33:40.174+0545] {logging_mixin.py:190} INFO - 185:	learn: 0.2249286	total: 1.28s	remaining: 1.12s
+[2025-09-17T23:33:40.181+0545] {logging_mixin.py:190} INFO - 186:	learn: 0.2242943	total: 1.29s	remaining: 1.11s
+[2025-09-17T23:33:40.189+0545] {logging_mixin.py:190} INFO - 187:	learn: 0.2234893	total: 1.3s	remaining: 1.1s
+[2025-09-17T23:33:40.196+0545] {logging_mixin.py:190} INFO - 188:	learn: 0.2226789	total: 1.3s	remaining: 1.1s
+[2025-09-17T23:33:40.203+0545] {logging_mixin.py:190} INFO - 189:	learn: 0.2220890	total: 1.31s	remaining: 1.09s
+[2025-09-17T23:33:40.211+0545] {logging_mixin.py:190} INFO - 190:	learn: 0.2212167	total: 1.32s	remaining: 1.08s
+[2025-09-17T23:33:40.219+0545] {logging_mixin.py:190} INFO - 191:	learn: 0.2204422	total: 1.32s	remaining: 1.08s
+[2025-09-17T23:33:40.226+0545] {logging_mixin.py:190} INFO - 192:	learn: 0.2198466	total: 1.33s	remaining: 1.07s
+[2025-09-17T23:33:40.234+0545] {logging_mixin.py:190} INFO - 193:	learn: 0.2188470	total: 1.34s	remaining: 1.06s
+[2025-09-17T23:33:40.241+0545] {logging_mixin.py:190} INFO - 194:	learn: 0.2178749	total: 1.35s	remaining: 1.06s
+[2025-09-17T23:33:40.248+0545] {logging_mixin.py:190} INFO - 195:	learn: 0.2171491	total: 1.35s	remaining: 1.05s
+[2025-09-17T23:33:40.256+0545] {logging_mixin.py:190} INFO - 196:	learn: 0.2159250	total: 1.36s	remaining: 1.04s
+[2025-09-17T23:33:40.263+0545] {logging_mixin.py:190} INFO - 197:	learn: 0.2152356	total: 1.37s	remaining: 1.03s
+[2025-09-17T23:33:40.270+0545] {logging_mixin.py:190} INFO - 198:	learn: 0.2145066	total: 1.37s	remaining: 1.03s
+[2025-09-17T23:33:40.278+0545] {logging_mixin.py:190} INFO - 199:	learn: 0.2134340	total: 1.38s	remaining: 1.02s
+[2025-09-17T23:33:40.286+0545] {logging_mixin.py:190} INFO - 200:	learn: 0.2124231	total: 1.39s	remaining: 1.01s
+[2025-09-17T23:33:40.293+0545] {logging_mixin.py:190} INFO - 201:	learn: 0.2119899	total: 1.39s	remaining: 1.01s
+[2025-09-17T23:33:40.302+0545] {logging_mixin.py:190} INFO - 202:	learn: 0.2114567	total: 1.4s	remaining: 1s
+[2025-09-17T23:33:40.311+0545] {logging_mixin.py:190} INFO - 203:	learn: 0.2107034	total: 1.41s	remaining: 996ms
+[2025-09-17T23:33:40.320+0545] {logging_mixin.py:190} INFO - 204:	learn: 0.2101148	total: 1.42s	remaining: 990ms
+[2025-09-17T23:33:40.329+0545] {logging_mixin.py:190} INFO - 205:	learn: 0.2097669	total: 1.43s	remaining: 984ms
+[2025-09-17T23:33:40.337+0545] {logging_mixin.py:190} INFO - 206:	learn: 0.2093696	total: 1.43s	remaining: 977ms
+[2025-09-17T23:33:40.344+0545] {logging_mixin.py:190} INFO - 207:	learn: 0.2084166	total: 1.44s	remaining: 970ms
+[2025-09-17T23:33:40.351+0545] {logging_mixin.py:190} INFO - 208:	learn: 0.2079366	total: 1.45s	remaining: 963ms
+[2025-09-17T23:33:40.359+0545] {logging_mixin.py:190} INFO - 209:	learn: 0.2069310	total: 1.46s	remaining: 956ms
+[2025-09-17T23:33:40.366+0545] {logging_mixin.py:190} INFO - 210:	learn: 0.2062689	total: 1.46s	remaining: 949ms
+[2025-09-17T23:33:40.374+0545] {logging_mixin.py:190} INFO - 211:	learn: 0.2058703	total: 1.47s	remaining: 942ms
+[2025-09-17T23:33:40.381+0545] {logging_mixin.py:190} INFO - 212:	learn: 0.2051720	total: 1.48s	remaining: 935ms
+[2025-09-17T23:33:40.389+0545] {logging_mixin.py:190} INFO - 213:	learn: 0.2041584	total: 1.48s	remaining: 928ms
+[2025-09-17T23:33:40.396+0545] {logging_mixin.py:190} INFO - 214:	learn: 0.2033277	total: 1.49s	remaining: 921ms
+[2025-09-17T23:33:40.403+0545] {logging_mixin.py:190} INFO - 215:	learn: 0.2020232	total: 1.5s	remaining: 914ms
+[2025-09-17T23:33:40.411+0545] {logging_mixin.py:190} INFO - 216:	learn: 0.2011101	total: 1.5s	remaining: 907ms
+[2025-09-17T23:33:40.418+0545] {logging_mixin.py:190} INFO - 217:	learn: 0.2005562	total: 1.51s	remaining: 901ms
+[2025-09-17T23:33:40.426+0545] {logging_mixin.py:190} INFO - 218:	learn: 0.1997377	total: 1.52s	remaining: 893ms
+[2025-09-17T23:33:40.433+0545] {logging_mixin.py:190} INFO - 219:	learn: 0.1989120	total: 1.52s	remaining: 887ms
+[2025-09-17T23:33:40.440+0545] {logging_mixin.py:190} INFO - 220:	learn: 0.1984012	total: 1.53s	remaining: 879ms
+[2025-09-17T23:33:40.448+0545] {logging_mixin.py:190} INFO - 221:	learn: 0.1972963	total: 1.54s	remaining: 872ms
+[2025-09-17T23:33:40.455+0545] {logging_mixin.py:190} INFO - 222:	learn: 0.1967783	total: 1.54s	remaining: 865ms
+[2025-09-17T23:33:40.463+0545] {logging_mixin.py:190} INFO - 223:	learn: 0.1958360	total: 1.55s	remaining: 859ms
+[2025-09-17T23:33:40.470+0545] {logging_mixin.py:190} INFO - 224:	learn: 0.1953044	total: 1.56s	remaining: 852ms
+[2025-09-17T23:33:40.477+0545] {logging_mixin.py:190} INFO - 225:	learn: 0.1947547	total: 1.56s	remaining: 845ms
+[2025-09-17T23:33:40.485+0545] {logging_mixin.py:190} INFO - 226:	learn: 0.1940399	total: 1.57s	remaining: 838ms
+[2025-09-17T23:33:40.492+0545] {logging_mixin.py:190} INFO - 227:	learn: 0.1932523	total: 1.58s	remaining: 831ms
+[2025-09-17T23:33:40.500+0545] {logging_mixin.py:190} INFO - 228:	learn: 0.1926237	total: 1.58s	remaining: 824ms
+[2025-09-17T23:33:40.507+0545] {logging_mixin.py:190} INFO - 229:	learn: 0.1921083	total: 1.59s	remaining: 817ms
+[2025-09-17T23:33:40.514+0545] {logging_mixin.py:190} INFO - 230:	learn: 0.1914708	total: 1.6s	remaining: 810ms
+[2025-09-17T23:33:40.521+0545] {logging_mixin.py:190} INFO - 231:	learn: 0.1906039	total: 1.6s	remaining: 803ms
+[2025-09-17T23:33:40.529+0545] {logging_mixin.py:190} INFO - 232:	learn: 0.1896648	total: 1.61s	remaining: 796ms
+[2025-09-17T23:33:40.537+0545] {logging_mixin.py:190} INFO - 233:	learn: 0.1889974	total: 1.62s	remaining: 789ms
+[2025-09-17T23:33:40.544+0545] {logging_mixin.py:190} INFO - 234:	learn: 0.1882312	total: 1.63s	remaining: 782ms
+[2025-09-17T23:33:40.551+0545] {logging_mixin.py:190} INFO - 235:	learn: 0.1872805	total: 1.63s	remaining: 775ms
+[2025-09-17T23:33:40.559+0545] {logging_mixin.py:190} INFO - 236:	learn: 0.1866877	total: 1.64s	remaining: 768ms
+[2025-09-17T23:33:40.566+0545] {logging_mixin.py:190} INFO - 237:	learn: 0.1857524	total: 1.65s	remaining: 761ms
+[2025-09-17T23:33:40.574+0545] {logging_mixin.py:190} INFO - 238:	learn: 0.1850244	total: 1.65s	remaining: 754ms
+[2025-09-17T23:33:40.581+0545] {logging_mixin.py:190} INFO - 239:	learn: 0.1841711	total: 1.66s	remaining: 747ms
+[2025-09-17T23:33:40.588+0545] {logging_mixin.py:190} INFO - 240:	learn: 0.1834379	total: 1.67s	remaining: 740ms
+[2025-09-17T23:33:40.596+0545] {logging_mixin.py:190} INFO - 241:	learn: 0.1825431	total: 1.67s	remaining: 733ms
+[2025-09-17T23:33:40.603+0545] {logging_mixin.py:190} INFO - 242:	learn: 0.1819598	total: 1.68s	remaining: 726ms
+[2025-09-17T23:33:40.610+0545] {logging_mixin.py:190} INFO - 243:	learn: 0.1814051	total: 1.69s	remaining: 719ms
+[2025-09-17T23:33:40.618+0545] {logging_mixin.py:190} INFO - 244:	learn: 0.1808181	total: 1.69s	remaining: 712ms
+[2025-09-17T23:33:40.625+0545] {logging_mixin.py:190} INFO - 245:	learn: 0.1803549	total: 1.7s	remaining: 705ms
+[2025-09-17T23:33:40.632+0545] {logging_mixin.py:190} INFO - 246:	learn: 0.1794063	total: 1.71s	remaining: 698ms
+[2025-09-17T23:33:40.639+0545] {logging_mixin.py:190} INFO - 247:	learn: 0.1786199	total: 1.71s	remaining: 691ms
+[2025-09-17T23:33:40.647+0545] {logging_mixin.py:190} INFO - 248:	learn: 0.1777007	total: 1.72s	remaining: 684ms
+[2025-09-17T23:33:40.654+0545] {logging_mixin.py:190} INFO - 249:	learn: 0.1770132	total: 1.73s	remaining: 677ms
+[2025-09-17T23:33:40.662+0545] {logging_mixin.py:190} INFO - 250:	learn: 0.1762516	total: 1.73s	remaining: 670ms
+[2025-09-17T23:33:40.669+0545] {logging_mixin.py:190} INFO - 251:	learn: 0.1758724	total: 1.74s	remaining: 663ms
+[2025-09-17T23:33:40.677+0545] {logging_mixin.py:190} INFO - 252:	learn: 0.1751241	total: 1.75s	remaining: 657ms
+[2025-09-17T23:33:40.684+0545] {logging_mixin.py:190} INFO - 253:	learn: 0.1746385	total: 1.75s	remaining: 650ms
+[2025-09-17T23:33:40.691+0545] {logging_mixin.py:190} INFO - 254:	learn: 0.1742462	total: 1.76s	remaining: 643ms
+[2025-09-17T23:33:40.699+0545] {logging_mixin.py:190} INFO - 255:	learn: 0.1737272	total: 1.77s	remaining: 636ms
+[2025-09-17T23:33:40.706+0545] {logging_mixin.py:190} INFO - 256:	learn: 0.1731786	total: 1.77s	remaining: 629ms
+[2025-09-17T23:33:40.714+0545] {logging_mixin.py:190} INFO - 257:	learn: 0.1725197	total: 1.78s	remaining: 622ms
+[2025-09-17T23:33:40.721+0545] {logging_mixin.py:190} INFO - 258:	learn: 0.1720026	total: 1.79s	remaining: 615ms
+[2025-09-17T23:33:40.728+0545] {logging_mixin.py:190} INFO - 259:	learn: 0.1713885	total: 1.79s	remaining: 608ms
+[2025-09-17T23:33:40.735+0545] {logging_mixin.py:190} INFO - 260:	learn: 0.1705589	total: 1.8s	remaining: 601ms
+[2025-09-17T23:33:40.743+0545] {logging_mixin.py:190} INFO - 261:	learn: 0.1700262	total: 1.81s	remaining: 594ms
+[2025-09-17T23:33:40.750+0545] {logging_mixin.py:190} INFO - 262:	learn: 0.1693130	total: 1.82s	remaining: 587ms
+[2025-09-17T23:33:40.758+0545] {logging_mixin.py:190} INFO - 263:	learn: 0.1686304	total: 1.82s	remaining: 580ms
+[2025-09-17T23:33:40.765+0545] {logging_mixin.py:190} INFO - 264:	learn: 0.1682965	total: 1.83s	remaining: 573ms
+[2025-09-17T23:33:40.773+0545] {logging_mixin.py:190} INFO - 265:	learn: 0.1675125	total: 1.84s	remaining: 566ms
+[2025-09-17T23:33:40.780+0545] {logging_mixin.py:190} INFO - 266:	learn: 0.1670693	total: 1.84s	remaining: 559ms
+[2025-09-17T23:33:40.788+0545] {logging_mixin.py:190} INFO - 267:	learn: 0.1665572	total: 1.85s	remaining: 552ms
+[2025-09-17T23:33:40.795+0545] {logging_mixin.py:190} INFO - 268:	learn: 0.1658953	total: 1.86s	remaining: 545ms
+[2025-09-17T23:33:40.803+0545] {logging_mixin.py:190} INFO - 269:	learn: 0.1652775	total: 1.86s	remaining: 539ms
+[2025-09-17T23:33:40.811+0545] {logging_mixin.py:190} INFO - 270:	learn: 0.1646583	total: 1.87s	remaining: 532ms
+[2025-09-17T23:33:40.818+0545] {logging_mixin.py:190} INFO - 271:	learn: 0.1642212	total: 1.88s	remaining: 525ms
+[2025-09-17T23:33:40.825+0545] {logging_mixin.py:190} INFO - 272:	learn: 0.1635615	total: 1.89s	remaining: 518ms
+[2025-09-17T23:33:40.833+0545] {logging_mixin.py:190} INFO - 273:	learn: 0.1629005	total: 1.89s	remaining: 511ms
+[2025-09-17T23:33:40.840+0545] {logging_mixin.py:190} INFO - 274:	learn: 0.1622613	total: 1.9s	remaining: 504ms
+[2025-09-17T23:33:40.847+0545] {logging_mixin.py:190} INFO - 275:	learn: 0.1613196	total: 1.91s	remaining: 497ms
+[2025-09-17T23:33:40.855+0545] {logging_mixin.py:190} INFO - 276:	learn: 0.1607622	total: 1.91s	remaining: 490ms
+[2025-09-17T23:33:40.863+0545] {logging_mixin.py:190} INFO - 277:	learn: 0.1603238	total: 1.92s	remaining: 483ms
+[2025-09-17T23:33:40.870+0545] {logging_mixin.py:190} INFO - 278:	learn: 0.1598946	total: 1.93s	remaining: 477ms
+[2025-09-17T23:33:40.878+0545] {logging_mixin.py:190} INFO - 279:	learn: 0.1594491	total: 1.93s	remaining: 470ms
+[2025-09-17T23:33:40.885+0545] {logging_mixin.py:190} INFO - 280:	learn: 0.1590216	total: 1.94s	remaining: 463ms
+[2025-09-17T23:33:40.892+0545] {logging_mixin.py:190} INFO - 281:	learn: 0.1583542	total: 1.95s	remaining: 456ms
+[2025-09-17T23:33:40.900+0545] {logging_mixin.py:190} INFO - 282:	learn: 0.1576494	total: 1.95s	remaining: 449ms
+[2025-09-17T23:33:40.907+0545] {logging_mixin.py:190} INFO - 283:	learn: 0.1567736	total: 1.96s	remaining: 442ms
+[2025-09-17T23:33:40.915+0545] {logging_mixin.py:190} INFO - 284:	learn: 0.1562069	total: 1.97s	remaining: 435ms
+[2025-09-17T23:33:40.922+0545] {logging_mixin.py:190} INFO - 285:	learn: 0.1558323	total: 1.97s	remaining: 428ms
+[2025-09-17T23:33:40.930+0545] {logging_mixin.py:190} INFO - 286:	learn: 0.1549741	total: 1.98s	remaining: 421ms
+[2025-09-17T23:33:40.937+0545] {logging_mixin.py:190} INFO - 287:	learn: 0.1544121	total: 1.99s	remaining: 414ms
+[2025-09-17T23:33:40.944+0545] {logging_mixin.py:190} INFO - 288:	learn: 0.1539560	total: 2s	remaining: 407ms
+[2025-09-17T23:33:40.952+0545] {logging_mixin.py:190} INFO - 289:	learn: 0.1533399	total: 2s	remaining: 400ms
+[2025-09-17T23:33:40.959+0545] {logging_mixin.py:190} INFO - 290:	learn: 0.1530053	total: 2.01s	remaining: 394ms
+[2025-09-17T23:33:40.967+0545] {logging_mixin.py:190} INFO - 291:	learn: 0.1524244	total: 2.02s	remaining: 387ms
+[2025-09-17T23:33:40.974+0545] {logging_mixin.py:190} INFO - 292:	learn: 0.1520526	total: 2.02s	remaining: 380ms
+[2025-09-17T23:33:40.982+0545] {logging_mixin.py:190} INFO - 293:	learn: 0.1512767	total: 2.03s	remaining: 373ms
+[2025-09-17T23:33:40.989+0545] {logging_mixin.py:190} INFO - 294:	learn: 0.1510074	total: 2.04s	remaining: 366ms
+[2025-09-17T23:33:40.996+0545] {logging_mixin.py:190} INFO - 295:	learn: 0.1505859	total: 2.04s	remaining: 359ms
+[2025-09-17T23:33:41.004+0545] {logging_mixin.py:190} INFO - 296:	learn: 0.1498913	total: 2.05s	remaining: 352ms
+[2025-09-17T23:33:41.011+0545] {logging_mixin.py:190} INFO - 297:	learn: 0.1494753	total: 2.06s	remaining: 345ms
+[2025-09-17T23:33:41.018+0545] {logging_mixin.py:190} INFO - 298:	learn: 0.1490715	total: 2.06s	remaining: 338ms
+[2025-09-17T23:33:41.026+0545] {logging_mixin.py:190} INFO - 299:	learn: 0.1487271	total: 2.07s	remaining: 331ms
+[2025-09-17T23:33:41.033+0545] {logging_mixin.py:190} INFO - 300:	learn: 0.1481960	total: 2.08s	remaining: 324ms
+[2025-09-17T23:33:41.040+0545] {logging_mixin.py:190} INFO - 301:	learn: 0.1477251	total: 2.08s	remaining: 317ms
+[2025-09-17T23:33:41.048+0545] {logging_mixin.py:190} INFO - 302:	learn: 0.1472089	total: 2.09s	remaining: 311ms
+[2025-09-17T23:33:41.055+0545] {logging_mixin.py:190} INFO - 303:	learn: 0.1463048	total: 2.1s	remaining: 304ms
+[2025-09-17T23:33:41.063+0545] {logging_mixin.py:190} INFO - 304:	learn: 0.1458711	total: 2.1s	remaining: 297ms
+[2025-09-17T23:33:41.070+0545] {logging_mixin.py:190} INFO - 305:	learn: 0.1453621	total: 2.11s	remaining: 290ms
+[2025-09-17T23:33:41.077+0545] {logging_mixin.py:190} INFO - 306:	learn: 0.1449693	total: 2.12s	remaining: 283ms
+[2025-09-17T23:33:41.085+0545] {logging_mixin.py:190} INFO - 307:	learn: 0.1444855	total: 2.12s	remaining: 276ms
+[2025-09-17T23:33:41.092+0545] {logging_mixin.py:190} INFO - 308:	learn: 0.1437790	total: 2.13s	remaining: 269ms
+[2025-09-17T23:33:41.099+0545] {logging_mixin.py:190} INFO - 309:	learn: 0.1433126	total: 2.14s	remaining: 262ms
+[2025-09-17T23:33:41.107+0545] {logging_mixin.py:190} INFO - 310:	learn: 0.1429991	total: 2.15s	remaining: 255ms
+[2025-09-17T23:33:41.114+0545] {logging_mixin.py:190} INFO - 311:	learn: 0.1425612	total: 2.15s	remaining: 248ms
+[2025-09-17T23:33:41.121+0545] {logging_mixin.py:190} INFO - 312:	learn: 0.1421167	total: 2.16s	remaining: 241ms
+[2025-09-17T23:33:41.128+0545] {logging_mixin.py:190} INFO - 313:	learn: 0.1414092	total: 2.17s	remaining: 234ms
+[2025-09-17T23:33:41.136+0545] {logging_mixin.py:190} INFO - 314:	learn: 0.1410653	total: 2.17s	remaining: 228ms
+[2025-09-17T23:33:41.144+0545] {logging_mixin.py:190} INFO - 315:	learn: 0.1405836	total: 2.18s	remaining: 221ms
+[2025-09-17T23:33:41.151+0545] {logging_mixin.py:190} INFO - 316:	learn: 0.1401650	total: 2.19s	remaining: 214ms
+[2025-09-17T23:33:41.158+0545] {logging_mixin.py:190} INFO - 317:	learn: 0.1398648	total: 2.19s	remaining: 207ms
+[2025-09-17T23:33:41.166+0545] {logging_mixin.py:190} INFO - 318:	learn: 0.1392479	total: 2.2s	remaining: 200ms
+[2025-09-17T23:33:41.173+0545] {logging_mixin.py:190} INFO - 319:	learn: 0.1387254	total: 2.21s	remaining: 193ms
+[2025-09-17T23:33:41.181+0545] {logging_mixin.py:190} INFO - 320:	learn: 0.1384349	total: 2.21s	remaining: 186ms
+[2025-09-17T23:33:41.188+0545] {logging_mixin.py:190} INFO - 321:	learn: 0.1379358	total: 2.22s	remaining: 179ms
+[2025-09-17T23:33:41.195+0545] {logging_mixin.py:190} INFO - 322:	learn: 0.1373338	total: 2.23s	remaining: 172ms
+[2025-09-17T23:33:41.202+0545] {logging_mixin.py:190} INFO - 323:	learn: 0.1369469	total: 2.23s	remaining: 165ms
+[2025-09-17T23:33:41.210+0545] {logging_mixin.py:190} INFO - 324:	learn: 0.1366209	total: 2.24s	remaining: 159ms
+[2025-09-17T23:33:41.217+0545] {logging_mixin.py:190} INFO - 325:	learn: 0.1362567	total: 2.25s	remaining: 152ms
+[2025-09-17T23:33:41.225+0545] {logging_mixin.py:190} INFO - 326:	learn: 0.1358883	total: 2.25s	remaining: 145ms
+[2025-09-17T23:33:41.232+0545] {logging_mixin.py:190} INFO - 327:	learn: 0.1353612	total: 2.26s	remaining: 138ms
+[2025-09-17T23:33:41.239+0545] {logging_mixin.py:190} INFO - 328:	learn: 0.1348818	total: 2.27s	remaining: 131ms
+[2025-09-17T23:33:41.247+0545] {logging_mixin.py:190} INFO - 329:	learn: 0.1341679	total: 2.27s	remaining: 124ms
+[2025-09-17T23:33:41.254+0545] {logging_mixin.py:190} INFO - 330:	learn: 0.1336064	total: 2.28s	remaining: 117ms
+[2025-09-17T23:33:41.261+0545] {logging_mixin.py:190} INFO - 331:	learn: 0.1332940	total: 2.29s	remaining: 110ms
+[2025-09-17T23:33:41.269+0545] {logging_mixin.py:190} INFO - 332:	learn: 0.1329699	total: 2.29s	remaining: 103ms
+[2025-09-17T23:33:41.276+0545] {logging_mixin.py:190} INFO - 333:	learn: 0.1324389	total: 2.3s	remaining: 96.5ms
+[2025-09-17T23:33:41.284+0545] {logging_mixin.py:190} INFO - 334:	learn: 0.1321803	total: 2.31s	remaining: 89.6ms
+[2025-09-17T23:33:41.291+0545] {logging_mixin.py:190} INFO - 335:	learn: 0.1319399	total: 2.31s	remaining: 82.7ms
+[2025-09-17T23:33:41.299+0545] {logging_mixin.py:190} INFO - 336:	learn: 0.1311031	total: 2.32s	remaining: 75.8ms
+[2025-09-17T23:33:41.306+0545] {logging_mixin.py:190} INFO - 337:	learn: 0.1307966	total: 2.33s	remaining: 68.9ms
+[2025-09-17T23:33:41.313+0545] {logging_mixin.py:190} INFO - 338:	learn: 0.1304902	total: 2.33s	remaining: 62ms
+[2025-09-17T23:33:41.320+0545] {logging_mixin.py:190} INFO - 339:	learn: 0.1302338	total: 2.34s	remaining: 55.1ms
+[2025-09-17T23:33:41.328+0545] {logging_mixin.py:190} INFO - 340:	learn: 0.1296793	total: 2.35s	remaining: 48.2ms
+[2025-09-17T23:33:41.336+0545] {logging_mixin.py:190} INFO - 341:	learn: 0.1292313	total: 2.36s	remaining: 41.3ms
+[2025-09-17T23:33:41.346+0545] {logging_mixin.py:190} INFO - 342:	learn: 0.1286978	total: 2.37s	remaining: 34.5ms
+[2025-09-17T23:33:41.357+0545] {logging_mixin.py:190} INFO - 343:	learn: 0.1283396	total: 2.38s	remaining: 27.6ms
+[2025-09-17T23:33:41.365+0545] {logging_mixin.py:190} INFO - 344:	learn: 0.1278701	total: 2.38s	remaining: 20.7ms
+[2025-09-17T23:33:41.372+0545] {logging_mixin.py:190} INFO - 345:	learn: 0.1274238	total: 2.39s	remaining: 13.8ms
+[2025-09-17T23:33:41.380+0545] {logging_mixin.py:190} INFO - 346:	learn: 0.1268391	total: 2.4s	remaining: 6.91ms
+[2025-09-17T23:33:41.387+0545] {logging_mixin.py:190} INFO - 347:	learn: 0.1263741	total: 2.4s	remaining: 0us
+[2025-09-17T23:33:41.435+0545] {logging_mixin.py:190} INFO - Final model accuracy: 0.7310149041873669
+[2025-09-17T23:33:43.746+0545] {logging_mixin.py:190} WARNING - 2025/09/17 23:33:43 WARNING mlflow.models.model: Model logged without a signature and input example. Please set `input_example` parameter when logging the model to auto infer the model signature.
+[2025-09-17T23:33:43.768+0545] {logging_mixin.py:190} WARNING - Registered model 'Telco_CatBoost_Model' already exists. Creating a new version of this model...
+[2025-09-17T23:33:43.773+0545] {logging_mixin.py:190} WARNING - Created version '2' of model 'Telco_CatBoost_Model'.
+[2025-09-17T23:33:43.775+0545] {taskinstance.py:3313} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 768, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 734, in _execute_callable
+    return ExecutionCallableRunner(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/baseoperator.py", line 424, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/operators/python.py", line 238, in execute
+    return_value = self.execute_callable()
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/operators/python.py", line 256, in execute_callable
+    return runner.run(*self.op_args, **self.op_kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+  File "/home/kali/airflow/dags/telco.py", line 363, in model_training
+    with open(model_path, 'wb') as f:
+FileNotFoundError: [Errno 2] No such file or directory: '/home/kali/projects/MLops/model/telco_model.pkl'
+[2025-09-17T23:33:43.781+0545] {logging_mixin.py:190} INFO - Task instance in failure state
+[2025-09-17T23:33:43.781+0545] {logging_mixin.py:190} INFO - Task start:2025-09-17 17:48:09.455778+00:00 end:2025-09-17 17:48:43.780831+00:00 duration:34.325053
+[2025-09-17T23:33:43.781+0545] {logging_mixin.py:190} INFO - Task:<Task(PythonOperator): model_training> dag:<DAG: telco_ml_full_pipeline_dag> dagrun:<DagRun telco_ml_full_pipeline_dag @ 2025-09-17 17:44:20.448611+00:00: manual__2025-09-17T17:44:20.448611+00:00, state:running, queued_at: 2025-09-17 17:44:20.471705+00:00. externally triggered: True>
+[2025-09-17T23:33:43.782+0545] {logging_mixin.py:190} INFO - Failure caused by [Errno 2] No such file or directory: '/home/kali/projects/MLops/model/telco_model.pkl'
+[2025-09-17T23:33:43.782+0545] {taskinstance.py:1226} INFO - Marking task as FAILED. dag_id=telco_ml_full_pipeline_dag, task_id=model_training, run_id=manual__2025-09-17T17:44:20.448611+00:00, execution_date=20250917T174420, start_date=20250917T174809, end_date=20250917T174843
+[2025-09-17T23:33:43.845+0545] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2025-09-17T23:33:43.846+0545] {standard_task_runner.py:124} ERROR - Failed to execute job 380 for task model_training ([Errno 2] No such file or directory: '/home/kali/projects/MLops/model/telco_model.pkl'; 7580)
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/task/task_runner/standard_task_runner.py", line 117, in _start_by_fork
+    ret = args.func(args, dag=self.dag)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/cli/cli_config.py", line 49, in command
+    return func(*args, **kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/cli.py", line 116, in wrapper
+    return f(*args, **kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/cli/commands/task_command.py", line 483, in task_run
+    task_return_code = _run_task_by_selected_method(args, _dag, ti)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/cli/commands/task_command.py", line 256, in _run_task_by_selected_method
+    return _run_raw_task(args, ti)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/cli/commands/task_command.py", line 341, in _run_raw_task
+    return ti._run_raw_task(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/session.py", line 97, in wrapper
+    return func(*args, session=session, **kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 3006, in _run_raw_task
+    return _run_raw_task(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 274, in _run_raw_task
+    TaskInstance._execute_task_with_callbacks(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 3161, in _execute_task_with_callbacks
+    result = self._execute_task(context, task_orig)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 3185, in _execute_task
+    return _execute_task(self, context, task_orig)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 768, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 734, in _execute_callable
+    return ExecutionCallableRunner(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/baseoperator.py", line 424, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/operators/python.py", line 238, in execute
+    return_value = self.execute_callable()
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/operators/python.py", line 256, in execute_callable
+    return runner.run(*self.op_args, **self.op_kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+  File "/home/kali/airflow/dags/telco.py", line 363, in model_training
+    with open(model_path, 'wb') as f:
+FileNotFoundError: [Errno 2] No such file or directory: '/home/kali/projects/MLops/model/telco_model.pkl'
+[2025-09-17T23:33:43.898+0545] {local_task_job_runner.py:266} INFO - Task exited with return code 1
+[2025-09-17T23:33:43.951+0545] {taskinstance.py:3901} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-09-17T23:33:43.983+0545] {local_task_job_runner.py:245} INFO - ::endgroup::

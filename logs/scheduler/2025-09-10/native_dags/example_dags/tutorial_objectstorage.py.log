@@ -1,0 +1,960 @@
+[2025-09-10T14:32:32.810+0545] {processor.py:186} INFO - Started process (PID=71677) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:32:32.811+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T14:32:32.813+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:32:32.812+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:32:32.824+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:32:32.958+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:32:32.957+0545] {override.py:1901} INFO - Created Permission View: can delete on DAG:tutorial_objectstorage
+[2025-09-10T14:32:32.990+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:32:32.989+0545] {override.py:1901} INFO - Created Permission View: can edit on DAG:tutorial_objectstorage
+[2025-09-10T14:32:33.020+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:32:33.019+0545] {override.py:1901} INFO - Created Permission View: can read on DAG:tutorial_objectstorage
+[2025-09-10T14:32:33.073+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:32:33.073+0545] {override.py:1901} INFO - Created Permission View: can delete on DAG Run:tutorial_objectstorage
+[2025-09-10T14:32:33.103+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:32:33.103+0545] {override.py:1901} INFO - Created Permission View: can create on DAG Run:tutorial_objectstorage
+[2025-09-10T14:32:33.132+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:32:33.131+0545] {override.py:1901} INFO - Created Permission View: menu access on DAG Run:tutorial_objectstorage
+[2025-09-10T14:32:33.168+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:32:33.167+0545] {override.py:1901} INFO - Created Permission View: can read on DAG Run:tutorial_objectstorage
+[2025-09-10T14:32:33.168+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:32:33.168+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:32:33.179+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:32:33.179+0545] {dag.py:3262} INFO - Creating ORM DAG for tutorial_objectstorage
+[2025-09-10T14:32:33.180+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:32:33.180+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T14:32:33.221+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.418 seconds
+[2025-09-10T14:34:06.061+0545] {processor.py:186} INFO - Started process (PID=72084) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:34:06.063+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T14:34:06.066+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:34:06.065+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:34:06.074+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:34:06.092+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:34:06.092+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:34:06.111+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:34:06.110+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T14:34:06.158+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.102 seconds
+[2025-09-10T14:34:48.438+0545] {processor.py:186} INFO - Started process (PID=72208) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:34:48.440+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T14:34:48.441+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:34:48.441+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:34:48.450+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:34:48.463+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:34:48.463+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:34:48.480+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:34:48.480+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T14:34:48.522+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.089 seconds
+[2025-09-10T14:35:53.604+0545] {processor.py:186} INFO - Started process (PID=72331) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:35:53.606+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T14:35:53.608+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:35:53.608+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:35:53.617+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:35:53.633+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:35:53.632+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:35:53.646+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:35:53.646+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T14:35:53.688+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.096 seconds
+[2025-09-10T14:36:58.646+0545] {processor.py:186} INFO - Started process (PID=72563) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:36:58.647+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T14:36:58.649+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:36:58.649+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:36:58.659+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:36:58.673+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:36:58.672+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:36:58.685+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:36:58.685+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T14:36:58.727+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.092 seconds
+[2025-09-10T14:38:01.093+0545] {processor.py:186} INFO - Started process (PID=73333) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:38:01.095+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T14:38:01.097+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:38:01.096+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:38:01.104+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:38:01.117+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:38:01.117+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:38:01.129+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:38:01.128+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T14:38:01.170+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.086 seconds
+[2025-09-10T14:39:03.970+0545] {processor.py:186} INFO - Started process (PID=74603) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:39:03.972+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T14:39:03.974+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:39:03.974+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:39:03.984+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:39:04.000+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:39:03.999+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:39:04.013+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:39:04.012+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T14:39:04.055+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.097 seconds
+[2025-09-10T14:40:07.407+0545] {processor.py:186} INFO - Started process (PID=74726) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:40:07.408+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T14:40:07.410+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:40:07.410+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:40:07.418+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:40:07.431+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:40:07.431+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:40:07.443+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:40:07.443+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T14:40:07.486+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.088 seconds
+[2025-09-10T14:41:07.256+0545] {processor.py:186} INFO - Started process (PID=74814) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:41:07.258+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T14:41:07.260+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:41:07.259+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:41:07.268+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:41:07.282+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:41:07.282+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:41:07.297+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:41:07.296+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T14:41:07.352+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.109 seconds
+[2025-09-10T14:42:14.726+0545] {processor.py:186} INFO - Started process (PID=74988) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:42:14.729+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T14:42:14.732+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:42:14.730+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:42:14.743+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:42:14.761+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:42:14.760+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:42:14.774+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:42:14.774+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T14:42:14.815+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.102 seconds
+[2025-09-10T14:43:24.456+0545] {processor.py:186} INFO - Started process (PID=75326) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:43:24.458+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T14:43:24.460+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:43:24.460+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:43:24.471+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:43:24.484+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:43:24.484+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:43:24.499+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:43:24.498+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T14:43:24.545+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.100 seconds
+[2025-09-10T14:44:09.614+0545] {processor.py:186} INFO - Started process (PID=75407) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:44:09.617+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T14:44:09.629+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:44:09.628+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:44:09.785+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:44:09.802+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:44:09.802+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:44:09.813+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:44:09.813+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T14:44:09.858+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.256 seconds
+[2025-09-10T14:45:10.723+0545] {processor.py:186} INFO - Started process (PID=75505) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:45:10.725+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T14:45:10.729+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:45:10.729+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:45:10.743+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:45:10.762+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:45:10.761+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:45:10.776+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:45:10.775+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T14:45:10.820+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.104 seconds
+[2025-09-10T14:46:10.182+0545] {processor.py:186} INFO - Started process (PID=75638) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:46:10.184+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T14:46:10.187+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:46:10.186+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:46:10.212+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:46:10.238+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:46:10.238+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:46:10.256+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:46:10.256+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T14:46:10.312+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.138 seconds
+[2025-09-10T14:47:21.165+0545] {processor.py:186} INFO - Started process (PID=76573) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:47:21.166+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T14:47:21.169+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:47:21.168+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:47:21.180+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:47:21.195+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:47:21.195+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:47:21.210+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:47:21.210+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T14:47:21.255+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.095 seconds
+[2025-09-10T14:48:33.812+0545] {processor.py:186} INFO - Started process (PID=77302) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:48:33.814+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T14:48:33.818+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:48:33.818+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:48:33.836+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:48:33.856+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:48:33.856+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:48:33.880+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:48:33.880+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T14:48:34.022+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.221 seconds
+[2025-09-10T14:49:52.718+0545] {processor.py:186} INFO - Started process (PID=77835) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:49:52.730+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T14:49:52.737+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:49:52.737+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:49:52.760+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:49:52.820+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:49:52.819+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:49:52.843+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:49:52.843+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T14:49:52.909+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.205 seconds
+[2025-09-10T14:50:33.763+0545] {processor.py:186} INFO - Started process (PID=78918) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:50:33.765+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T14:50:33.767+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:50:33.767+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:50:33.777+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:50:33.789+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:50:33.788+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:50:33.800+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:50:33.800+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T14:50:33.842+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.086 seconds
+[2025-09-10T14:51:47.409+0545] {processor.py:186} INFO - Started process (PID=79819) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:51:47.410+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T14:51:47.414+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:51:47.413+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:51:47.427+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:51:47.450+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:51:47.449+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:51:47.473+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:51:47.472+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T14:51:47.522+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.123 seconds
+[2025-09-10T14:52:50.858+0545] {processor.py:186} INFO - Started process (PID=80184) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:52:50.861+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T14:52:50.864+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:52:50.864+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:52:50.879+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:52:50.904+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:52:50.904+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:52:50.940+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:52:50.939+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T14:52:51.014+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.164 seconds
+[2025-09-10T14:54:03.812+0545] {processor.py:186} INFO - Started process (PID=80996) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:54:03.814+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T14:54:03.816+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:54:03.815+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:54:03.824+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:54:03.836+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:54:03.836+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:54:03.858+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:54:03.857+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T14:54:03.907+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.100 seconds
+[2025-09-10T14:55:10.443+0545] {processor.py:186} INFO - Started process (PID=81244) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:55:10.445+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T14:55:10.448+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:55:10.448+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:55:10.464+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:55:10.491+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:55:10.491+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:55:10.515+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:55:10.515+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T14:55:10.575+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.141 seconds
+[2025-09-10T14:55:48.870+0545] {processor.py:186} INFO - Started process (PID=81603) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:55:48.871+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T14:55:48.874+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:55:48.873+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:55:48.883+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:55:48.897+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:55:48.897+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:55:48.911+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:55:48.911+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T14:55:48.955+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.091 seconds
+[2025-09-10T14:56:55.450+0545] {processor.py:186} INFO - Started process (PID=81718) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:56:55.452+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T14:56:55.455+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:56:55.454+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:56:55.465+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:56:55.479+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:56:55.479+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:56:55.493+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:56:55.492+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T14:56:55.535+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.093 seconds
+[2025-09-10T14:58:03.017+0545] {processor.py:186} INFO - Started process (PID=81964) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:58:03.019+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T14:58:03.021+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:58:03.021+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:58:03.032+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:58:03.048+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:58:03.047+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:58:03.060+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:58:03.060+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T14:58:03.111+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.100 seconds
+[2025-09-10T14:59:08.887+0545] {processor.py:186} INFO - Started process (PID=82155) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:59:08.889+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T14:59:08.892+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:59:08.891+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:59:08.902+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T14:59:08.916+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:59:08.916+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:59:08.929+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:59:08.929+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T14:59:08.971+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.091 seconds
+[2025-09-10T15:00:12.115+0545] {processor.py:186} INFO - Started process (PID=82272) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:00:12.117+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T15:00:12.119+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:00:12.118+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:00:12.127+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:00:12.139+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:00:12.139+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:00:12.151+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:00:12.151+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T15:00:12.193+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.085 seconds
+[2025-09-10T15:01:17.060+0545] {processor.py:186} INFO - Started process (PID=82437) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:01:17.062+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T15:01:17.064+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:01:17.064+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:01:17.076+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:01:17.090+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:01:17.090+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:01:17.105+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:01:17.105+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T15:01:17.152+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.098 seconds
+[2025-09-10T15:02:22.529+0545] {processor.py:186} INFO - Started process (PID=82556) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:02:22.531+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T15:02:22.533+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:02:22.533+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:02:22.545+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:02:22.559+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:02:22.559+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:02:22.571+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:02:22.571+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T15:02:22.614+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.092 seconds
+[2025-09-10T15:03:27.050+0545] {processor.py:186} INFO - Started process (PID=82661) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:03:27.051+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T15:03:27.053+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:03:27.053+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:03:27.068+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:03:27.088+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:03:27.087+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:03:27.106+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:03:27.105+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T15:03:27.154+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.111 seconds
+[2025-09-10T15:04:32.700+0545] {processor.py:186} INFO - Started process (PID=82764) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:04:32.703+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T15:04:32.705+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:04:32.705+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:04:32.715+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:04:32.730+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:04:32.730+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:04:32.744+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:04:32.743+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T15:04:32.786+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.097 seconds
+[2025-09-10T15:05:38.768+0545] {processor.py:186} INFO - Started process (PID=82868) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:05:38.770+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T15:05:38.772+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:05:38.772+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:05:38.782+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:05:38.796+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:05:38.795+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:05:38.808+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:05:38.807+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T15:05:38.853+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.092 seconds
+[2025-09-10T15:06:42.760+0545] {processor.py:186} INFO - Started process (PID=83024) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:06:42.762+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T15:06:42.767+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:06:42.766+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:06:42.780+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:06:42.804+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:06:42.803+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:06:42.828+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:06:42.827+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T15:06:42.910+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.157 seconds
+[2025-09-10T15:07:47.699+0545] {processor.py:186} INFO - Started process (PID=83245) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:07:47.701+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T15:07:47.703+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:07:47.703+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:07:47.714+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:07:47.727+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:07:47.726+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:07:47.738+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:07:47.738+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T15:07:47.780+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.089 seconds
+[2025-09-10T15:08:54.710+0545] {processor.py:186} INFO - Started process (PID=83463) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:08:54.711+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T15:08:54.713+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:08:54.713+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:08:54.728+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:08:54.744+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:08:54.744+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:08:54.760+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:08:54.760+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T15:08:54.807+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.105 seconds
+[2025-09-10T15:10:01.822+0545] {processor.py:186} INFO - Started process (PID=83647) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:10:01.824+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T15:10:01.826+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:10:01.826+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:10:01.844+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:10:01.871+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:10:01.870+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:10:01.895+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:10:01.894+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T15:10:01.958+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.148 seconds
+[2025-09-10T15:11:08.644+0545] {processor.py:186} INFO - Started process (PID=83819) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:11:08.646+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T15:11:08.649+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:11:08.649+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:11:08.659+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:11:08.672+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:11:08.672+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:11:08.685+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:11:08.685+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T15:11:08.726+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.091 seconds
+[2025-09-10T15:12:08.557+0545] {processor.py:186} INFO - Started process (PID=83968) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:12:08.559+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T15:12:08.561+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:12:08.561+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:12:08.577+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:12:08.593+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:12:08.593+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:12:08.612+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:12:08.612+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T15:12:08.663+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.114 seconds
+[2025-09-10T15:13:15.250+0545] {processor.py:186} INFO - Started process (PID=84201) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:13:15.252+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T15:13:15.254+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:13:15.254+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:13:15.266+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:13:15.280+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:13:15.280+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:13:15.295+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:13:15.295+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T15:13:15.335+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.094 seconds
+[2025-09-10T15:14:19.916+0545] {processor.py:186} INFO - Started process (PID=84324) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:14:19.919+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T15:14:19.921+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:14:19.920+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:14:19.932+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:14:19.947+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:14:19.946+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:14:19.959+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:14:19.959+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T15:14:19.999+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.089 seconds
+[2025-09-10T15:15:20.251+0545] {processor.py:186} INFO - Started process (PID=84472) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:15:20.253+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T15:15:20.255+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:15:20.255+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:15:20.266+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:15:20.282+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:15:20.282+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:15:20.294+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:15:20.293+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T15:15:20.340+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.096 seconds
+[2025-09-10T15:16:24.461+0545] {processor.py:186} INFO - Started process (PID=84600) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:16:24.463+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T15:16:24.465+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:16:24.465+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:16:24.474+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:16:24.489+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:16:24.489+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:16:24.504+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:16:24.503+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T15:16:24.549+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.096 seconds
+[2025-09-10T15:17:40.987+0545] {processor.py:186} INFO - Started process (PID=84747) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:17:40.989+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T15:17:40.992+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:17:40.992+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:17:41.005+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:17:41.021+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:17:41.020+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:17:41.035+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:17:41.035+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T15:17:41.074+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.095 seconds
+[2025-09-10T15:18:47.035+0545] {processor.py:186} INFO - Started process (PID=84910) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:18:47.037+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T15:18:47.039+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:18:47.039+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:18:47.052+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:18:47.073+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:18:47.073+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:18:47.088+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:18:47.088+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T15:18:47.141+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.114 seconds
+[2025-09-10T15:19:45.759+0545] {processor.py:186} INFO - Started process (PID=85013) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:19:45.762+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T15:19:45.764+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:19:45.764+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:19:45.777+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:19:45.799+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:19:45.799+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:19:45.819+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:19:45.819+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T15:19:45.886+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.134 seconds
+[2025-09-10T15:20:55.221+0545] {processor.py:186} INFO - Started process (PID=85167) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:20:55.222+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T15:20:55.224+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:20:55.224+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:20:55.235+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:20:55.250+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:20:55.249+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:20:55.262+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:20:55.262+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T15:20:55.304+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.089 seconds
+[2025-09-10T15:22:01.294+0545] {processor.py:186} INFO - Started process (PID=85404) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:22:01.296+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T15:22:01.300+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:22:01.299+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:22:01.320+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:22:01.337+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:22:01.336+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:22:01.351+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:22:01.351+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T15:22:01.395+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.109 seconds
+[2025-09-10T15:23:12.240+0545] {processor.py:186} INFO - Started process (PID=85579) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:23:12.242+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T15:23:12.245+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:23:12.244+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:23:12.256+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:23:12.271+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:23:12.271+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:23:12.284+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:23:12.284+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T15:23:12.325+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.092 seconds
+[2025-09-10T15:24:14.077+0545] {processor.py:186} INFO - Started process (PID=85668) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:24:14.079+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T15:24:14.081+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:24:14.081+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:24:14.092+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:24:14.107+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:24:14.106+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:24:14.119+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:24:14.119+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T15:24:14.164+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.094 seconds
+[2025-09-10T15:25:16.741+0545] {processor.py:186} INFO - Started process (PID=85769) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:25:16.743+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T15:25:16.745+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:25:16.745+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:25:16.757+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:25:16.773+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:25:16.773+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:25:16.788+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:25:16.788+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T15:25:16.833+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.100 seconds
+[2025-09-10T15:26:30.764+0545] {processor.py:186} INFO - Started process (PID=85904) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:26:30.766+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T15:26:30.768+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:26:30.768+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:26:30.780+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:26:30.796+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:26:30.796+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:26:30.815+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:26:30.814+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T15:26:30.857+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.100 seconds
+[2025-09-10T15:27:35.189+0545] {processor.py:186} INFO - Started process (PID=86033) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:27:35.191+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T15:27:35.194+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:27:35.193+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:27:35.205+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:27:35.219+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:27:35.219+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:27:35.234+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:27:35.233+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T15:27:35.280+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.098 seconds
+[2025-09-10T15:28:37.294+0545] {processor.py:186} INFO - Started process (PID=86162) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:28:37.295+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T15:28:37.298+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:28:37.297+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:28:37.307+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:28:37.321+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:28:37.320+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:28:37.332+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:28:37.332+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T15:28:37.375+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.088 seconds
+[2025-09-10T15:29:38.624+0545] {processor.py:186} INFO - Started process (PID=86261) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:29:38.626+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T15:29:38.629+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:29:38.628+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:29:38.641+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:29:38.656+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:29:38.656+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:29:38.670+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:29:38.670+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T15:29:38.720+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.103 seconds
+[2025-09-10T15:30:41.584+0545] {processor.py:186} INFO - Started process (PID=86392) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:30:41.586+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T15:30:41.589+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:30:41.589+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:30:41.602+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:30:41.618+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:30:41.617+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:30:41.631+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:30:41.631+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T15:30:41.674+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.098 seconds
+[2025-09-10T15:31:45.979+0545] {processor.py:186} INFO - Started process (PID=86521) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:31:45.981+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T15:31:45.983+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:31:45.982+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:31:45.993+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:31:46.007+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:31:46.007+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:31:46.021+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:31:46.021+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T15:31:46.068+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.096 seconds
+[2025-09-10T15:32:53.605+0545] {processor.py:186} INFO - Started process (PID=86642) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:32:53.607+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T15:32:53.609+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:32:53.609+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:32:53.621+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:32:53.635+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:32:53.635+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:32:53.649+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:32:53.649+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T15:32:53.698+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.101 seconds
+[2025-09-10T15:34:00.271+0545] {processor.py:186} INFO - Started process (PID=86744) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:34:00.273+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T15:34:00.276+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:34:00.275+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:34:00.290+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:34:00.306+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:34:00.306+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:34:00.326+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:34:00.326+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T15:34:00.376+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.115 seconds
+[2025-09-10T15:35:01.610+0545] {processor.py:186} INFO - Started process (PID=86842) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:35:01.612+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T15:35:01.614+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:35:01.614+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:35:01.628+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:35:01.646+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:35:01.646+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:35:01.663+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:35:01.663+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T15:35:01.720+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.119 seconds
+[2025-09-10T15:36:10.248+0545] {processor.py:186} INFO - Started process (PID=86944) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:36:10.250+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T15:36:10.252+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:36:10.252+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:36:10.267+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:36:10.284+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:36:10.284+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:36:10.301+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:36:10.300+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T15:36:10.351+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.114 seconds
+[2025-09-10T15:37:25.502+0545] {processor.py:186} INFO - Started process (PID=87070) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:37:25.504+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T15:37:25.506+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:37:25.505+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:37:25.523+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:37:25.546+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:37:25.545+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:37:25.567+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:37:25.566+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T15:37:25.619+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.130 seconds
+[2025-09-10T15:38:04.651+0545] {processor.py:186} INFO - Started process (PID=87200) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:38:04.653+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T15:38:04.656+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:38:04.656+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:38:04.670+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:38:04.688+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:38:04.687+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:38:04.706+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:38:04.705+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T15:38:04.756+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.115 seconds
+[2025-09-10T15:39:09.813+0545] {processor.py:186} INFO - Started process (PID=87299) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:39:09.816+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T15:39:09.820+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:39:09.818+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:39:09.835+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:39:09.860+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:39:09.859+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:39:09.887+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:39:09.887+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T15:39:09.942+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.135 seconds
+[2025-09-10T15:40:16.334+0545] {processor.py:186} INFO - Started process (PID=87459) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:40:16.336+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T15:40:16.339+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:40:16.339+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:40:16.351+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:40:16.371+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:40:16.371+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:40:16.389+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:40:16.389+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T15:40:16.431+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.108 seconds
+[2025-09-10T15:41:24.120+0545] {processor.py:186} INFO - Started process (PID=87654) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:41:24.123+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T15:41:24.126+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:41:24.126+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:41:24.140+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:41:24.161+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:41:24.160+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:41:24.179+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:41:24.178+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T15:41:24.229+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.117 seconds
+[2025-09-10T15:42:30.534+0545] {processor.py:186} INFO - Started process (PID=87751) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:42:30.536+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T15:42:30.540+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:42:30.539+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:42:30.551+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T15:42:30.574+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:42:30.574+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:42:30.594+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:42:30.593+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T15:42:30.638+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.113 seconds
+[2025-09-10T17:22:20.396+0545] {processor.py:186} INFO - Started process (PID=93922) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:22:20.397+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T17:22:20.401+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:22:20.401+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:22:20.417+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:22:20.448+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:22:20.448+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:22:20.479+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:22:20.478+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T17:22:20.558+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.169 seconds
+[2025-09-10T17:23:23.418+0545] {processor.py:186} INFO - Started process (PID=94024) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:23:23.420+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T17:23:23.422+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:23:23.422+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:23:23.432+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:23:23.446+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:23:23.446+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:23:23.458+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:23:23.458+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T17:23:23.500+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.089 seconds
+[2025-09-10T17:24:26.760+0545] {processor.py:186} INFO - Started process (PID=94120) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:24:26.761+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T17:24:26.763+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:24:26.762+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:24:26.772+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:24:26.787+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:24:26.787+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:24:26.801+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:24:26.800+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T17:24:26.843+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.090 seconds
+[2025-09-10T17:25:34.167+0545] {processor.py:186} INFO - Started process (PID=94217) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:25:34.169+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T17:25:34.171+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:25:34.170+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:25:34.182+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:25:34.196+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:25:34.196+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:25:34.208+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:25:34.208+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T17:25:34.249+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.090 seconds
+[2025-09-10T17:26:36.515+0545] {processor.py:186} INFO - Started process (PID=94313) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:26:36.517+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T17:26:36.519+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:26:36.519+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:26:36.527+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:26:36.539+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:26:36.539+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:26:36.550+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:26:36.550+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T17:26:36.597+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.088 seconds
+[2025-09-10T17:27:45.105+0545] {processor.py:186} INFO - Started process (PID=94427) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:27:45.106+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T17:27:45.108+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:27:45.108+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:27:45.118+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:27:45.131+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:27:45.131+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:27:45.143+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:27:45.143+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T17:27:45.185+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.086 seconds
+[2025-09-10T17:28:50.341+0545] {processor.py:186} INFO - Started process (PID=94641) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:28:50.343+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T17:28:50.345+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:28:50.345+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:28:50.354+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:28:50.367+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:28:50.367+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:28:50.380+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:28:50.380+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T17:28:50.424+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.089 seconds
+[2025-09-10T17:30:00.338+0545] {processor.py:186} INFO - Started process (PID=94744) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:30:00.341+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T17:30:00.343+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:30:00.343+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:30:00.359+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:30:00.379+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:30:00.379+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:30:00.392+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:30:00.392+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T17:30:00.433+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.106 seconds
+[2025-09-10T17:31:03.916+0545] {processor.py:186} INFO - Started process (PID=94864) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:31:03.920+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T17:31:03.923+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:31:03.923+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:31:03.934+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:31:03.953+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:31:03.952+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:31:03.971+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:31:03.970+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T17:31:04.012+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.102 seconds
+[2025-09-10T17:33:47.235+0545] {processor.py:186} INFO - Started process (PID=95084) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:33:47.236+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T17:33:47.237+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:33:47.237+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:33:47.245+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:33:47.263+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:33:47.263+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:33:47.274+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:33:47.274+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T17:33:47.316+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.086 seconds
+[2025-09-10T17:34:51.428+0545] {processor.py:186} INFO - Started process (PID=95486) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:34:51.430+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T17:34:51.432+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:34:51.432+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:34:51.444+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:34:51.476+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:34:51.475+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:34:51.506+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:34:51.505+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T17:34:51.564+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.144 seconds
+[2025-09-10T17:37:03.894+0545] {processor.py:186} INFO - Started process (PID=95825) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:37:03.897+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T17:37:03.900+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:37:03.900+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:37:03.910+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:37:03.929+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:37:03.929+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:37:03.941+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:37:03.940+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T17:37:03.982+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.095 seconds
+[2025-09-10T17:40:51.748+0545] {processor.py:186} INFO - Started process (PID=96218) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:40:51.750+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T17:40:51.752+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:40:51.751+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:40:51.760+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:40:51.776+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:40:51.776+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:40:51.788+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:40:51.787+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T17:40:51.831+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.088 seconds
+[2025-09-10T17:41:59.033+0545] {processor.py:186} INFO - Started process (PID=96329) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:41:59.034+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T17:41:59.037+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:41:59.037+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:41:59.050+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:41:59.070+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:41:59.070+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:41:59.090+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:41:59.090+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T17:41:59.135+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.112 seconds
+[2025-09-10T17:43:12.934+0545] {processor.py:186} INFO - Started process (PID=96437) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:43:12.936+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T17:43:12.939+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:43:12.938+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:43:12.949+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:43:12.964+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:43:12.963+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:43:12.975+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:43:12.975+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T17:43:13.014+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.087 seconds
+[2025-09-10T17:44:25.420+0545] {processor.py:186} INFO - Started process (PID=96544) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:44:25.422+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T17:44:25.425+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:44:25.424+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:44:25.439+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:44:25.453+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:44:25.453+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:44:25.468+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:44:25.467+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T17:44:25.512+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.099 seconds
+[2025-09-10T17:45:43.068+0545] {processor.py:186} INFO - Started process (PID=96828) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:45:43.071+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T17:45:43.075+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:45:43.074+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:45:43.090+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:45:43.125+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:45:43.125+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:45:43.145+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:45:43.145+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T17:45:43.196+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.135 seconds
+[2025-09-10T17:47:25.873+0545] {processor.py:186} INFO - Started process (PID=97048) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:47:25.875+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T17:47:25.878+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:47:25.877+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:47:25.888+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:47:25.902+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:47:25.901+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:47:25.914+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:47:25.914+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T17:47:25.956+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.091 seconds
+[2025-09-10T17:48:53.682+0545] {processor.py:186} INFO - Started process (PID=97220) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:48:53.684+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T17:48:53.687+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:48:53.686+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:48:53.696+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:48:53.710+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:48:53.710+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:48:53.724+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:48:53.724+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T17:48:53.763+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.088 seconds
+[2025-09-10T17:49:42.498+0545] {processor.py:186} INFO - Started process (PID=97290) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:49:42.500+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T17:49:42.502+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:49:42.502+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:49:42.513+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:49:42.529+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:49:42.529+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:49:42.543+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:49:42.543+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T17:49:42.586+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.094 seconds
+[2025-09-10T17:50:53.914+0545] {processor.py:186} INFO - Started process (PID=97406) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:50:53.916+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T17:50:53.918+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:50:53.917+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:50:53.926+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:50:53.940+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:50:53.940+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:50:53.953+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:50:53.953+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T17:50:53.993+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.084 seconds
+[2025-09-10T17:52:05.363+0545] {processor.py:186} INFO - Started process (PID=97524) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:52:05.365+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T17:52:05.367+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:52:05.367+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:52:05.378+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:52:05.393+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:52:05.392+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:52:05.405+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:52:05.405+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T17:52:05.447+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.091 seconds
+[2025-09-10T17:53:22.150+0545] {processor.py:186} INFO - Started process (PID=97641) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:53:22.152+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T17:53:22.154+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:53:22.154+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:53:22.165+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:53:22.179+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:53:22.179+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:53:22.192+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:53:22.192+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T17:53:22.231+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.089 seconds
+[2025-09-10T17:54:33.816+0545] {processor.py:186} INFO - Started process (PID=97750) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:54:33.818+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T17:54:33.821+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:54:33.820+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:54:33.831+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:54:33.845+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:54:33.845+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:54:33.857+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:54:33.857+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T17:54:33.899+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.090 seconds
+[2025-09-10T17:55:49.555+0545] {processor.py:186} INFO - Started process (PID=97865) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:55:49.556+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T17:55:49.558+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:55:49.558+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:55:49.568+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:55:49.581+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:55:49.580+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:55:49.592+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:55:49.592+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T17:55:49.631+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.083 seconds
+[2025-09-10T17:57:04.670+0545] {processor.py:186} INFO - Started process (PID=97982) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:57:04.672+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T17:57:04.675+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:57:04.674+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:57:04.684+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:57:04.699+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:57:04.699+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:57:04.711+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:57:04.711+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T17:57:04.752+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.088 seconds
+[2025-09-10T17:58:15.616+0545] {processor.py:186} INFO - Started process (PID=98088) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:58:15.618+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T17:58:15.620+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:58:15.620+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:58:15.631+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:58:15.647+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:58:15.646+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:58:15.662+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:58:15.662+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T17:58:15.701+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.091 seconds
+[2025-09-10T17:59:29.714+0545] {processor.py:186} INFO - Started process (PID=98197) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:59:29.716+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T17:59:29.718+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:59:29.718+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:59:29.728+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T17:59:29.743+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:59:29.743+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:59:29.755+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:59:29.755+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T17:59:29.797+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.091 seconds
+[2025-09-10T18:00:42.794+0545] {processor.py:186} INFO - Started process (PID=98307) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:00:42.795+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T18:00:42.798+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:00:42.797+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:00:42.807+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:00:42.821+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:00:42.821+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:00:42.833+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:00:42.833+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T18:00:42.874+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.086 seconds
+[2025-09-10T18:01:53.083+0545] {processor.py:186} INFO - Started process (PID=98473) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:01:53.085+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T18:01:53.087+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:01:53.087+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:01:53.097+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:01:53.110+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:01:53.110+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:01:53.123+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:01:53.122+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T18:01:53.167+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.091 seconds
+[2025-09-10T18:03:06.996+0545] {processor.py:186} INFO - Started process (PID=98586) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:03:06.997+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T18:03:06.999+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:03:06.999+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:03:07.008+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:03:07.021+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:03:07.021+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:03:07.033+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:03:07.033+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T18:03:07.075+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.086 seconds
+[2025-09-10T18:04:21.746+0545] {processor.py:186} INFO - Started process (PID=98693) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:04:21.748+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T18:04:21.750+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:04:21.750+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:04:21.761+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:04:21.775+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:04:21.775+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:04:21.787+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:04:21.786+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T18:04:21.829+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.089 seconds
+[2025-09-10T18:05:37.670+0545] {processor.py:186} INFO - Started process (PID=98831) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:05:37.671+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T18:05:37.673+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:05:37.673+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:05:37.684+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:05:37.698+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:05:37.698+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:05:37.711+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:05:37.711+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T18:05:37.754+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.091 seconds
+[2025-09-10T18:06:52.560+0545] {processor.py:186} INFO - Started process (PID=98940) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:06:52.562+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T18:06:52.565+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:06:52.564+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:06:52.575+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:06:52.591+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:06:52.591+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:06:52.607+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:06:52.607+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T18:06:52.652+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.098 seconds
+[2025-09-10T18:08:05.068+0545] {processor.py:186} INFO - Started process (PID=99054) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:08:05.070+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T18:08:05.073+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:08:05.072+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:08:05.083+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:08:05.096+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:08:05.096+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:08:05.109+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:08:05.108+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T18:08:05.152+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.092 seconds
+[2025-09-10T18:09:15.957+0545] {processor.py:186} INFO - Started process (PID=99159) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:09:15.959+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T18:09:15.961+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:09:15.961+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:09:15.972+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:09:15.986+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:09:15.985+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:09:15.997+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:09:15.997+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T18:09:16.040+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.090 seconds
+[2025-09-10T18:10:29.107+0545] {processor.py:186} INFO - Started process (PID=99267) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:10:29.109+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T18:10:29.112+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:10:29.111+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:10:29.123+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:10:29.137+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:10:29.136+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:10:29.149+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:10:29.149+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T18:10:29.191+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.091 seconds
+[2025-09-10T18:11:39.402+0545] {processor.py:186} INFO - Started process (PID=99369) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:11:39.404+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T18:11:39.407+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:11:39.407+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:11:39.419+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:11:39.436+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:11:39.436+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:11:39.452+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:11:39.452+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T18:11:39.498+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.102 seconds
+[2025-09-10T18:12:53.266+0545] {processor.py:186} INFO - Started process (PID=99482) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:12:53.268+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T18:12:53.270+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:12:53.270+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:12:53.280+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:12:53.292+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:12:53.292+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:12:53.304+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:12:53.304+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T18:12:53.347+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.088 seconds
+[2025-09-10T18:14:09.520+0545] {processor.py:186} INFO - Started process (PID=99598) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:14:09.522+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T18:14:09.524+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:14:09.524+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:14:09.534+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:14:09.549+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:14:09.549+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:14:09.561+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:14:09.561+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T18:14:09.604+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.091 seconds
+[2025-09-10T18:15:21.295+0545] {processor.py:186} INFO - Started process (PID=99713) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:15:21.297+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T18:15:21.299+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:15:21.299+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:15:21.310+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:15:21.325+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:15:21.325+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:15:21.338+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:15:21.337+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T18:15:21.381+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.094 seconds
+[2025-09-10T18:16:30.411+0545] {processor.py:186} INFO - Started process (PID=99817) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:16:30.412+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T18:16:30.415+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:16:30.414+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:16:30.425+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:16:30.438+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:16:30.438+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:16:30.451+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:16:30.450+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T18:16:30.490+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.086 seconds
+[2025-09-10T18:17:37.709+0545] {processor.py:186} INFO - Started process (PID=99923) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:17:37.711+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T18:17:37.713+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:17:37.713+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:17:37.723+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:17:37.737+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:17:37.736+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:17:37.748+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:17:37.748+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T18:17:37.791+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.090 seconds
+[2025-09-10T18:18:51.249+0545] {processor.py:186} INFO - Started process (PID=100033) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:18:51.251+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T18:18:51.253+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:18:51.253+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:18:51.263+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:18:51.278+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:18:51.278+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:18:51.290+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:18:51.290+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T18:18:51.330+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.086 seconds
+[2025-09-10T18:20:00.797+0545] {processor.py:186} INFO - Started process (PID=100143) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:20:00.799+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T18:20:00.801+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:20:00.800+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:20:00.812+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:20:00.827+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:20:00.827+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:20:00.839+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:20:00.839+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T18:20:00.880+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.091 seconds
+[2025-09-10T18:21:08.783+0545] {processor.py:186} INFO - Started process (PID=100253) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:21:08.785+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T18:21:08.787+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:21:08.786+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:21:08.795+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:21:08.808+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:21:08.808+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:21:08.820+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:21:08.820+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T18:21:08.864+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.086 seconds
+[2025-09-10T18:22:26.421+0545] {processor.py:186} INFO - Started process (PID=100369) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:22:26.423+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T18:22:26.425+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:22:26.425+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:22:26.436+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:22:26.451+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:22:26.451+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:22:26.464+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:22:26.463+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T18:22:26.506+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.092 seconds
+[2025-09-10T18:23:42.223+0545] {processor.py:186} INFO - Started process (PID=100481) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:23:42.225+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T18:23:42.227+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:23:42.226+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:23:42.237+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:23:42.252+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:23:42.252+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:23:42.265+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:23:42.265+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T18:23:42.307+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.092 seconds
+[2025-09-10T18:24:56.778+0545] {processor.py:186} INFO - Started process (PID=100604) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:24:56.780+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T18:24:56.782+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:24:56.782+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:24:56.793+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:24:56.807+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:24:56.806+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:24:56.818+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:24:56.818+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T18:24:56.861+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.089 seconds
+[2025-09-10T18:26:10.118+0545] {processor.py:186} INFO - Started process (PID=100718) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:26:10.120+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T18:26:10.122+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:26:10.122+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:26:10.130+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:26:10.142+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:26:10.142+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:26:10.154+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:26:10.154+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T18:26:10.193+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.080 seconds
+[2025-09-10T18:27:20.173+0545] {processor.py:186} INFO - Started process (PID=100824) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:27:20.175+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T18:27:20.178+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:27:20.177+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:27:20.187+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:27:20.200+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:27:20.200+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:27:20.212+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:27:20.212+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T18:27:20.253+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.087 seconds
+[2025-09-10T18:28:33.572+0545] {processor.py:186} INFO - Started process (PID=100927) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:28:33.574+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T18:28:33.577+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:28:33.576+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:28:33.587+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:28:33.603+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:28:33.602+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:28:33.616+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:28:33.616+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T18:28:33.656+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.091 seconds
+[2025-09-10T18:29:50.657+0545] {processor.py:186} INFO - Started process (PID=101036) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:29:50.659+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T18:29:50.661+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:29:50.660+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:29:50.671+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:29:50.686+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:29:50.686+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:29:50.699+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:29:50.698+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T18:29:50.740+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.090 seconds
+[2025-09-10T18:31:06.928+0545] {processor.py:186} INFO - Started process (PID=101154) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:31:06.930+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T18:31:06.932+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:31:06.932+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:31:06.943+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:31:06.956+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:31:06.956+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:31:06.968+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:31:06.968+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T18:31:07.011+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.090 seconds
+[2025-09-10T18:32:27.755+0545] {processor.py:186} INFO - Started process (PID=101272) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:32:27.757+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T18:32:27.759+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:32:27.758+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:32:27.769+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:32:27.784+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:32:27.784+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:32:27.796+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:32:27.795+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T18:32:27.838+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.089 seconds
+[2025-09-10T18:33:45.905+0545] {processor.py:186} INFO - Started process (PID=101385) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:33:45.906+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T18:33:45.909+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:33:45.908+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:33:45.918+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:33:45.933+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:33:45.932+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:33:45.946+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:33:45.946+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T18:33:45.989+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.092 seconds
+[2025-09-10T18:35:03.918+0545] {processor.py:186} INFO - Started process (PID=101504) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:35:03.920+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T18:35:03.922+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:35:03.921+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:35:03.932+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:35:03.947+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:35:03.947+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:35:03.960+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:35:03.960+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T18:35:04.001+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.090 seconds
+[2025-09-10T18:36:17.250+0545] {processor.py:186} INFO - Started process (PID=101615) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:36:17.252+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T18:36:17.254+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:36:17.254+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:36:17.265+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:36:17.280+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:36:17.280+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:36:17.292+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:36:17.291+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T18:36:17.337+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.094 seconds
+[2025-09-10T18:37:33.613+0545] {processor.py:186} INFO - Started process (PID=101729) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:37:33.615+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T18:37:33.617+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:37:33.617+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:37:33.627+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:37:33.640+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:37:33.640+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:37:33.653+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:37:33.653+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T18:37:33.694+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.087 seconds
+[2025-09-10T18:38:47.358+0545] {processor.py:186} INFO - Started process (PID=101841) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:38:47.360+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T18:38:47.362+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:38:47.362+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:38:47.373+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:38:47.389+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:38:47.388+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:38:47.401+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:38:47.400+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T18:38:47.445+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.094 seconds
+[2025-09-10T18:39:56.796+0545] {processor.py:186} INFO - Started process (PID=101948) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:39:56.798+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T18:39:56.800+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:39:56.800+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:39:56.810+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:39:56.824+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:39:56.824+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:39:56.836+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:39:56.835+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T18:39:56.878+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.091 seconds
+[2025-09-10T18:41:08.345+0545] {processor.py:186} INFO - Started process (PID=102057) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:41:08.347+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T18:41:08.350+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:41:08.349+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:41:08.360+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:41:08.375+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:41:08.375+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:41:08.387+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:41:08.387+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T18:41:08.431+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.093 seconds
+[2025-09-10T18:42:19.782+0545] {processor.py:186} INFO - Started process (PID=102169) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:42:19.784+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T18:42:19.786+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:42:19.785+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:42:19.796+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:42:19.810+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:42:19.810+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:42:19.823+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:42:19.823+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T18:42:19.866+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.091 seconds
+[2025-09-10T18:43:32.269+0545] {processor.py:186} INFO - Started process (PID=102277) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:43:32.271+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T18:43:32.273+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:43:32.273+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:43:32.284+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:43:32.299+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:43:32.299+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:43:32.311+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:43:32.310+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T18:43:32.353+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.091 seconds
+[2025-09-10T18:44:43.121+0545] {processor.py:186} INFO - Started process (PID=102384) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:44:43.123+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T18:44:43.125+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:44:43.125+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:44:43.136+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:44:43.151+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:44:43.151+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:44:43.163+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:44:43.163+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T18:44:43.208+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.094 seconds
+[2025-09-10T18:45:58.791+0545] {processor.py:186} INFO - Started process (PID=102499) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:45:58.792+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T18:45:58.794+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:45:58.794+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:45:58.805+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:45:58.820+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:45:58.819+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:45:58.831+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:45:58.831+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T18:45:58.872+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.089 seconds
+[2025-09-10T18:47:18.389+0545] {processor.py:186} INFO - Started process (PID=102612) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:47:18.390+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T18:47:18.393+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:47:18.393+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:47:18.403+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:47:18.417+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:47:18.417+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:47:18.429+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:47:18.429+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T18:47:18.469+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.086 seconds
+[2025-09-10T18:48:29.303+0545] {processor.py:186} INFO - Started process (PID=102725) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:48:29.304+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T18:48:29.306+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:48:29.306+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:48:29.316+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:48:29.330+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:48:29.330+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:48:29.342+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:48:29.341+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T18:48:29.386+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.090 seconds
+[2025-09-10T18:49:46.769+0545] {processor.py:186} INFO - Started process (PID=102911) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:49:46.773+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T18:49:46.776+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:49:46.775+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:49:46.792+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:49:46.811+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:49:46.811+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:49:46.835+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:49:46.835+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T18:49:46.877+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.123 seconds
+[2025-09-10T18:51:15.382+0545] {processor.py:186} INFO - Started process (PID=103275) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:51:15.384+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py for tasks to queue
+[2025-09-10T18:51:15.386+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:51:15.386+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:51:15.394+0545] {processor.py:925} INFO - DAG(s) 'tutorial_objectstorage' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py
+[2025-09-10T18:51:15.408+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:51:15.408+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:51:15.420+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:51:15.420+0545] {dag.py:4180} INFO - Setting next_dagrun for tutorial_objectstorage to None, run_after=None
+[2025-09-10T18:51:15.462+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/tutorial_objectstorage.py took 0.087 seconds

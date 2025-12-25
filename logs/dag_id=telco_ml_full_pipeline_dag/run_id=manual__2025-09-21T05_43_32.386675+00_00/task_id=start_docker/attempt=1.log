@@ -1,0 +1,30 @@
+[2025-09-21T11:28:48.036+0545] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-09-21T11:28:48.049+0545] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: telco_ml_full_pipeline_dag.start_docker manual__2025-09-21T05:43:32.386675+00:00 [queued]>
+[2025-09-21T11:28:48.056+0545] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: telco_ml_full_pipeline_dag.start_docker manual__2025-09-21T05:43:32.386675+00:00 [queued]>
+[2025-09-21T11:28:48.056+0545] {taskinstance.py:2867} INFO - Starting attempt 1 of 2
+[2025-09-21T11:28:48.090+0545] {taskinstance.py:2890} INFO - Executing <Task(BashOperator): start_docker> on 2025-09-21 05:43:32.386675+00:00
+[2025-09-21T11:28:48.100+0545] {standard_task_runner.py:72} INFO - Started process 34223 to run task
+[2025-09-21T11:28:48.103+0545] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'telco_ml_full_pipeline_dag', 'start_docker', 'manual__2025-09-21T05:43:32.386675+00:00', '--job-id', '592', '--raw', '--subdir', 'DAGS_FOLDER/telco.py', '--cfg-path', '/tmp/tmpyx8dqi5s']
+[2025-09-21T11:28:48.103+0545] {standard_task_runner.py:105} INFO - Job 592: Subtask start_docker
+[2025-09-21T11:28:48.170+0545] {task_command.py:467} INFO - Running <TaskInstance: telco_ml_full_pipeline_dag.start_docker manual__2025-09-21T05:43:32.386675+00:00 [running]> on host kali-MacBookPro12-1
+[2025-09-21T11:28:48.278+0545] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_EMAIL='dipesh_24152362@sunway.edu.np' AIRFLOW_CTX_DAG_OWNER='dipesh' AIRFLOW_CTX_DAG_ID='telco_ml_full_pipeline_dag' AIRFLOW_CTX_TASK_ID='start_docker' AIRFLOW_CTX_EXECUTION_DATE='2025-09-21T05:43:32.386675+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-09-21T05:43:32.386675+00:00'
+[2025-09-21T11:28:48.279+0545] {logging_mixin.py:190} INFO - Task instance is in running state
+[2025-09-21T11:28:48.279+0545] {logging_mixin.py:190} INFO -  Previous state of the Task instance: queued
+[2025-09-21T11:28:48.279+0545] {logging_mixin.py:190} INFO - Current task name:start_docker state:running start_date:2025-09-21 05:43:48.049579+00:00
+[2025-09-21T11:28:48.279+0545] {logging_mixin.py:190} INFO - Dag name:telco_ml_full_pipeline_dag and current dag run status:running
+[2025-09-21T11:28:48.280+0545] {taskinstance.py:732} INFO - ::endgroup::
+[2025-09-21T11:28:48.280+0545] {subprocess.py:78} INFO - Tmp dir root location: /tmp
+[2025-09-21T11:28:48.281+0545] {subprocess.py:88} INFO - Running command: ['/usr/bin/bash', '-c', 'docker start ml_container ml_redis']
+[2025-09-21T11:28:48.304+0545] {subprocess.py:99} INFO - Output:
+[2025-09-21T11:28:48.329+0545] {subprocess.py:106} INFO - ml_container
+[2025-09-21T11:28:48.329+0545] {subprocess.py:106} INFO - ml_redis
+[2025-09-21T11:28:48.330+0545] {subprocess.py:110} INFO - Command exited with return code 0
+[2025-09-21T11:28:48.375+0545] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2025-09-21T11:28:48.375+0545] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=telco_ml_full_pipeline_dag, task_id=start_docker, run_id=manual__2025-09-21T05:43:32.386675+00:00, execution_date=20250921T054332, start_date=20250921T054348, end_date=20250921T054348
+[2025-09-21T11:28:48.449+0545] {logging_mixin.py:190} INFO - Task instance in success state
+[2025-09-21T11:28:48.449+0545] {logging_mixin.py:190} INFO -  Previous state of the Task instance: running
+[2025-09-21T11:28:48.450+0545] {logging_mixin.py:190} INFO - Dag name:telco_ml_full_pipeline_dag queued_at:2025-09-21 05:43:32.418523+00:00
+[2025-09-21T11:28:48.451+0545] {logging_mixin.py:190} INFO - Task hostname:kali-MacBookPro12-1 operator:BashOperator
+[2025-09-21T11:28:48.516+0545] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2025-09-21T11:28:48.585+0545] {taskinstance.py:3901} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-09-21T11:28:48.617+0545] {local_task_job_runner.py:245} INFO - ::endgroup::

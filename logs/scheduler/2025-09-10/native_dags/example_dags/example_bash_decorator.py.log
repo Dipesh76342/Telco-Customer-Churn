@@ -1,0 +1,897 @@
+[2025-09-10T14:33:55.677+0545] {processor.py:186} INFO - Started process (PID=72072) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:33:55.678+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T14:33:55.680+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:33:55.680+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:33:55.696+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:33:55.838+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:33:55.837+0545] {override.py:1901} INFO - Created Permission View: can delete on DAG:example_bash_decorator
+[2025-09-10T14:33:55.871+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:33:55.870+0545] {override.py:1901} INFO - Created Permission View: can edit on DAG:example_bash_decorator
+[2025-09-10T14:33:55.904+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:33:55.904+0545] {override.py:1901} INFO - Created Permission View: can read on DAG:example_bash_decorator
+[2025-09-10T14:33:55.962+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:33:55.961+0545] {override.py:1901} INFO - Created Permission View: can delete on DAG Run:example_bash_decorator
+[2025-09-10T14:33:55.999+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:33:55.998+0545] {override.py:1901} INFO - Created Permission View: can create on DAG Run:example_bash_decorator
+[2025-09-10T14:33:56.031+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:33:56.031+0545] {override.py:1901} INFO - Created Permission View: menu access on DAG Run:example_bash_decorator
+[2025-09-10T14:33:56.063+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:33:56.062+0545] {override.py:1901} INFO - Created Permission View: can read on DAG Run:example_bash_decorator
+[2025-09-10T14:33:56.064+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:33:56.064+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:33:56.093+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:33:56.093+0545] {dag.py:3262} INFO - Creating ORM DAG for example_bash_decorator
+[2025-09-10T14:33:56.094+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:33:56.094+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T14:33:56.136+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.465 seconds
+[2025-09-10T14:35:10.076+0545] {processor.py:186} INFO - Started process (PID=72250) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:35:10.078+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T14:35:10.080+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:35:10.080+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:35:10.094+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:35:10.113+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:35:10.112+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:35:10.124+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:35:10.124+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T14:35:10.172+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.101 seconds
+[2025-09-10T14:36:16.591+0545] {processor.py:186} INFO - Started process (PID=72370) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:36:16.593+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T14:36:16.596+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:36:16.595+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:36:16.612+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:36:16.631+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:36:16.631+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:36:16.645+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:36:16.644+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T14:36:16.685+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.105 seconds
+[2025-09-10T14:37:22.943+0545] {processor.py:186} INFO - Started process (PID=72602) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:37:22.946+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T14:37:22.950+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:37:22.949+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:37:22.982+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:37:23.018+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:37:23.018+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:37:23.048+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:37:23.048+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T14:37:23.107+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.177 seconds
+[2025-09-10T14:38:24.151+0545] {processor.py:186} INFO - Started process (PID=73461) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:38:24.152+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T14:38:24.154+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:38:24.154+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:38:24.171+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:38:24.192+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:38:24.192+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:38:24.207+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:38:24.207+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T14:38:24.252+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.112 seconds
+[2025-09-10T14:39:29.125+0545] {processor.py:186} INFO - Started process (PID=74653) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:39:29.127+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T14:39:29.129+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:39:29.129+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:39:29.148+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:39:29.170+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:39:29.169+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:39:29.183+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:39:29.183+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T14:39:29.230+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.122 seconds
+[2025-09-10T14:40:32.192+0545] {processor.py:186} INFO - Started process (PID=74763) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:40:32.194+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T14:40:32.196+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:40:32.196+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:40:32.215+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:40:32.231+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:40:32.231+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:40:32.243+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:40:32.243+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T14:40:32.285+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.102 seconds
+[2025-09-10T14:41:31.102+0545] {processor.py:186} INFO - Started process (PID=74851) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:41:31.104+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T14:41:31.106+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:41:31.106+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:41:31.121+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:41:31.139+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:41:31.139+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:41:31.151+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:41:31.151+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T14:41:31.207+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.114 seconds
+[2025-09-10T14:42:40.301+0545] {processor.py:186} INFO - Started process (PID=75085) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:42:40.303+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T14:42:40.306+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:42:40.305+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:42:40.323+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:42:40.351+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:42:40.351+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:42:40.370+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:42:40.370+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T14:42:40.420+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.135 seconds
+[2025-09-10T14:43:50.208+0545] {processor.py:186} INFO - Started process (PID=75360) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:43:50.210+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T14:43:50.213+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:43:50.212+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:43:50.232+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:43:50.254+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:43:50.254+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:43:50.270+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:43:50.270+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T14:43:50.324+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.127 seconds
+[2025-09-10T14:45:01.464+0545] {processor.py:186} INFO - Started process (PID=75487) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:45:01.467+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T14:45:01.470+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:45:01.469+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:45:01.486+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:45:01.585+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:45:01.585+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:45:01.595+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:45:01.595+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T14:45:01.638+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.181 seconds
+[2025-09-10T14:46:02.706+0545] {processor.py:186} INFO - Started process (PID=75595) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:46:02.708+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T14:46:02.710+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:46:02.710+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:46:02.738+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:46:02.764+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:46:02.764+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:46:02.776+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:46:02.776+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T14:46:02.824+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.125 seconds
+[2025-09-10T14:47:11.921+0545] {processor.py:186} INFO - Started process (PID=76523) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:47:11.922+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T14:47:11.924+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:47:11.924+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:47:11.946+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:47:11.968+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:47:11.968+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:47:11.986+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:47:11.986+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T14:47:12.038+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.123 seconds
+[2025-09-10T14:48:24.304+0545] {processor.py:186} INFO - Started process (PID=77079) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:48:24.306+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T14:48:24.308+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:48:24.308+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:48:24.327+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:48:24.351+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:48:24.351+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:48:24.368+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:48:24.368+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T14:48:24.432+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.135 seconds
+[2025-09-10T14:49:42.220+0545] {processor.py:186} INFO - Started process (PID=77778) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:49:42.222+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T14:49:42.225+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:49:42.225+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:49:42.261+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:49:42.285+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:49:42.284+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:49:42.302+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:49:42.301+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T14:49:42.347+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.136 seconds
+[2025-09-10T14:51:00.331+0545] {processor.py:186} INFO - Started process (PID=79086) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:51:00.333+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T14:51:00.337+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:51:00.336+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:51:00.378+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:51:00.402+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:51:00.402+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:51:00.415+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:51:00.414+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T14:51:00.454+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.139 seconds
+[2025-09-10T14:52:13.062+0545] {processor.py:186} INFO - Started process (PID=80110) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:52:13.064+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T14:52:13.067+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:52:13.066+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:52:13.083+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:52:13.102+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:52:13.102+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:52:13.113+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:52:13.113+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T14:52:13.159+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.104 seconds
+[2025-09-10T14:53:17.119+0545] {processor.py:186} INFO - Started process (PID=80235) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:53:17.121+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T14:53:17.123+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:53:17.123+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:53:17.141+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:53:17.166+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:53:17.165+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:53:17.180+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:53:17.180+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T14:53:17.231+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.119 seconds
+[2025-09-10T14:54:31.742+0545] {processor.py:186} INFO - Started process (PID=81109) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:54:31.744+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T14:54:31.746+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:54:31.746+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:54:31.763+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:54:31.781+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:54:31.781+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:54:31.793+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:54:31.792+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T14:54:31.834+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.099 seconds
+[2025-09-10T14:55:39.674+0545] {processor.py:186} INFO - Started process (PID=81586) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:55:39.676+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T14:55:39.678+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:55:39.678+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:55:39.694+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:55:39.717+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:55:39.717+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:55:39.741+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:55:39.741+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T14:55:39.812+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.144 seconds
+[2025-09-10T14:56:47.720+0545] {processor.py:186} INFO - Started process (PID=81704) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:56:47.725+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T14:56:47.731+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:56:47.731+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:56:47.769+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:56:47.821+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:56:47.821+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:56:47.853+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:56:47.852+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T14:56:47.935+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.232 seconds
+[2025-09-10T14:57:54.451+0545] {processor.py:186} INFO - Started process (PID=81947) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:57:54.453+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T14:57:54.455+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:57:54.455+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:57:54.472+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:57:54.490+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:57:54.489+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:57:54.501+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:57:54.500+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T14:57:54.543+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.100 seconds
+[2025-09-10T14:59:02.280+0545] {processor.py:186} INFO - Started process (PID=82148) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:59:02.282+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T14:59:02.284+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:59:02.283+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:59:02.304+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T14:59:02.322+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:59:02.322+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:59:02.336+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:59:02.335+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T14:59:02.388+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.115 seconds
+[2025-09-10T15:00:06.932+0545] {processor.py:186} INFO - Started process (PID=82265) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:00:06.934+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T15:00:06.937+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:00:06.936+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:00:06.952+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:00:06.970+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:00:06.969+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:00:06.981+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:00:06.981+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T15:00:07.022+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.097 seconds
+[2025-09-10T15:01:11.766+0545] {processor.py:186} INFO - Started process (PID=82426) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:01:11.768+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T15:01:11.770+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:01:11.770+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:01:11.786+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:01:11.808+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:01:11.808+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:01:11.825+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:01:11.824+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T15:01:11.870+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.111 seconds
+[2025-09-10T15:02:14.813+0545] {processor.py:186} INFO - Started process (PID=82538) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:02:14.814+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T15:02:14.817+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:02:14.816+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:02:14.862+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:02:14.902+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:02:14.902+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:02:14.940+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:02:14.939+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T15:02:15.010+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.212 seconds
+[2025-09-10T15:03:18.641+0545] {processor.py:186} INFO - Started process (PID=82642) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:03:18.643+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T15:03:18.645+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:03:18.645+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:03:18.666+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:03:18.692+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:03:18.692+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:03:18.707+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:03:18.706+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T15:03:18.751+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.118 seconds
+[2025-09-10T15:04:24.756+0545] {processor.py:186} INFO - Started process (PID=82750) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:04:24.758+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T15:04:24.761+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:04:24.760+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:04:24.779+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:04:24.799+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:04:24.799+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:04:24.814+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:04:24.813+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T15:04:24.856+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.106 seconds
+[2025-09-10T15:05:29.840+0545] {processor.py:186} INFO - Started process (PID=82856) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:05:29.841+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T15:05:29.844+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:05:29.843+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:05:29.861+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:05:29.879+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:05:29.879+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:05:29.891+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:05:29.891+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T15:05:29.934+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.101 seconds
+[2025-09-10T15:06:35.203+0545] {processor.py:186} INFO - Started process (PID=82952) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:06:35.204+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T15:06:35.207+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:06:35.207+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:06:35.230+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:06:35.251+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:06:35.250+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:06:35.264+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:06:35.264+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T15:06:35.309+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.116 seconds
+[2025-09-10T15:07:42.506+0545] {processor.py:186} INFO - Started process (PID=83236) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:07:42.507+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T15:07:42.509+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:07:42.509+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:07:42.527+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:07:42.544+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:07:42.544+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:07:42.555+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:07:42.555+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T15:07:42.596+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.098 seconds
+[2025-09-10T15:08:48.238+0545] {processor.py:186} INFO - Started process (PID=83452) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:08:48.240+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T15:08:48.245+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:08:48.244+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:08:48.266+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:08:48.287+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:08:48.287+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:08:48.303+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:08:48.303+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T15:08:48.357+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.125 seconds
+[2025-09-10T15:09:53.521+0545] {processor.py:186} INFO - Started process (PID=83626) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:09:53.523+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T15:09:53.526+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:09:53.525+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:09:53.552+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:09:53.583+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:09:53.583+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:09:53.603+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:09:53.603+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T15:09:53.656+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.141 seconds
+[2025-09-10T15:11:01.092+0545] {processor.py:186} INFO - Started process (PID=83808) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:11:01.094+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T15:11:01.096+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:11:01.095+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:11:01.111+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:11:01.129+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:11:01.129+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:11:01.141+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:11:01.140+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T15:11:01.175+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.094 seconds
+[2025-09-10T15:12:03.242+0545] {processor.py:186} INFO - Started process (PID=83961) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:12:03.243+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T15:12:03.245+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:12:03.245+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:12:03.265+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:12:03.288+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:12:03.287+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:12:03.308+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:12:03.308+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T15:12:03.354+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.119 seconds
+[2025-09-10T15:13:08.362+0545] {processor.py:186} INFO - Started process (PID=84134) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:13:08.364+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T15:13:08.366+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:13:08.366+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:13:08.388+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:13:08.407+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:13:08.407+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:13:08.421+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:13:08.421+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T15:13:08.471+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.116 seconds
+[2025-09-10T15:14:13.395+0545] {processor.py:186} INFO - Started process (PID=84313) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:14:13.397+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T15:14:13.399+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:14:13.399+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:14:13.424+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:14:13.453+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:14:13.453+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:14:13.470+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:14:13.470+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T15:14:13.514+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.132 seconds
+[2025-09-10T15:15:14.537+0545] {processor.py:186} INFO - Started process (PID=84460) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:15:14.538+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T15:15:14.541+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:15:14.540+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:15:14.559+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:15:14.577+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:15:14.577+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:15:14.590+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:15:14.589+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T15:15:14.631+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.103 seconds
+[2025-09-10T15:16:18.191+0545] {processor.py:186} INFO - Started process (PID=84590) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:16:18.192+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T15:16:18.194+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:16:18.194+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:16:18.210+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:16:18.228+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:16:18.228+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:16:18.239+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:16:18.239+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T15:16:18.284+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.099 seconds
+[2025-09-10T15:17:30.666+0545] {processor.py:186} INFO - Started process (PID=84732) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:17:30.667+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T15:17:30.669+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:17:30.669+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:17:30.690+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:17:30.711+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:17:30.711+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:17:30.727+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:17:30.726+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T15:17:30.774+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.117 seconds
+[2025-09-10T15:18:40.036+0545] {processor.py:186} INFO - Started process (PID=84870) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:18:40.038+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T15:18:40.041+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:18:40.041+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:18:40.073+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:18:40.108+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:18:40.107+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:18:40.133+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:18:40.133+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T15:18:40.187+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.162 seconds
+[2025-09-10T15:19:39.778+0545] {processor.py:186} INFO - Started process (PID=84998) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:19:39.781+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T15:19:39.785+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:19:39.784+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:19:39.818+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:19:39.853+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:19:39.853+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:19:39.874+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:19:39.874+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T15:19:39.923+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.157 seconds
+[2025-09-10T15:20:49.936+0545] {processor.py:186} INFO - Started process (PID=85158) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:20:49.937+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T15:20:49.940+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:20:49.939+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:20:49.961+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:20:49.985+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:20:49.985+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:20:50.008+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:20:50.008+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T15:20:50.057+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.130 seconds
+[2025-09-10T15:21:55.077+0545] {processor.py:186} INFO - Started process (PID=85342) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:21:55.079+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T15:21:55.081+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:21:55.081+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:21:55.100+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:21:55.126+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:21:55.125+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:21:55.141+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:21:55.140+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T15:21:55.186+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.118 seconds
+[2025-09-10T15:23:05.613+0545] {processor.py:186} INFO - Started process (PID=85570) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:23:05.615+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T15:23:05.618+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:23:05.618+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:23:05.637+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:23:05.657+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:23:05.657+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:23:05.673+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:23:05.672+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T15:23:05.723+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.117 seconds
+[2025-09-10T15:24:09.441+0545] {processor.py:186} INFO - Started process (PID=85662) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:24:09.443+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T15:24:09.445+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:24:09.445+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:24:09.465+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:24:09.485+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:24:09.484+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:24:09.498+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:24:09.497+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T15:24:09.536+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.101 seconds
+[2025-09-10T15:25:11.451+0545] {processor.py:186} INFO - Started process (PID=85762) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:25:11.453+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T15:25:11.456+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:25:11.455+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:25:11.475+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:25:11.494+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:25:11.494+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:25:11.509+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:25:11.509+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T15:25:11.555+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.112 seconds
+[2025-09-10T15:26:21.606+0545] {processor.py:186} INFO - Started process (PID=85888) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:26:21.607+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T15:26:21.610+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:26:21.610+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:26:21.628+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:26:21.646+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:26:21.646+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:26:21.660+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:26:21.659+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T15:26:21.701+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.103 seconds
+[2025-09-10T15:27:29.432+0545] {processor.py:186} INFO - Started process (PID=86025) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:27:29.434+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T15:27:29.436+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:27:29.436+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:27:29.454+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:27:29.473+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:27:29.472+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:27:29.485+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:27:29.485+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T15:27:29.531+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.106 seconds
+[2025-09-10T15:28:31.186+0545] {processor.py:186} INFO - Started process (PID=86153) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:28:31.188+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T15:28:31.190+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:28:31.190+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:28:31.215+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:28:31.238+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:28:31.238+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:28:31.256+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:28:31.256+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T15:28:31.306+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.129 seconds
+[2025-09-10T15:29:32.722+0545] {processor.py:186} INFO - Started process (PID=86253) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:29:32.724+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T15:29:32.727+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:29:32.727+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:29:32.759+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:29:32.793+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:29:32.792+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:29:32.821+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:29:32.820+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T15:29:32.877+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.167 seconds
+[2025-09-10T15:30:35.632+0545] {processor.py:186} INFO - Started process (PID=86381) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:30:35.634+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T15:30:35.637+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:30:35.636+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:30:35.660+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:30:35.688+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:30:35.688+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:30:35.708+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:30:35.708+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T15:30:35.757+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.133 seconds
+[2025-09-10T15:31:41.540+0545] {processor.py:186} INFO - Started process (PID=86509) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:31:41.542+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T15:31:41.545+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:31:41.544+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:31:41.563+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:31:41.582+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:31:41.581+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:31:41.595+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:31:41.595+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T15:31:41.635+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.101 seconds
+[2025-09-10T15:32:45.699+0545] {processor.py:186} INFO - Started process (PID=86631) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:32:45.700+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T15:32:45.703+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:32:45.703+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:32:45.724+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:32:45.745+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:32:45.745+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:32:45.760+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:32:45.760+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T15:32:45.808+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.117 seconds
+[2025-09-10T15:33:52.826+0545] {processor.py:186} INFO - Started process (PID=86732) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:33:52.828+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T15:33:52.830+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:33:52.830+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:33:52.848+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:33:52.866+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:33:52.866+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:33:52.879+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:33:52.878+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T15:33:52.918+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.099 seconds
+[2025-09-10T15:34:56.227+0545] {processor.py:186} INFO - Started process (PID=86831) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:34:56.230+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T15:34:56.235+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:34:56.234+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:34:56.260+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:34:56.285+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:34:56.284+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:34:56.302+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:34:56.302+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T15:34:56.345+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.125 seconds
+[2025-09-10T15:36:03.848+0545] {processor.py:186} INFO - Started process (PID=86935) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:36:03.850+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T15:36:03.856+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:36:03.854+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:36:03.878+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:36:03.901+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:36:03.900+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:36:03.917+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:36:03.917+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T15:36:03.965+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.124 seconds
+[2025-09-10T15:37:15.269+0545] {processor.py:186} INFO - Started process (PID=87055) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:37:15.272+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T15:37:15.279+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:37:15.278+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:37:15.312+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:37:15.346+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:37:15.346+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:37:15.367+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:37:15.366+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T15:37:15.427+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.166 seconds
+[2025-09-10T15:38:28.134+0545] {processor.py:186} INFO - Started process (PID=87235) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:38:28.137+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T15:38:28.140+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:38:28.139+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:38:28.168+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:38:28.206+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:38:28.205+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:38:28.231+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:38:28.231+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T15:38:28.294+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.169 seconds
+[2025-09-10T15:39:34.793+0545] {processor.py:186} INFO - Started process (PID=87395) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:39:34.796+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T15:39:34.800+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:39:34.800+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:39:34.823+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:39:34.855+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:39:34.855+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:39:34.873+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:39:34.872+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T15:39:34.922+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.135 seconds
+[2025-09-10T15:40:42.438+0545] {processor.py:186} INFO - Started process (PID=87587) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:40:42.440+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T15:40:42.443+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:40:42.442+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:40:42.482+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:40:42.526+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:40:42.526+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:40:42.550+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:40:42.549+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T15:40:42.604+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.178 seconds
+[2025-09-10T15:41:51.315+0545] {processor.py:186} INFO - Started process (PID=87693) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:41:51.318+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T15:41:51.321+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:41:51.321+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:41:51.345+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:41:51.371+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:41:51.370+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:41:51.388+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:41:51.388+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T15:41:51.429+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.121 seconds
+[2025-09-10T15:42:56.579+0545] {processor.py:186} INFO - Started process (PID=87792) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:42:56.581+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T15:42:56.586+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:42:56.584+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:42:56.609+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T15:42:56.638+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:42:56.638+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:42:56.657+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:42:56.657+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T15:42:56.705+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.132 seconds
+[2025-09-10T17:23:12.899+0545] {processor.py:186} INFO - Started process (PID=94008) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:23:12.901+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T17:23:12.903+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:23:12.902+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:23:12.921+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:23:13.025+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:23:13.025+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:23:13.037+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:23:13.037+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T17:23:13.079+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.186 seconds
+[2025-09-10T17:24:17.598+0545] {processor.py:186} INFO - Started process (PID=94104) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:24:17.600+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T17:24:17.602+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:24:17.602+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:24:17.618+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:24:17.637+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:24:17.637+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:24:17.649+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:24:17.649+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T17:24:17.693+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.101 seconds
+[2025-09-10T17:25:22.716+0545] {processor.py:186} INFO - Started process (PID=94200) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:25:22.717+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T17:25:22.719+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:25:22.719+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:25:22.736+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:25:22.755+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:25:22.754+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:25:22.766+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:25:22.766+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T17:25:22.811+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.101 seconds
+[2025-09-10T17:26:27.255+0545] {processor.py:186} INFO - Started process (PID=94299) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:26:27.259+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T17:26:27.264+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:26:27.263+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:26:27.280+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:26:27.302+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:26:27.301+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:26:27.319+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:26:27.318+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T17:26:27.364+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.120 seconds
+[2025-09-10T17:27:35.027+0545] {processor.py:186} INFO - Started process (PID=94406) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:27:35.029+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T17:27:35.031+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:27:35.030+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:27:35.051+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:27:35.082+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:27:35.082+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:27:35.102+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:27:35.102+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T17:27:35.157+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.140 seconds
+[2025-09-10T17:28:40.075+0545] {processor.py:186} INFO - Started process (PID=94627) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:28:40.077+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T17:28:40.080+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:28:40.079+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:28:40.101+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:28:40.137+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:28:40.137+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:28:40.153+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:28:40.153+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T17:28:40.203+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.136 seconds
+[2025-09-10T17:29:49.074+0545] {processor.py:186} INFO - Started process (PID=94729) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:29:49.076+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T17:29:49.079+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:29:49.078+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:29:49.099+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:29:49.117+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:29:49.117+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:29:49.129+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:29:49.128+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T17:29:49.169+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.101 seconds
+[2025-09-10T17:30:55.969+0545] {processor.py:186} INFO - Started process (PID=94851) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:30:55.971+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T17:30:55.972+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:30:55.972+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:30:55.986+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:30:56.005+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:30:56.004+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:30:56.016+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:30:56.016+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T17:30:56.058+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.094 seconds
+[2025-09-10T17:35:42.581+0545] {processor.py:186} INFO - Started process (PID=95596) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:35:42.585+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T17:35:42.587+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:35:42.587+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:35:42.606+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:35:42.739+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:35:42.738+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:35:42.756+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:35:42.756+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T17:35:42.806+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.229 seconds
+[2025-09-10T17:41:44.253+0545] {processor.py:186} INFO - Started process (PID=96294) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:41:44.255+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T17:41:44.259+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:41:44.258+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:41:44.280+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:41:44.397+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:41:44.396+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:41:44.409+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:41:44.409+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T17:41:44.451+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.205 seconds
+[2025-09-10T17:42:58.685+0545] {processor.py:186} INFO - Started process (PID=96417) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:42:58.687+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T17:42:58.689+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:42:58.689+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:42:58.706+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:42:58.724+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:42:58.724+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:42:58.738+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:42:58.737+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T17:42:58.780+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.101 seconds
+[2025-09-10T17:44:10.098+0545] {processor.py:186} INFO - Started process (PID=96524) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:44:10.099+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T17:44:10.102+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:44:10.101+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:44:10.116+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:44:10.135+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:44:10.135+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:44:10.151+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:44:10.151+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T17:44:10.195+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.103 seconds
+[2025-09-10T17:47:13.134+0545] {processor.py:186} INFO - Started process (PID=97030) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:47:13.136+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T17:47:13.138+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:47:13.137+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:47:13.154+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:47:13.258+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:47:13.258+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:47:13.269+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:47:13.269+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T17:47:13.313+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.185 seconds
+[2025-09-10T17:48:39.504+0545] {processor.py:186} INFO - Started process (PID=97194) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:48:39.504+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T17:48:39.507+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:48:39.507+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:48:39.521+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:48:39.540+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:48:39.540+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:48:39.552+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:48:39.551+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T17:48:39.596+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.098 seconds
+[2025-09-10T17:50:06.529+0545] {processor.py:186} INFO - Started process (PID=97332) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:50:06.531+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T17:50:06.533+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:50:06.532+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:50:06.549+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:50:06.571+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:50:06.570+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:50:06.583+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:50:06.583+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T17:50:06.628+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.105 seconds
+[2025-09-10T17:51:17.044+0545] {processor.py:186} INFO - Started process (PID=97441) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:51:17.046+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T17:51:17.048+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:51:17.047+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:51:17.063+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:51:17.082+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:51:17.082+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:51:17.095+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:51:17.095+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T17:51:17.134+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.098 seconds
+[2025-09-10T17:52:30.167+0545] {processor.py:186} INFO - Started process (PID=97562) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:52:30.169+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T17:52:30.171+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:52:30.171+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:52:30.188+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:52:30.206+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:52:30.206+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:52:30.220+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:52:30.219+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T17:52:30.258+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.098 seconds
+[2025-09-10T17:53:45.425+0545] {processor.py:186} INFO - Started process (PID=97676) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:53:45.427+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T17:53:45.429+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:53:45.429+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:53:45.447+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:53:45.465+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:53:45.465+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:53:45.478+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:53:45.477+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T17:53:45.518+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.100 seconds
+[2025-09-10T17:54:57.630+0545] {processor.py:186} INFO - Started process (PID=97784) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:54:57.632+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T17:54:57.635+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:54:57.634+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:54:57.651+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:54:57.670+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:54:57.669+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:54:57.682+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:54:57.681+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T17:54:57.720+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.096 seconds
+[2025-09-10T17:56:13.308+0545] {processor.py:186} INFO - Started process (PID=97901) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:56:13.310+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T17:56:13.312+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:56:13.312+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:56:13.329+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:56:13.348+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:56:13.348+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:56:13.359+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:56:13.359+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T17:56:13.399+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.097 seconds
+[2025-09-10T17:57:27.280+0545] {processor.py:186} INFO - Started process (PID=98013) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:57:27.282+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T17:57:27.284+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:57:27.283+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:57:27.297+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:57:27.313+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:57:27.313+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:57:27.324+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:57:27.324+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T17:57:27.365+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.090 seconds
+[2025-09-10T17:58:38.313+0545] {processor.py:186} INFO - Started process (PID=98121) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:58:38.315+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T17:58:38.317+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:58:38.317+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:58:38.335+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:58:38.353+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:58:38.353+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:58:38.365+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:58:38.364+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T17:58:38.403+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.097 seconds
+[2025-09-10T17:59:52.616+0545] {processor.py:186} INFO - Started process (PID=98231) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:59:52.618+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T17:59:52.621+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:59:52.621+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:59:52.638+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T17:59:52.656+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:59:52.655+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:59:52.667+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:59:52.667+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T17:59:52.708+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.101 seconds
+[2025-09-10T18:01:05.763+0545] {processor.py:186} INFO - Started process (PID=98408) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:01:05.765+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T18:01:05.767+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:01:05.766+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:01:05.784+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:01:05.802+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:01:05.801+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:01:05.813+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:01:05.813+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T18:01:05.851+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.096 seconds
+[2025-09-10T18:02:16.776+0545] {processor.py:186} INFO - Started process (PID=98510) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:02:16.778+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T18:02:16.780+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:02:16.780+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:02:16.797+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:02:16.816+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:02:16.816+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:02:16.828+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:02:16.828+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T18:02:16.874+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.106 seconds
+[2025-09-10T18:03:30.924+0545] {processor.py:186} INFO - Started process (PID=98615) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:03:30.926+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T18:03:30.928+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:03:30.927+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:03:30.944+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:03:30.961+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:03:30.961+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:03:30.973+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:03:30.973+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T18:03:31.013+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.096 seconds
+[2025-09-10T18:04:45.606+0545] {processor.py:186} INFO - Started process (PID=98728) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:04:45.608+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T18:04:45.610+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:04:45.610+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:04:45.626+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:04:45.644+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:04:45.644+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:04:45.657+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:04:45.656+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T18:04:45.698+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.099 seconds
+[2025-09-10T18:06:01.391+0545] {processor.py:186} INFO - Started process (PID=98869) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:06:01.393+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T18:06:01.395+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:06:01.394+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:06:01.412+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:06:01.430+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:06:01.430+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:06:01.442+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:06:01.442+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T18:06:01.483+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.099 seconds
+[2025-09-10T18:07:18.284+0545] {processor.py:186} INFO - Started process (PID=98979) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:07:18.286+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T18:07:18.289+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:07:18.288+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:07:18.307+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:07:18.326+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:07:18.325+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:07:18.338+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:07:18.338+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T18:07:18.379+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.101 seconds
+[2025-09-10T18:08:27.766+0545] {processor.py:186} INFO - Started process (PID=99086) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:08:27.768+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T18:08:27.770+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:08:27.770+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:08:27.787+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:08:27.805+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:08:27.805+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:08:27.818+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:08:27.818+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T18:08:27.858+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.100 seconds
+[2025-09-10T18:09:40.644+0545] {processor.py:186} INFO - Started process (PID=99190) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:09:40.647+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T18:09:40.649+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:09:40.649+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:09:40.665+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:09:40.684+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:09:40.684+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:09:40.695+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:09:40.695+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T18:09:40.736+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.099 seconds
+[2025-09-10T18:10:53.148+0545] {processor.py:186} INFO - Started process (PID=99301) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:10:53.150+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T18:10:53.152+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:10:53.152+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:10:53.171+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:10:53.190+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:10:53.190+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:10:53.202+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:10:53.201+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T18:10:53.240+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.098 seconds
+[2025-09-10T18:12:05.107+0545] {processor.py:186} INFO - Started process (PID=99410) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:12:05.109+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T18:12:05.112+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:12:05.111+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:12:05.129+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:12:05.148+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:12:05.147+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:12:05.160+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:12:05.160+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T18:12:05.201+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.101 seconds
+[2025-09-10T18:13:18.477+0545] {processor.py:186} INFO - Started process (PID=99524) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:13:18.479+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T18:13:18.481+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:13:18.480+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:13:18.498+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:13:18.517+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:13:18.517+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:13:18.529+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:13:18.529+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T18:13:18.570+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.100 seconds
+[2025-09-10T18:14:32.304+0545] {processor.py:186} INFO - Started process (PID=99634) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:14:32.305+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T18:14:32.308+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:14:32.307+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:14:32.325+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:14:32.344+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:14:32.344+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:14:32.356+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:14:32.356+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T18:14:32.400+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.104 seconds
+[2025-09-10T18:15:44.445+0545] {processor.py:186} INFO - Started process (PID=99744) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:15:44.447+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T18:15:44.449+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:15:44.449+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:15:44.467+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:15:44.491+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:15:44.490+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:15:44.505+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:15:44.504+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T18:15:44.546+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.109 seconds
+[2025-09-10T18:16:52.326+0545] {processor.py:186} INFO - Started process (PID=99849) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:16:52.328+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T18:16:52.331+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:16:52.330+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:16:52.349+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:16:52.368+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:16:52.368+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:16:52.379+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:16:52.379+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T18:16:52.420+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.101 seconds
+[2025-09-10T18:18:01.338+0545] {processor.py:186} INFO - Started process (PID=99961) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:18:01.340+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T18:18:01.342+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:18:01.341+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:18:01.358+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:18:01.377+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:18:01.376+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:18:01.389+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:18:01.389+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T18:18:01.431+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.100 seconds
+[2025-09-10T18:19:14.189+0545] {processor.py:186} INFO - Started process (PID=100072) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:19:14.191+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T18:19:14.193+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:19:14.193+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:19:14.210+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:19:14.229+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:19:14.229+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:19:14.241+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:19:14.241+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T18:19:14.280+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.098 seconds
+[2025-09-10T18:20:24.887+0545] {processor.py:186} INFO - Started process (PID=100186) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:20:24.889+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T18:20:24.891+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:20:24.891+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:20:24.908+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:20:24.926+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:20:24.926+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:20:24.938+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:20:24.938+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T18:20:24.979+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.100 seconds
+[2025-09-10T18:21:34.770+0545] {processor.py:186} INFO - Started process (PID=100289) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:21:34.772+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T18:21:34.774+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:21:34.774+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:21:34.792+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:21:34.811+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:21:34.811+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:21:34.823+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:21:34.823+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T18:21:34.864+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.100 seconds
+[2025-09-10T18:22:52.264+0545] {processor.py:186} INFO - Started process (PID=100404) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:22:52.266+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T18:22:52.268+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:22:52.268+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:22:52.285+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:22:52.303+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:22:52.303+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:22:52.315+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:22:52.314+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T18:22:52.358+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.101 seconds
+[2025-09-10T18:24:07.624+0545] {processor.py:186} INFO - Started process (PID=100521) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:24:07.626+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T18:24:07.628+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:24:07.628+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:24:07.645+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:24:07.665+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:24:07.665+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:24:07.676+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:24:07.676+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T18:24:07.714+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.098 seconds
+[2025-09-10T18:25:20.522+0545] {processor.py:186} INFO - Started process (PID=100643) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:25:20.524+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T18:25:20.526+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:25:20.526+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:25:20.545+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:25:20.564+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:25:20.563+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:25:20.576+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:25:20.576+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T18:25:20.623+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.108 seconds
+[2025-09-10T18:26:34.056+0545] {processor.py:186} INFO - Started process (PID=100752) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:26:34.058+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T18:26:34.060+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:26:34.060+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:26:34.078+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:26:34.096+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:26:34.096+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:26:34.108+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:26:34.108+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T18:26:34.148+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.098 seconds
+[2025-09-10T18:27:45.861+0545] {processor.py:186} INFO - Started process (PID=100856) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:27:45.863+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T18:27:45.865+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:27:45.865+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:27:45.884+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:27:45.903+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:27:45.903+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:27:45.916+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:27:45.915+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T18:27:45.957+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.104 seconds
+[2025-09-10T18:28:58.971+0545] {processor.py:186} INFO - Started process (PID=100960) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:28:58.973+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T18:28:58.974+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:28:58.974+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:28:58.992+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:28:59.010+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:28:59.010+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:28:59.021+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:28:59.021+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T18:28:59.062+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.097 seconds
+[2025-09-10T18:30:16.440+0545] {processor.py:186} INFO - Started process (PID=101081) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:30:16.442+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T18:30:16.444+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:30:16.444+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:30:16.462+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:30:16.480+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:30:16.480+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:30:16.492+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:30:16.492+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T18:30:16.529+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.096 seconds
+[2025-09-10T18:31:32.884+0545] {processor.py:186} INFO - Started process (PID=101192) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:31:32.886+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T18:31:32.889+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:31:32.888+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:31:32.906+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:31:32.925+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:31:32.925+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:31:32.937+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:31:32.937+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T18:31:32.977+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.100 seconds
+[2025-09-10T18:32:55.438+0545] {processor.py:186} INFO - Started process (PID=101307) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:32:55.440+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T18:32:55.442+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:32:55.442+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:32:55.459+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:32:55.481+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:32:55.480+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:32:55.495+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:32:55.494+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T18:32:55.641+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.209 seconds
+[2025-09-10T18:34:13.862+0545] {processor.py:186} INFO - Started process (PID=101425) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:34:13.864+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T18:34:13.866+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:34:13.866+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:34:13.889+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:34:14.013+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:34:14.012+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:34:14.022+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:34:14.022+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T18:34:14.062+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.209 seconds
+[2025-09-10T18:35:31.758+0545] {processor.py:186} INFO - Started process (PID=101544) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:35:31.760+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T18:35:31.762+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:35:31.762+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:35:31.778+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:35:31.797+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:35:31.797+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:35:31.809+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:35:31.809+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T18:35:31.847+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.096 seconds
+[2025-09-10T18:36:43.132+0545] {processor.py:186} INFO - Started process (PID=101655) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:36:43.134+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T18:36:43.137+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:36:43.136+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:36:43.155+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:36:43.175+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:36:43.174+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:36:43.187+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:36:43.187+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T18:36:43.225+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.100 seconds
+[2025-09-10T18:37:59.519+0545] {processor.py:186} INFO - Started process (PID=101767) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:37:59.521+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T18:37:59.523+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:37:59.523+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:37:59.539+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:37:59.557+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:37:59.557+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:37:59.569+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:37:59.569+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T18:37:59.606+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.095 seconds
+[2025-09-10T18:39:13.770+0545] {processor.py:186} INFO - Started process (PID=101878) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:39:13.772+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T18:39:13.774+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:39:13.774+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:39:13.790+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:39:13.808+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:39:13.808+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:39:13.820+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:39:13.820+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T18:39:13.859+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.096 seconds
+[2025-09-10T18:40:24.442+0545] {processor.py:186} INFO - Started process (PID=101992) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:40:24.443+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T18:40:24.445+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:40:24.445+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:40:24.461+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:40:24.479+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:40:24.478+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:40:24.492+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:40:24.492+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T18:40:24.532+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.097 seconds
+[2025-09-10T18:41:35.564+0545] {processor.py:186} INFO - Started process (PID=102097) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:41:35.565+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T18:41:35.568+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:41:35.567+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:41:35.585+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:41:35.603+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:41:35.603+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:41:35.616+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:41:35.616+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T18:41:35.660+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.103 seconds
+[2025-09-10T18:42:46.614+0545] {processor.py:186} INFO - Started process (PID=102206) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:42:46.616+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T18:42:46.618+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:42:46.617+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:42:46.634+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:42:46.652+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:42:46.652+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:42:46.665+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:42:46.665+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T18:42:46.704+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.097 seconds
+[2025-09-10T18:43:58.477+0545] {processor.py:186} INFO - Started process (PID=102313) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:43:58.478+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T18:43:58.481+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:43:58.480+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:43:58.498+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:43:58.517+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:43:58.516+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:43:58.537+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:43:58.537+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T18:43:58.577+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.108 seconds
+[2025-09-10T18:45:10.603+0545] {processor.py:186} INFO - Started process (PID=102425) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:45:10.605+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T18:45:10.607+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:45:10.606+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:45:10.626+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:45:10.646+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:45:10.646+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:45:10.660+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:45:10.659+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T18:45:10.704+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.108 seconds
+[2025-09-10T18:46:26.387+0545] {processor.py:186} INFO - Started process (PID=102539) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:46:26.388+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T18:46:26.391+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:46:26.390+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:46:26.407+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:46:26.425+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:46:26.425+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:46:26.437+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:46:26.436+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T18:46:26.477+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.097 seconds
+[2025-09-10T18:47:43.950+0545] {processor.py:186} INFO - Started process (PID=102652) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:47:43.952+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T18:47:43.955+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:47:43.954+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:47:43.974+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:47:43.992+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:47:43.992+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:47:44.003+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:47:44.003+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T18:47:44.042+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.100 seconds
+[2025-09-10T18:48:57.454+0545] {processor.py:186} INFO - Started process (PID=102772) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:48:57.456+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T18:48:57.459+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:48:57.459+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:48:57.477+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:48:57.496+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:48:57.495+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:48:57.508+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:48:57.508+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T18:48:57.551+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.103 seconds
+[2025-09-10T18:50:13.932+0545] {processor.py:186} INFO - Started process (PID=102956) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:50:13.934+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py for tasks to queue
+[2025-09-10T18:50:13.936+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:50:13.935+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:50:13.954+0545] {processor.py:925} INFO - DAG(s) 'example_bash_decorator' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py
+[2025-09-10T18:50:13.971+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:50:13.971+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:50:13.982+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:50:13.982+0545] {dag.py:4180} INFO - Setting next_dagrun for example_bash_decorator to None, run_after=None
+[2025-09-10T18:50:14.021+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_bash_decorator.py took 0.096 seconds

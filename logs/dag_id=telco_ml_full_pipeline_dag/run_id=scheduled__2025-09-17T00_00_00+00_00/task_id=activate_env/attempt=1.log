@@ -1,0 +1,30 @@
+[2025-09-18T11:06:49.005+0545] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-09-18T11:06:49.016+0545] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: telco_ml_full_pipeline_dag.activate_env scheduled__2025-09-17T00:00:00+00:00 [queued]>
+[2025-09-18T11:06:49.023+0545] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: telco_ml_full_pipeline_dag.activate_env scheduled__2025-09-17T00:00:00+00:00 [queued]>
+[2025-09-18T11:06:49.023+0545] {taskinstance.py:2867} INFO - Starting attempt 1 of 2
+[2025-09-18T11:06:49.058+0545] {taskinstance.py:2890} INFO - Executing <Task(BashOperator): activate_env> on 2025-09-17 00:00:00+00:00
+[2025-09-18T11:06:49.069+0545] {standard_task_runner.py:72} INFO - Started process 9220 to run task
+[2025-09-18T11:06:49.073+0545] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'telco_ml_full_pipeline_dag', 'activate_env', 'scheduled__2025-09-17T00:00:00+00:00', '--job-id', '381', '--raw', '--subdir', 'DAGS_FOLDER/telco.py', '--cfg-path', '/tmp/tmphq53vzaj']
+[2025-09-18T11:06:49.074+0545] {standard_task_runner.py:105} INFO - Job 381: Subtask activate_env
+[2025-09-18T11:06:49.173+0545] {task_command.py:467} INFO - Running <TaskInstance: telco_ml_full_pipeline_dag.activate_env scheduled__2025-09-17T00:00:00+00:00 [running]> on host kali-MacBookPro12-1
+[2025-09-18T11:06:49.285+0545] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_EMAIL='dipesh_24152362@sunway.edu.np' AIRFLOW_CTX_DAG_OWNER='dipesh' AIRFLOW_CTX_DAG_ID='telco_ml_full_pipeline_dag' AIRFLOW_CTX_TASK_ID='activate_env' AIRFLOW_CTX_EXECUTION_DATE='2025-09-17T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-09-17T00:00:00+00:00'
+[2025-09-18T11:06:49.286+0545] {logging_mixin.py:190} INFO - Task instance is in running state
+[2025-09-18T11:06:49.286+0545] {logging_mixin.py:190} INFO -  Previous state of the Task instance: queued
+[2025-09-18T11:06:49.287+0545] {logging_mixin.py:190} INFO - Current task name:activate_env state:running start_date:2025-09-18 05:21:49.017093+00:00
+[2025-09-18T11:06:49.287+0545] {logging_mixin.py:190} INFO - Dag name:telco_ml_full_pipeline_dag and current dag run status:running
+[2025-09-18T11:06:49.287+0545] {taskinstance.py:732} INFO - ::endgroup::
+[2025-09-18T11:06:49.288+0545] {subprocess.py:78} INFO - Tmp dir root location: /tmp
+[2025-09-18T11:06:49.289+0545] {subprocess.py:88} INFO - Running command: ['/usr/bin/bash', '-c', 'conda run -n churnenv /bin/bash -c "echo Environment activated"']
+[2025-09-18T11:06:49.310+0545] {subprocess.py:99} INFO - Output:
+[2025-09-18T11:06:50.084+0545] {subprocess.py:106} INFO - Environment activated
+[2025-09-18T11:06:50.085+0545] {subprocess.py:106} INFO - 
+[2025-09-18T11:06:50.121+0545] {subprocess.py:110} INFO - Command exited with return code 0
+[2025-09-18T11:06:50.172+0545] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2025-09-18T11:06:50.173+0545] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=telco_ml_full_pipeline_dag, task_id=activate_env, run_id=scheduled__2025-09-17T00:00:00+00:00, execution_date=20250917T000000, start_date=20250918T052149, end_date=20250918T052150
+[2025-09-18T11:06:50.247+0545] {logging_mixin.py:190} INFO - Task instance in success state
+[2025-09-18T11:06:50.248+0545] {logging_mixin.py:190} INFO -  Previous state of the Task instance: running
+[2025-09-18T11:06:50.249+0545] {logging_mixin.py:190} INFO - Dag name:telco_ml_full_pipeline_dag queued_at:2025-09-18 05:21:43.703557+00:00
+[2025-09-18T11:06:50.249+0545] {logging_mixin.py:190} INFO - Task hostname:kali-MacBookPro12-1 operator:BashOperator
+[2025-09-18T11:06:50.289+0545] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2025-09-18T11:06:50.329+0545] {taskinstance.py:3901} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-09-18T11:06:50.357+0545] {local_task_job_runner.py:245} INFO - ::endgroup::

@@ -1,0 +1,114 @@
+[2025-09-19T16:02:25.720+0545] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-09-19T16:02:25.733+0545] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: telco_ml_full_pipeline_dag.model_training manual__2025-09-19T08:26:13.443984+00:00 [queued]>
+[2025-09-19T16:02:25.742+0545] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: telco_ml_full_pipeline_dag.model_training manual__2025-09-19T08:26:13.443984+00:00 [queued]>
+[2025-09-19T16:02:25.742+0545] {taskinstance.py:2867} INFO - Starting attempt 2 of 2
+[2025-09-19T16:02:25.773+0545] {taskinstance.py:2890} INFO - Executing <Task(PythonOperator): model_training> on 2025-09-19 08:26:13.443984+00:00
+[2025-09-19T16:02:25.782+0545] {standard_task_runner.py:72} INFO - Started process 11800 to run task
+[2025-09-19T16:02:25.786+0545] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'telco_ml_full_pipeline_dag', 'model_training', 'manual__2025-09-19T08:26:13.443984+00:00', '--job-id', '450', '--raw', '--subdir', 'DAGS_FOLDER/telco.py', '--cfg-path', '/tmp/tmpmk906iry']
+[2025-09-19T16:02:25.787+0545] {standard_task_runner.py:105} INFO - Job 450: Subtask model_training
+[2025-09-19T16:02:25.845+0545] {task_command.py:467} INFO - Running <TaskInstance: telco_ml_full_pipeline_dag.model_training manual__2025-09-19T08:26:13.443984+00:00 [running]> on host kali-MacBookPro12-1
+[2025-09-19T16:02:25.929+0545] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_EMAIL='dipesh_24152362@sunway.edu.np' AIRFLOW_CTX_DAG_OWNER='dipesh' AIRFLOW_CTX_DAG_ID='telco_ml_full_pipeline_dag' AIRFLOW_CTX_TASK_ID='model_training' AIRFLOW_CTX_EXECUTION_DATE='2025-09-19T08:26:13.443984+00:00' AIRFLOW_CTX_TRY_NUMBER='2' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-09-19T08:26:13.443984+00:00'
+[2025-09-19T16:02:25.930+0545] {logging_mixin.py:190} INFO - Task instance is in running state
+[2025-09-19T16:02:25.930+0545] {logging_mixin.py:190} INFO -  Previous state of the Task instance: queued
+[2025-09-19T16:02:25.930+0545] {logging_mixin.py:190} INFO - Current task name:model_training state:running start_date:2025-09-19 10:17:25.733733+00:00
+[2025-09-19T16:02:25.931+0545] {logging_mixin.py:190} INFO - Dag name:telco_ml_full_pipeline_dag and current dag run status:running
+[2025-09-19T16:02:25.931+0545] {taskinstance.py:732} INFO - ::endgroup::
+[2025-09-19T16:02:25.934+0545] {telco.py:351} INFO - Redis cache cleared
+[2025-09-19T16:02:25.968+0545] {telco.py:370} INFO - Cached train/test data in Redis
+[2025-09-19T16:02:26.090+0545] {telco.py:375} INFO - Started MLflow run: 83fb1137ad5f4146907f8f274308f482
+[2025-09-19T16:02:26.108+0545] {logging_mixin.py:190} INFO - Fitting 3 folds for each of 18 candidates, totalling 54 fits
+[2025-09-19T16:03:42.063+0545] {local_task_job_runner.py:346} WARNING - State of this instance has been externally set to failed. Terminating instance.
+[2025-09-19T16:03:42.064+0545] {local_task_job_runner.py:245} INFO - ::endgroup::
+[2025-09-19T16:03:42.093+0545] {process_utils.py:132} INFO - Sending 15 to group 11800. PIDs of all processes in the group: [11809, 11810, 11811, 11812, 11813, 11814, 11800]
+[2025-09-19T16:03:42.094+0545] {process_utils.py:87} INFO - Sending the signal 15 to group 11800
+[2025-09-19T16:03:42.094+0545] {taskinstance.py:3094} ERROR - Received SIGTERM. Terminating subprocesses.
+[2025-09-19T16:03:42.101+0545] {taskinstance.py:3095} ERROR - Stacktrace: 
+  File "/home/kali/miniconda3/envs/churnenv/bin/airflow", line 8, in <module>
+    sys.exit(main())
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/__main__.py", line 62, in main
+    args.func(args)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/cli/cli_config.py", line 49, in command
+    return func(*args, **kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/cli.py", line 116, in wrapper
+    return f(*args, **kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/cli/commands/task_command.py", line 483, in task_run
+    task_return_code = _run_task_by_selected_method(args, _dag, ti)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/cli/commands/task_command.py", line 254, in _run_task_by_selected_method
+    return _run_task_by_local_task_job(args, ti)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/cli/commands/task_command.py", line 322, in _run_task_by_local_task_job
+    ret = run_job(job=job_runner.job, execute_callable=job_runner._execute)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/session.py", line 97, in wrapper
+    return func(*args, session=session, **kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/jobs/job.py", line 421, in run_job
+    return execute_job(job, execute_callable=execute_callable)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/jobs/job.py", line 450, in execute_job
+    ret = execute_callable()
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/jobs/local_task_job_runner.py", line 171, in _execute
+    self.task_runner.start()
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/task/task_runner/standard_task_runner.py", line 55, in start
+    self.process = self._start_by_fork()
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/task/task_runner/standard_task_runner.py", line 117, in _start_by_fork
+    ret = args.func(args, dag=self.dag)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/cli/cli_config.py", line 49, in command
+    return func(*args, **kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/cli.py", line 116, in wrapper
+    return f(*args, **kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/cli/commands/task_command.py", line 483, in task_run
+    task_return_code = _run_task_by_selected_method(args, _dag, ti)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/cli/commands/task_command.py", line 256, in _run_task_by_selected_method
+    return _run_raw_task(args, ti)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/cli/commands/task_command.py", line 341, in _run_raw_task
+    return ti._run_raw_task(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/session.py", line 97, in wrapper
+    return func(*args, session=session, **kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 3006, in _run_raw_task
+    return _run_raw_task(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 274, in _run_raw_task
+    TaskInstance._execute_task_with_callbacks(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 3161, in _execute_task_with_callbacks
+    result = self._execute_task(context, task_orig)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 3185, in _execute_task
+    return _execute_task(self, context, task_orig)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 768, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 734, in _execute_callable
+    return ExecutionCallableRunner(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/baseoperator.py", line 424, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/operators/python.py", line 238, in execute
+    return_value = self.execute_callable()
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/operators/python.py", line 256, in execute_callable
+    return runner.run(*self.op_args, **self.op_kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+  File "/home/kali/airflow/dags/telco.py", line 395, in model_training
+    grid.fit(X_train, y_train)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/sklearn/base.py", line 1152, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/sklearn/model_selection/_search.py", line 898, in fit
+    self._run_search(evaluate_candidates)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/sklearn/model_selection/_search.py", line 1422, in _run_search
+    evaluate_candidates(ParameterGrid(self.param_grid))
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/sklearn/model_selection/_search.py", line 845, in evaluate_candidates
+    out = parallel(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/sklearn/utils/parallel.py", line 65, in __call__
+    return super().__call__(iterable_with_config)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/joblib/parallel.py", line 2007, in __call__
+    return output if self.return_generator else list(output)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/joblib/parallel.py", line 1650, in _get_outputs
+    yield from self._retrieve()
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/joblib/parallel.py", line 1762, in _retrieve
+    time.sleep(0.01)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 3095, in signal_handler
+    self.log.error("Stacktrace: \n%s", "".join(traceback.format_stack()))
+
+[2025-09-19T16:03:42.169+0545] {process_utils.py:80} INFO - Process psutil.Process(pid=11812, status='terminated', started='16:02:25') (11812) terminated with exit code None
+[2025-09-19T16:03:42.220+0545] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2025-09-19T16:03:42.265+0545] {process_utils.py:80} INFO - Process psutil.Process(pid=11800, status='terminated', exitcode=0, started='16:02:25') (11800) terminated with exit code 0
+[2025-09-19T16:03:42.266+0545] {process_utils.py:80} INFO - Process psutil.Process(pid=11813, status='terminated', started='16:02:25') (11813) terminated with exit code None
+[2025-09-19T16:03:42.267+0545] {process_utils.py:80} INFO - Process psutil.Process(pid=11814, status='terminated', started='16:02:25') (11814) terminated with exit code None
+[2025-09-19T16:03:42.319+0545] {process_utils.py:80} INFO - Process psutil.Process(pid=11809, status='terminated', started='16:02:25') (11809) terminated with exit code None
+[2025-09-19T16:03:42.320+0545] {process_utils.py:80} INFO - Process psutil.Process(pid=11810, status='terminated', started='16:02:25') (11810) terminated with exit code None
+[2025-09-19T16:03:42.320+0545] {process_utils.py:80} INFO - Process psutil.Process(pid=11811, status='terminated', started='16:02:25') (11811) terminated with exit code None

@@ -1,0 +1,30 @@
+[2025-09-21T15:01:24.544+0545] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-09-21T15:01:24.558+0545] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: telco_ml_full_pipeline_dag.data_preprocessing manual__2025-09-21T09:15:22.864728+00:00 [queued]>
+[2025-09-21T15:01:24.565+0545] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: telco_ml_full_pipeline_dag.data_preprocessing manual__2025-09-21T09:15:22.864728+00:00 [queued]>
+[2025-09-21T15:01:24.565+0545] {taskinstance.py:2867} INFO - Starting attempt 1 of 2
+[2025-09-21T15:01:24.601+0545] {taskinstance.py:2890} INFO - Executing <Task(PythonOperator): data_preprocessing> on 2025-09-21 09:15:22.864728+00:00
+[2025-09-21T15:01:24.611+0545] {standard_task_runner.py:72} INFO - Started process 60782 to run task
+[2025-09-21T15:01:24.615+0545] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'telco_ml_full_pipeline_dag', 'data_preprocessing', 'manual__2025-09-21T09:15:22.864728+00:00', '--job-id', '653', '--raw', '--subdir', 'DAGS_FOLDER/telco.py', '--cfg-path', '/tmp/tmppi_4l7b_']
+[2025-09-21T15:01:24.616+0545] {standard_task_runner.py:105} INFO - Job 653: Subtask data_preprocessing
+[2025-09-21T15:01:24.685+0545] {task_command.py:467} INFO - Running <TaskInstance: telco_ml_full_pipeline_dag.data_preprocessing manual__2025-09-21T09:15:22.864728+00:00 [running]> on host kali-MacBookPro12-1
+[2025-09-21T15:01:24.792+0545] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_EMAIL='dipesh_24152362@sunway.edu.np' AIRFLOW_CTX_DAG_OWNER='dipesh' AIRFLOW_CTX_DAG_ID='telco_ml_full_pipeline_dag' AIRFLOW_CTX_TASK_ID='data_preprocessing' AIRFLOW_CTX_EXECUTION_DATE='2025-09-21T09:15:22.864728+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-09-21T09:15:22.864728+00:00'
+[2025-09-21T15:01:24.793+0545] {logging_mixin.py:190} INFO - Task instance is in running state
+[2025-09-21T15:01:24.794+0545] {logging_mixin.py:190} INFO -  Previous state of the Task instance: queued
+[2025-09-21T15:01:24.794+0545] {logging_mixin.py:190} INFO - Current task name:data_preprocessing state:running start_date:2025-09-21 09:16:24.558581+00:00
+[2025-09-21T15:01:24.794+0545] {logging_mixin.py:190} INFO - Dag name:telco_ml_full_pipeline_dag and current dag run status:running
+[2025-09-21T15:01:24.794+0545] {taskinstance.py:732} INFO - ::endgroup::
+[2025-09-21T15:01:24.795+0545] {telco.py:234} INFO - Starting preprocessing on Telco dataset
+[2025-09-21T15:01:24.796+0545] {telco.py:241} INFO - Clearing Redis cache
+[2025-09-21T15:01:24.921+0545] {telco.py:251} INFO - Cached raw data in Redis with key telco_data:FactCustomer
+[2025-09-21T15:01:25.857+0545] {telco.py:314} INFO - Saved train and test processed data successfully
+[2025-09-21T15:01:25.857+0545] {telco.py:320} INFO - Preprocessing finished successfully
+[2025-09-21T15:01:25.858+0545] {python.py:240} INFO - Done. Returned value was: True
+[2025-09-21T15:01:25.897+0545] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2025-09-21T15:01:25.898+0545] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=telco_ml_full_pipeline_dag, task_id=data_preprocessing, run_id=manual__2025-09-21T09:15:22.864728+00:00, execution_date=20250921T091522, start_date=20250921T091624, end_date=20250921T091625
+[2025-09-21T15:01:25.970+0545] {logging_mixin.py:190} INFO - Task instance in success state
+[2025-09-21T15:01:25.971+0545] {logging_mixin.py:190} INFO -  Previous state of the Task instance: running
+[2025-09-21T15:01:25.971+0545] {logging_mixin.py:190} INFO - Dag name:telco_ml_full_pipeline_dag queued_at:2025-09-21 09:15:22.886584+00:00
+[2025-09-21T15:01:25.972+0545] {logging_mixin.py:190} INFO - Task hostname:kali-MacBookPro12-1 operator:PythonOperator
+[2025-09-21T15:01:26.031+0545] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2025-09-21T15:01:26.093+0545] {taskinstance.py:3901} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-09-21T15:01:26.119+0545] {local_task_job_runner.py:245} INFO - ::endgroup::

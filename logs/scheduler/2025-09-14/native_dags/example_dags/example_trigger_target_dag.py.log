@@ -1,0 +1,7 @@
+[2025-09-14T11:34:07.368+0545] {processor.py:186} INFO - Started process (PID=12300) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2025-09-14T11:34:07.369+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py for tasks to queue
+[2025-09-14T11:34:07.373+0545] {logging_mixin.py:190} INFO - [2025-09-14T11:34:07.372+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2025-09-14T11:34:07.385+0545] {processor.py:925} INFO - DAG(s) 'example_trigger_target_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py
+[2025-09-14T11:34:07.408+0545] {logging_mixin.py:190} INFO - [2025-09-14T11:34:07.407+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-14T11:34:07.430+0545] {logging_mixin.py:190} INFO - [2025-09-14T11:34:07.430+0545] {dag.py:4180} INFO - Setting next_dagrun for example_trigger_target_dag to None, run_after=None
+[2025-09-14T11:34:07.531+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_trigger_target_dag.py took 0.168 seconds

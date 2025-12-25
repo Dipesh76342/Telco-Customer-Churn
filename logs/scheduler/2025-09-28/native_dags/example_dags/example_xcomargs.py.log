@@ -1,0 +1,144 @@
+[2025-09-28T15:09:10.459+0545] {processor.py:186} INFO - Started process (PID=8697) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:09:10.459+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2025-09-28T15:09:10.463+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:09:10.462+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:09:10.474+0545] {processor.py:925} INFO - DAG(s) 'example_xcom_args_with_operators', 'example_xcom_args' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:09:10.504+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:09:10.503+0545] {dag.py:3239} INFO - Sync 2 DAGs
+[2025-09-28T15:09:10.517+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:09:10.517+0545] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2025-09-28T15:09:10.520+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:09:10.520+0545] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2025-09-28T15:09:10.563+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py took 0.109 seconds
+[2025-09-28T15:10:22.333+0545] {processor.py:186} INFO - Started process (PID=8943) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:10:22.335+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2025-09-28T15:10:22.339+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:10:22.338+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:10:22.349+0545] {processor.py:925} INFO - DAG(s) 'example_xcom_args', 'example_xcom_args_with_operators' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:10:22.368+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:10:22.368+0545] {dag.py:3239} INFO - Sync 2 DAGs
+[2025-09-28T15:10:22.383+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:10:22.382+0545] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2025-09-28T15:10:22.386+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:10:22.385+0545] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2025-09-28T15:10:22.431+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py took 0.103 seconds
+[2025-09-28T15:11:19.006+0545] {processor.py:186} INFO - Started process (PID=9073) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:11:19.008+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2025-09-28T15:11:19.012+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:11:19.011+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:11:19.022+0545] {processor.py:925} INFO - DAG(s) 'example_xcom_args_with_operators', 'example_xcom_args' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:11:19.041+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:11:19.041+0545] {dag.py:3239} INFO - Sync 2 DAGs
+[2025-09-28T15:11:19.055+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:11:19.055+0545] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2025-09-28T15:11:19.059+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:11:19.058+0545] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2025-09-28T15:11:19.104+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py took 0.104 seconds
+[2025-09-28T15:12:12.510+0545] {processor.py:186} INFO - Started process (PID=9857) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:12:12.512+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2025-09-28T15:12:12.514+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:12:12.514+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:12:12.525+0545] {processor.py:925} INFO - DAG(s) 'example_xcom_args', 'example_xcom_args_with_operators' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:12:12.544+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:12:12.544+0545] {dag.py:3239} INFO - Sync 2 DAGs
+[2025-09-28T15:12:12.557+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:12:12.557+0545] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2025-09-28T15:12:12.560+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:12:12.560+0545] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2025-09-28T15:12:12.600+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py took 0.096 seconds
+[2025-09-28T15:13:25.764+0545] {processor.py:186} INFO - Started process (PID=9951) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:13:25.766+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2025-09-28T15:13:25.769+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:13:25.768+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:13:25.779+0545] {processor.py:925} INFO - DAG(s) 'example_xcom_args_with_operators', 'example_xcom_args' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:13:25.797+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:13:25.797+0545] {dag.py:3239} INFO - Sync 2 DAGs
+[2025-09-28T15:13:25.809+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:13:25.809+0545] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2025-09-28T15:13:25.812+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:13:25.811+0545] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2025-09-28T15:13:25.856+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py took 0.098 seconds
+[2025-09-28T15:14:42.582+0545] {processor.py:186} INFO - Started process (PID=10048) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:14:42.584+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2025-09-28T15:14:42.587+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:14:42.586+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:14:42.597+0545] {processor.py:925} INFO - DAG(s) 'example_xcom_args', 'example_xcom_args_with_operators' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:14:42.614+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:14:42.614+0545] {dag.py:3239} INFO - Sync 2 DAGs
+[2025-09-28T15:14:42.625+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:14:42.625+0545] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2025-09-28T15:14:42.628+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:14:42.628+0545] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2025-09-28T15:14:42.667+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py took 0.091 seconds
+[2025-09-28T15:15:58.520+0545] {processor.py:186} INFO - Started process (PID=10147) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:15:58.522+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2025-09-28T15:15:58.525+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:15:58.524+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:15:58.536+0545] {processor.py:925} INFO - DAG(s) 'example_xcom_args_with_operators', 'example_xcom_args' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:15:58.554+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:15:58.553+0545] {dag.py:3239} INFO - Sync 2 DAGs
+[2025-09-28T15:15:58.565+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:15:58.565+0545] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2025-09-28T15:15:58.569+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:15:58.568+0545] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2025-09-28T15:15:58.608+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py took 0.094 seconds
+[2025-09-28T15:17:13.053+0545] {processor.py:186} INFO - Started process (PID=10262) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:17:13.054+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2025-09-28T15:17:13.057+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:17:13.056+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:17:13.067+0545] {processor.py:925} INFO - DAG(s) 'example_xcom_args', 'example_xcom_args_with_operators' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:17:13.085+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:17:13.085+0545] {dag.py:3239} INFO - Sync 2 DAGs
+[2025-09-28T15:17:13.096+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:17:13.096+0545] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2025-09-28T15:17:13.099+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:17:13.099+0545] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2025-09-28T15:17:13.137+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py took 0.091 seconds
+[2025-09-28T15:18:19.551+0545] {processor.py:186} INFO - Started process (PID=10349) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:18:19.553+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2025-09-28T15:18:19.555+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:18:19.555+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:18:19.565+0545] {processor.py:925} INFO - DAG(s) 'example_xcom_args_with_operators', 'example_xcom_args' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:18:19.583+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:18:19.583+0545] {dag.py:3239} INFO - Sync 2 DAGs
+[2025-09-28T15:18:19.594+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:18:19.594+0545] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2025-09-28T15:18:19.597+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:18:19.597+0545] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2025-09-28T15:18:19.633+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py took 0.089 seconds
+[2025-09-28T15:19:39.305+0545] {processor.py:186} INFO - Started process (PID=10446) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:19:39.307+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2025-09-28T15:19:39.309+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:19:39.309+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:19:39.320+0545] {processor.py:925} INFO - DAG(s) 'example_xcom_args', 'example_xcom_args_with_operators' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:19:39.338+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:19:39.338+0545] {dag.py:3239} INFO - Sync 2 DAGs
+[2025-09-28T15:19:39.349+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:19:39.349+0545] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2025-09-28T15:19:39.352+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:19:39.352+0545] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2025-09-28T15:19:39.392+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py took 0.093 seconds
+[2025-09-28T15:20:55.281+0545] {processor.py:186} INFO - Started process (PID=10549) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:20:55.283+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2025-09-28T15:20:55.285+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:20:55.285+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:20:55.295+0545] {processor.py:925} INFO - DAG(s) 'example_xcom_args', 'example_xcom_args_with_operators' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:20:55.312+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:20:55.312+0545] {dag.py:3239} INFO - Sync 2 DAGs
+[2025-09-28T15:20:55.324+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:20:55.323+0545] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2025-09-28T15:20:55.326+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:20:55.326+0545] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2025-09-28T15:20:55.363+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py took 0.089 seconds
+[2025-09-28T15:22:12.481+0545] {processor.py:186} INFO - Started process (PID=10645) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:22:12.483+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2025-09-28T15:22:12.485+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:22:12.484+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:22:12.495+0545] {processor.py:925} INFO - DAG(s) 'example_xcom_args_with_operators', 'example_xcom_args' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:22:12.515+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:22:12.514+0545] {dag.py:3239} INFO - Sync 2 DAGs
+[2025-09-28T15:22:12.526+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:22:12.526+0545] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2025-09-28T15:22:12.529+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:22:12.529+0545] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2025-09-28T15:22:12.570+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py took 0.096 seconds
+[2025-09-28T15:23:26.061+0545] {processor.py:186} INFO - Started process (PID=10740) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:23:26.063+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2025-09-28T15:23:26.065+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:23:26.064+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:23:26.076+0545] {processor.py:925} INFO - DAG(s) 'example_xcom_args', 'example_xcom_args_with_operators' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:23:26.093+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:23:26.093+0545] {dag.py:3239} INFO - Sync 2 DAGs
+[2025-09-28T15:23:26.105+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:23:26.105+0545] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2025-09-28T15:23:26.108+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:23:26.108+0545] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2025-09-28T15:23:26.141+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py took 0.088 seconds
+[2025-09-28T15:24:44.892+0545] {processor.py:186} INFO - Started process (PID=10840) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:24:44.894+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2025-09-28T15:24:44.896+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:24:44.896+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:24:44.907+0545] {processor.py:925} INFO - DAG(s) 'example_xcom_args_with_operators', 'example_xcom_args' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:24:44.925+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:24:44.925+0545] {dag.py:3239} INFO - Sync 2 DAGs
+[2025-09-28T15:24:44.936+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:24:44.936+0545] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2025-09-28T15:24:44.939+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:24:44.939+0545] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2025-09-28T15:24:44.973+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py took 0.088 seconds
+[2025-09-28T15:26:02.760+0545] {processor.py:186} INFO - Started process (PID=10939) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:26:02.762+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2025-09-28T15:26:02.764+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:26:02.764+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:26:02.775+0545] {processor.py:925} INFO - DAG(s) 'example_xcom_args', 'example_xcom_args_with_operators' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:26:02.793+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:26:02.793+0545] {dag.py:3239} INFO - Sync 2 DAGs
+[2025-09-28T15:26:02.805+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:26:02.805+0545] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2025-09-28T15:26:02.808+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:26:02.808+0545] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2025-09-28T15:26:02.847+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py took 0.094 seconds
+[2025-09-28T15:27:14.622+0545] {processor.py:186} INFO - Started process (PID=11034) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:27:14.624+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2025-09-28T15:27:14.626+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:27:14.626+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:27:14.637+0545] {processor.py:925} INFO - DAG(s) 'example_xcom_args_with_operators', 'example_xcom_args' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:27:14.655+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:27:14.654+0545] {dag.py:3239} INFO - Sync 2 DAGs
+[2025-09-28T15:27:14.666+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:27:14.666+0545] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2025-09-28T15:27:14.669+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:27:14.669+0545] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2025-09-28T15:27:14.711+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py took 0.096 seconds
+[2025-09-28T15:28:35.251+0545] {processor.py:186} INFO - Started process (PID=11139) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:28:35.253+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2025-09-28T15:28:35.256+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:28:35.255+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:28:35.267+0545] {processor.py:925} INFO - DAG(s) 'example_xcom_args_with_operators', 'example_xcom_args' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:28:35.285+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:28:35.284+0545] {dag.py:3239} INFO - Sync 2 DAGs
+[2025-09-28T15:28:35.296+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:28:35.296+0545] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2025-09-28T15:28:35.299+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:28:35.299+0545] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2025-09-28T15:28:35.339+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py took 0.095 seconds
+[2025-09-28T15:29:51.178+0545] {processor.py:186} INFO - Started process (PID=11235) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:29:51.180+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py for tasks to queue
+[2025-09-28T15:29:51.182+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:29:51.182+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:29:51.193+0545] {processor.py:925} INFO - DAG(s) 'example_xcom_args_with_operators', 'example_xcom_args' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py
+[2025-09-28T15:29:51.212+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:29:51.212+0545] {dag.py:3239} INFO - Sync 2 DAGs
+[2025-09-28T15:29:51.223+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:29:51.223+0545] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args to None, run_after=None
+[2025-09-28T15:29:51.226+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:29:51.226+0545] {dag.py:4180} INFO - Setting next_dagrun for example_xcom_args_with_operators to None, run_after=None
+[2025-09-28T15:29:51.265+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcomargs.py took 0.094 seconds

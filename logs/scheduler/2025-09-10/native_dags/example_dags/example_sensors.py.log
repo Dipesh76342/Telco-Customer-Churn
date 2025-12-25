@@ -1,0 +1,932 @@
+[2025-09-10T14:33:01.294+0545] {processor.py:186} INFO - Started process (PID=71905) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:33:01.295+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T14:33:01.297+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:33:01.297+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:33:01.307+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:33:01.442+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:33:01.442+0545] {override.py:1901} INFO - Created Permission View: can delete on DAG:example_sensors
+[2025-09-10T14:33:01.477+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:33:01.476+0545] {override.py:1901} INFO - Created Permission View: can edit on DAG:example_sensors
+[2025-09-10T14:33:01.504+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:33:01.503+0545] {override.py:1901} INFO - Created Permission View: can read on DAG:example_sensors
+[2025-09-10T14:33:01.565+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:33:01.564+0545] {override.py:1901} INFO - Created Permission View: can delete on DAG Run:example_sensors
+[2025-09-10T14:33:01.597+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:33:01.595+0545] {override.py:1901} INFO - Created Permission View: can create on DAG Run:example_sensors
+[2025-09-10T14:33:01.631+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:33:01.630+0545] {override.py:1901} INFO - Created Permission View: menu access on DAG Run:example_sensors
+[2025-09-10T14:33:01.664+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:33:01.662+0545] {override.py:1901} INFO - Created Permission View: can read on DAG Run:example_sensors
+[2025-09-10T14:33:01.666+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:33:01.665+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:33:01.683+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:33:01.683+0545] {dag.py:3262} INFO - Creating ORM DAG for example_sensors
+[2025-09-10T14:33:01.684+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:33:01.684+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T14:33:01.812+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.523 seconds
+[2025-09-10T14:34:23.383+0545] {processor.py:186} INFO - Started process (PID=72142) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:34:23.385+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T14:34:23.387+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:34:23.387+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:34:23.397+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:34:23.416+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:34:23.415+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:34:23.427+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:34:23.426+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T14:34:23.467+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.089 seconds
+[2025-09-10T14:35:26.941+0545] {processor.py:186} INFO - Started process (PID=72292) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:35:26.943+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T14:35:26.945+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:35:26.945+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:35:26.955+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:35:26.974+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:35:26.974+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:35:26.986+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:35:26.985+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T14:35:27.028+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.099 seconds
+[2025-09-10T14:36:32.094+0545] {processor.py:186} INFO - Started process (PID=72509) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:36:32.096+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T14:36:32.098+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:36:32.098+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:36:32.109+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:36:32.130+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:36:32.130+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:36:32.141+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:36:32.141+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T14:36:32.182+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.099 seconds
+[2025-09-10T14:37:36.236+0545] {processor.py:186} INFO - Started process (PID=73292) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:37:36.238+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T14:37:36.241+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:37:36.240+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:37:36.252+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:37:36.276+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:37:36.276+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:37:36.292+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:37:36.292+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T14:37:36.348+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.121 seconds
+[2025-09-10T14:38:38.134+0545] {processor.py:186} INFO - Started process (PID=74569) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:38:38.135+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T14:38:38.137+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:38:38.137+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:38:38.147+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:38:38.166+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:38:38.166+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:38:38.177+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:38:38.177+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T14:38:38.217+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.092 seconds
+[2025-09-10T14:39:45.721+0545] {processor.py:186} INFO - Started process (PID=74694) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:39:45.723+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T14:39:45.725+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:39:45.725+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:39:45.738+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:39:45.759+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:39:45.758+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:39:45.771+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:39:45.770+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T14:39:45.812+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.101 seconds
+[2025-09-10T14:40:46.688+0545] {processor.py:186} INFO - Started process (PID=74787) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:40:46.690+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T14:40:46.692+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:40:46.692+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:40:46.703+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:40:46.725+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:40:46.725+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:40:46.737+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:40:46.737+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T14:40:46.781+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.101 seconds
+[2025-09-10T14:41:46.528+0545] {processor.py:186} INFO - Started process (PID=74875) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:41:46.530+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T14:41:46.532+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:41:46.531+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:41:46.541+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:41:46.562+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:41:46.561+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:41:46.573+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:41:46.573+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T14:41:46.705+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.186 seconds
+[2025-09-10T14:42:56.618+0545] {processor.py:186} INFO - Started process (PID=75117) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:42:56.621+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T14:42:56.625+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:42:56.625+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:42:56.637+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:42:56.662+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:42:56.662+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:42:56.681+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:42:56.680+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T14:42:56.942+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.340 seconds
+[2025-09-10T14:44:28.826+0545] {processor.py:186} INFO - Started process (PID=75433) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:44:28.828+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T14:44:28.830+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:44:28.830+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:44:28.843+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:44:28.871+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:44:28.871+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:44:28.884+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:44:28.884+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T14:44:28.934+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.115 seconds
+[2025-09-10T14:45:29.368+0545] {processor.py:186} INFO - Started process (PID=75531) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:45:29.369+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T14:45:29.371+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:45:29.371+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:45:29.384+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:45:29.404+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:45:29.403+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:45:29.414+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:45:29.414+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T14:45:29.454+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.093 seconds
+[2025-09-10T14:46:32.473+0545] {processor.py:186} INFO - Started process (PID=76004) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:46:32.474+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T14:46:32.480+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:46:32.479+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:46:32.502+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:46:32.563+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:46:32.562+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:46:32.595+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:46:32.595+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T14:46:32.648+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.186 seconds
+[2025-09-10T14:47:43.237+0545] {processor.py:186} INFO - Started process (PID=76915) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:47:43.246+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T14:47:43.251+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:47:43.249+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:47:43.330+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:47:43.464+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:47:43.464+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:47:43.518+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:47:43.518+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T14:47:43.648+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.434 seconds
+[2025-09-10T14:48:56.777+0545] {processor.py:186} INFO - Started process (PID=77580) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:48:56.778+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T14:48:56.780+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:48:56.779+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:48:56.790+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:48:56.810+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:48:56.810+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:48:56.822+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:48:56.822+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T14:48:56.880+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.109 seconds
+[2025-09-10T14:50:14.374+0545] {processor.py:186} INFO - Started process (PID=78340) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:50:14.376+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T14:50:14.381+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:50:14.381+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:50:14.392+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:50:14.421+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:50:14.420+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:50:14.438+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:50:14.437+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T14:50:14.489+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.121 seconds
+[2025-09-10T14:51:28.185+0545] {processor.py:186} INFO - Started process (PID=79684) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:51:28.186+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T14:51:28.189+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:51:28.188+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:51:28.201+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:51:28.229+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:51:28.229+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:51:28.250+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:51:28.250+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T14:51:28.308+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.131 seconds
+[2025-09-10T14:52:36.637+0545] {processor.py:186} INFO - Started process (PID=80145) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:52:36.638+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T14:52:36.641+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:52:36.640+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:52:36.651+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:52:36.678+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:52:36.677+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:52:36.692+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:52:36.692+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T14:52:36.738+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.108 seconds
+[2025-09-10T14:53:43.235+0545] {processor.py:186} INFO - Started process (PID=80813) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:53:43.238+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T14:53:43.245+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:53:43.243+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:53:43.261+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:53:43.295+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:53:43.295+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:53:43.324+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:53:43.324+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T14:53:43.400+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.174 seconds
+[2025-09-10T14:54:55.699+0545] {processor.py:186} INFO - Started process (PID=81163) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:54:55.701+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T14:54:55.703+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:54:55.703+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:54:55.715+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:54:55.735+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:54:55.735+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:54:55.746+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:54:55.746+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T14:54:55.788+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.096 seconds
+[2025-09-10T14:56:04.314+0545] {processor.py:186} INFO - Started process (PID=81625) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:56:04.316+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T14:56:04.318+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:56:04.318+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:56:04.329+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:56:04.351+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:56:04.351+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:56:04.363+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:56:04.363+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T14:56:04.404+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.096 seconds
+[2025-09-10T14:57:11.029+0545] {processor.py:186} INFO - Started process (PID=81806) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:57:11.031+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T14:57:11.033+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:57:11.033+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:57:11.044+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:57:11.064+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:57:11.064+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:57:11.076+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:57:11.076+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T14:57:11.118+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.096 seconds
+[2025-09-10T14:58:20.235+0545] {processor.py:186} INFO - Started process (PID=82070) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:58:20.239+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T14:58:20.243+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:58:20.242+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:58:20.265+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:58:20.287+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:58:20.287+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:58:20.300+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:58:20.299+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T14:58:20.355+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.130 seconds
+[2025-09-10T14:59:24.599+0545] {processor.py:186} INFO - Started process (PID=82197) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:59:24.601+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T14:59:24.606+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:59:24.606+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:59:24.623+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T14:59:24.656+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:59:24.656+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:59:24.674+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:59:24.674+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T14:59:24.725+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.136 seconds
+[2025-09-10T15:00:29.783+0545] {processor.py:186} INFO - Started process (PID=82294) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:00:29.785+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T15:00:29.787+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:00:29.787+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:00:29.800+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:00:29.821+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:00:29.820+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:00:29.833+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:00:29.832+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T15:00:29.873+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.097 seconds
+[2025-09-10T15:01:33.960+0545] {processor.py:186} INFO - Started process (PID=82459) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:01:33.962+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T15:01:33.964+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:01:33.964+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:01:33.981+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:01:34.017+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:01:34.017+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:01:34.038+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:01:34.038+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T15:01:34.092+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.144 seconds
+[2025-09-10T15:02:38.302+0545] {processor.py:186} INFO - Started process (PID=82577) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:02:38.304+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T15:02:38.306+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:02:38.306+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:02:38.318+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:02:38.339+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:02:38.338+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:02:38.353+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:02:38.352+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T15:02:38.396+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.102 seconds
+[2025-09-10T15:03:42.643+0545] {processor.py:186} INFO - Started process (PID=82685) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:03:42.645+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T15:03:42.649+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:03:42.648+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:03:42.669+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:03:42.690+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:03:42.690+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:03:42.703+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:03:42.702+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T15:03:42.743+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.108 seconds
+[2025-09-10T15:04:48.299+0545] {processor.py:186} INFO - Started process (PID=82789) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:04:48.301+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T15:04:48.303+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:04:48.302+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:04:48.318+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:04:48.338+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:04:48.338+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:04:48.350+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:04:48.350+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T15:04:48.391+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.098 seconds
+[2025-09-10T15:05:54.326+0545] {processor.py:186} INFO - Started process (PID=82889) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:05:54.328+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T15:05:54.330+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:05:54.330+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:05:54.342+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:05:54.363+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:05:54.362+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:05:54.375+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:05:54.374+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T15:05:54.416+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.097 seconds
+[2025-09-10T15:07:00.386+0545] {processor.py:186} INFO - Started process (PID=83145) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:07:00.388+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T15:07:00.390+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:07:00.390+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:07:00.403+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:07:00.426+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:07:00.426+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:07:00.439+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:07:00.439+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T15:07:00.480+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.101 seconds
+[2025-09-10T15:08:04.723+0545] {processor.py:186} INFO - Started process (PID=83285) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:08:04.725+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T15:08:04.727+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:08:04.727+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:08:04.737+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:08:04.758+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:08:04.757+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:08:04.769+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:08:04.769+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T15:08:04.811+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.093 seconds
+[2025-09-10T15:09:09.837+0545] {processor.py:186} INFO - Started process (PID=83497) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:09:09.840+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T15:09:09.846+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:09:09.846+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:09:09.859+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:09:09.903+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:09:09.902+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:09:09.941+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:09:09.940+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T15:09:10.000+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.187 seconds
+[2025-09-10T15:10:17.505+0545] {processor.py:186} INFO - Started process (PID=83689) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:10:17.507+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T15:10:17.509+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:10:17.509+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:10:17.523+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:10:17.545+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:10:17.545+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:10:17.562+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:10:17.562+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T15:10:17.605+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.107 seconds
+[2025-09-10T15:11:25.100+0545] {processor.py:186} INFO - Started process (PID=83845) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:11:25.102+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T15:11:25.104+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:11:25.103+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:11:25.115+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:11:25.135+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:11:25.134+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:11:25.146+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:11:25.146+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T15:11:25.187+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.094 seconds
+[2025-09-10T15:12:26.072+0545] {processor.py:186} INFO - Started process (PID=84018) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:12:26.074+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T15:12:26.077+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:12:26.076+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:12:26.094+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:12:26.125+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:12:26.124+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:12:26.139+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:12:26.139+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T15:12:26.183+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.120 seconds
+[2025-09-10T15:13:31.562+0545] {processor.py:186} INFO - Started process (PID=84253) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:13:31.564+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T15:13:31.566+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:13:31.566+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:13:31.577+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:13:31.595+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:13:31.595+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:13:31.606+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:13:31.606+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T15:13:31.656+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.101 seconds
+[2025-09-10T15:14:36.779+0545] {processor.py:186} INFO - Started process (PID=84353) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:14:36.780+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T15:14:36.783+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:14:36.783+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:14:36.795+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:14:36.819+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:14:36.818+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:14:36.831+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:14:36.831+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T15:14:36.877+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.104 seconds
+[2025-09-10T15:15:36.956+0545] {processor.py:186} INFO - Started process (PID=84498) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:15:36.958+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T15:15:36.961+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:15:36.960+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:15:36.977+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:15:37.002+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:15:37.002+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:15:37.020+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:15:37.020+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T15:15:37.064+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.118 seconds
+[2025-09-10T15:16:42.354+0545] {processor.py:186} INFO - Started process (PID=84630) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:16:42.355+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T15:16:42.358+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:16:42.357+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:16:42.370+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:16:42.394+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:16:42.394+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:16:42.407+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:16:42.407+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T15:16:42.449+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.103 seconds
+[2025-09-10T15:17:58.128+0545] {processor.py:186} INFO - Started process (PID=84772) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:17:58.130+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T15:17:58.134+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:17:58.133+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:17:58.149+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:17:58.178+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:17:58.178+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:17:58.198+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:17:58.198+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T15:17:58.246+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.125 seconds
+[2025-09-10T15:19:03.534+0545] {processor.py:186} INFO - Started process (PID=84939) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:19:03.536+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T15:19:03.538+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:19:03.538+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:19:03.552+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:19:03.578+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:19:03.578+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:19:03.592+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:19:03.592+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T15:19:03.636+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.110 seconds
+[2025-09-10T15:20:06.684+0545] {processor.py:186} INFO - Started process (PID=85069) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:20:06.686+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T15:20:06.688+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:20:06.688+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:20:06.709+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:20:06.736+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:20:06.735+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:20:06.759+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:20:06.758+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T15:20:06.811+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.139 seconds
+[2025-09-10T15:21:14.494+0545] {processor.py:186} INFO - Started process (PID=85193) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:21:14.496+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T15:21:14.499+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:21:14.498+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:21:14.514+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:21:14.539+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:21:14.538+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:21:14.555+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:21:14.554+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T15:21:14.605+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.119 seconds
+[2025-09-10T15:22:20.219+0545] {processor.py:186} INFO - Started process (PID=85504) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:22:20.221+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T15:22:20.225+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:22:20.224+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:22:20.244+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:22:20.270+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:22:20.270+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:22:20.287+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:22:20.287+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T15:22:20.335+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.123 seconds
+[2025-09-10T15:23:30.723+0545] {processor.py:186} INFO - Started process (PID=85607) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:23:30.724+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T15:23:30.727+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:23:30.726+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:23:30.740+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:23:30.761+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:23:30.761+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:23:30.776+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:23:30.776+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T15:23:30.824+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.109 seconds
+[2025-09-10T15:24:33.479+0545] {processor.py:186} INFO - Started process (PID=85696) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:24:33.481+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T15:24:33.483+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:24:33.483+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:24:33.496+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:24:33.517+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:24:33.516+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:24:33.529+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:24:33.529+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T15:24:33.568+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.097 seconds
+[2025-09-10T15:25:37.097+0545] {processor.py:186} INFO - Started process (PID=85797) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:25:37.099+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T15:25:37.101+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:25:37.101+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:25:37.116+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:25:37.140+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:25:37.140+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:25:37.159+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:25:37.159+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T15:25:37.206+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.115 seconds
+[2025-09-10T15:26:50.322+0545] {processor.py:186} INFO - Started process (PID=85940) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:26:50.324+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T15:26:50.326+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:26:50.326+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:26:50.350+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:26:50.407+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:26:50.406+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:26:50.430+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:26:50.430+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T15:26:50.489+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.178 seconds
+[2025-09-10T15:27:52.517+0545] {processor.py:186} INFO - Started process (PID=86093) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:27:52.518+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T15:27:52.521+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:27:52.520+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:27:52.535+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:27:52.558+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:27:52.557+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:27:52.570+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:27:52.570+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T15:27:52.607+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.097 seconds
+[2025-09-10T15:28:55.439+0545] {processor.py:186} INFO - Started process (PID=86195) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:28:55.441+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T15:28:55.443+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:28:55.443+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:28:55.457+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:28:55.479+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:28:55.479+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:28:55.495+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:28:55.494+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T15:28:55.539+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.106 seconds
+[2025-09-10T15:29:57.027+0545] {processor.py:186} INFO - Started process (PID=86290) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:29:57.029+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T15:29:57.030+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:29:57.030+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:29:57.041+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:29:57.061+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:29:57.061+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:29:57.074+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:29:57.074+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T15:29:57.118+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.097 seconds
+[2025-09-10T15:31:00.380+0545] {processor.py:186} INFO - Started process (PID=86420) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:31:00.382+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T15:31:00.384+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:31:00.384+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:31:00.398+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:31:00.427+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:31:00.427+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:31:00.449+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:31:00.449+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T15:31:00.503+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.132 seconds
+[2025-09-10T15:32:05.102+0545] {processor.py:186} INFO - Started process (PID=86575) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:32:05.104+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T15:32:05.106+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:32:05.106+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:32:05.121+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:32:05.143+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:32:05.143+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:32:05.158+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:32:05.158+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T15:32:05.208+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.114 seconds
+[2025-09-10T15:33:12.924+0545] {processor.py:186} INFO - Started process (PID=86673) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:33:12.926+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T15:33:12.931+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:33:12.930+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:33:12.943+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:33:12.971+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:33:12.970+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:33:12.988+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:33:12.988+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T15:33:13.039+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.122 seconds
+[2025-09-10T15:34:17.882+0545] {processor.py:186} INFO - Started process (PID=86769) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:34:17.884+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T15:34:17.887+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:34:17.887+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:34:17.907+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:34:17.940+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:34:17.939+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:34:17.960+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:34:17.959+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T15:34:18.010+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.138 seconds
+[2025-09-10T15:35:21.106+0545] {processor.py:186} INFO - Started process (PID=86871) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:35:21.109+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T15:35:21.112+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:35:21.112+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:35:21.130+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:35:21.161+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:35:21.161+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:35:21.178+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:35:21.178+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T15:35:21.234+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.137 seconds
+[2025-09-10T15:36:28.938+0545] {processor.py:186} INFO - Started process (PID=86970) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:36:28.939+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T15:36:28.942+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:36:28.942+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:36:28.959+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:36:28.985+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:36:28.984+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:36:29.004+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:36:29.003+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T15:36:29.058+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.131 seconds
+[2025-09-10T15:37:47.270+0545] {processor.py:186} INFO - Started process (PID=87118) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:37:47.271+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T15:37:47.274+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:37:47.274+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:37:47.291+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:37:47.325+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:37:47.324+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:37:47.357+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:37:47.356+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T15:37:47.421+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.159 seconds
+[2025-09-10T15:38:51.652+0545] {processor.py:186} INFO - Started process (PID=87275) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:38:51.654+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T15:38:51.657+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:38:51.657+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:38:51.672+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:38:51.698+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:38:51.697+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:38:51.714+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:38:51.713+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T15:38:51.761+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.118 seconds
+[2025-09-10T15:40:00.800+0545] {processor.py:186} INFO - Started process (PID=87434) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:40:00.802+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T15:40:00.806+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:40:00.805+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:40:00.820+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:40:00.846+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:40:00.846+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:40:00.861+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:40:00.861+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T15:40:00.907+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.116 seconds
+[2025-09-10T15:41:09.450+0545] {processor.py:186} INFO - Started process (PID=87629) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:41:09.452+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T15:41:09.454+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:41:09.454+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:41:09.469+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:41:09.494+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:41:09.494+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:41:09.511+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:41:09.510+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T15:41:09.555+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.115 seconds
+[2025-09-10T15:42:16.190+0545] {processor.py:186} INFO - Started process (PID=87731) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:42:16.192+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T15:42:16.195+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:42:16.194+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:42:16.212+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T15:42:16.242+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:42:16.242+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:42:16.260+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:42:16.260+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T15:42:16.310+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.128 seconds
+[2025-09-10T17:22:40.658+0545] {processor.py:186} INFO - Started process (PID=93961) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:22:40.659+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T17:22:40.661+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:22:40.660+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:22:40.676+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:22:40.708+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:22:40.708+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:22:40.726+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:22:40.726+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T17:22:40.776+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.125 seconds
+[2025-09-10T17:23:42.392+0545] {processor.py:186} INFO - Started process (PID=94053) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:23:42.394+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T17:23:42.396+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:23:42.396+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:23:42.409+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:23:42.429+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:23:42.429+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:23:42.441+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:23:42.441+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T17:23:42.482+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.097 seconds
+[2025-09-10T17:24:46.250+0545] {processor.py:186} INFO - Started process (PID=94150) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:24:46.252+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T17:24:46.255+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:24:46.255+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:24:46.272+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:24:46.313+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:24:46.313+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:24:46.340+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:24:46.340+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T17:24:46.390+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.149 seconds
+[2025-09-10T17:25:52.552+0545] {processor.py:186} INFO - Started process (PID=94246) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:25:52.554+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T17:25:52.556+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:25:52.555+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:25:52.566+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:25:52.587+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:25:52.587+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:25:52.602+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:25:52.602+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T17:25:52.647+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.101 seconds
+[2025-09-10T17:26:57.976+0545] {processor.py:186} INFO - Started process (PID=94345) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:26:57.978+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T17:26:57.981+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:26:57.980+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:26:57.994+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:26:58.018+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:26:58.017+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:26:58.031+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:26:58.031+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T17:26:58.076+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.106 seconds
+[2025-09-10T17:28:04.078+0545] {processor.py:186} INFO - Started process (PID=94573) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:28:04.080+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T17:28:04.083+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:28:04.082+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:28:04.095+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:28:04.118+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:28:04.118+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:28:04.132+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:28:04.132+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T17:28:04.172+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.100 seconds
+[2025-09-10T17:29:09.618+0545] {processor.py:186} INFO - Started process (PID=94667) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:29:09.620+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T17:29:09.623+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:29:09.622+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:29:09.636+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:29:09.662+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:29:09.662+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:29:09.677+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:29:09.676+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T17:29:09.718+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.107 seconds
+[2025-09-10T17:30:18.155+0545] {processor.py:186} INFO - Started process (PID=94784) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:30:18.157+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T17:30:18.159+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:30:18.159+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:30:18.172+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:30:18.194+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:30:18.194+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:30:18.207+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:30:18.207+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T17:30:18.245+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.097 seconds
+[2025-09-10T17:31:23.223+0545] {processor.py:186} INFO - Started process (PID=94894) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:31:23.224+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T17:31:23.227+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:31:23.226+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:31:23.240+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:31:23.261+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:31:23.261+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:31:23.274+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:31:23.273+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T17:31:23.312+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.096 seconds
+[2025-09-10T17:34:07.275+0545] {processor.py:186} INFO - Started process (PID=95249) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:34:07.277+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T17:34:07.279+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:34:07.279+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:34:07.291+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:34:07.313+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:34:07.313+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:34:07.326+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:34:07.326+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T17:34:07.370+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.102 seconds
+[2025-09-10T17:35:09.309+0545] {processor.py:186} INFO - Started process (PID=95519) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:35:09.311+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T17:35:09.313+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:35:09.313+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:35:09.325+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:35:09.349+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:35:09.348+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:35:09.361+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:35:09.361+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T17:35:09.407+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.105 seconds
+[2025-09-10T17:37:22.280+0545] {processor.py:186} INFO - Started process (PID=95860) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:37:22.281+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T17:37:22.283+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:37:22.283+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:37:22.296+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:37:22.344+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:37:22.342+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:37:22.377+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:37:22.376+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T17:37:22.435+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.161 seconds
+[2025-09-10T17:41:10.145+0545] {processor.py:186} INFO - Started process (PID=96246) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:41:10.147+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T17:41:10.149+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:41:10.149+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:41:10.163+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:41:10.188+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:41:10.188+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:41:10.201+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:41:10.200+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T17:41:10.240+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.102 seconds
+[2025-09-10T17:42:17.868+0545] {processor.py:186} INFO - Started process (PID=96358) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:42:17.869+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T17:42:17.871+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:42:17.871+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:42:17.884+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:42:17.911+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:42:17.910+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:42:17.923+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:42:17.923+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T17:42:17.966+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.103 seconds
+[2025-09-10T17:43:30.263+0545] {processor.py:186} INFO - Started process (PID=96465) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:43:30.265+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T17:43:30.267+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:43:30.266+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:43:30.278+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:43:30.298+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:43:30.298+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:43:30.310+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:43:30.310+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T17:43:30.353+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.096 seconds
+[2025-09-10T17:44:44.004+0545] {processor.py:186} INFO - Started process (PID=96575) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:44:44.006+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T17:44:44.008+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:44:44.008+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:44:44.019+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:44:44.040+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:44:44.039+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:44:44.052+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:44:44.051+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T17:44:44.094+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.098 seconds
+[2025-09-10T17:46:38.304+0545] {processor.py:186} INFO - Started process (PID=96974) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:46:38.306+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T17:46:38.308+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:46:38.308+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:46:38.319+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:46:38.343+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:46:38.342+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:46:38.355+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:46:38.355+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T17:46:38.398+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.098 seconds
+[2025-09-10T17:47:46.335+0545] {processor.py:186} INFO - Started process (PID=97082) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:47:46.337+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T17:47:46.339+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:47:46.338+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:47:46.351+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:47:46.372+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:47:46.372+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:47:46.385+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:47:46.385+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T17:47:46.424+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.097 seconds
+[2025-09-10T17:49:11.915+0545] {processor.py:186} INFO - Started process (PID=97248) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:49:11.917+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T17:49:11.919+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:49:11.919+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:49:11.932+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:49:11.955+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:49:11.955+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:49:11.969+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:49:11.969+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T17:49:12.015+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.106 seconds
+[2025-09-10T17:50:26.488+0545] {processor.py:186} INFO - Started process (PID=97360) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:50:26.490+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T17:50:26.492+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:50:26.492+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:50:26.505+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:50:26.528+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:50:26.527+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:50:26.542+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:50:26.541+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T17:50:26.588+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.105 seconds
+[2025-09-10T17:51:37.114+0545] {processor.py:186} INFO - Started process (PID=97479) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:51:37.115+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T17:51:37.117+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:51:37.117+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:51:37.132+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:51:37.167+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:51:37.167+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:51:37.185+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:51:37.185+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T17:51:37.225+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.119 seconds
+[2025-09-10T17:52:52.198+0545] {processor.py:186} INFO - Started process (PID=97596) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:52:52.200+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T17:52:52.203+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:52:52.202+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:52:52.216+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:52:52.237+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:52:52.237+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:52:52.249+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:52:52.249+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T17:52:52.290+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.099 seconds
+[2025-09-10T17:54:05.222+0545] {processor.py:186} INFO - Started process (PID=97708) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:54:05.224+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T17:54:05.226+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:54:05.226+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:54:05.239+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:54:05.261+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:54:05.261+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:54:05.272+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:54:05.272+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T17:54:05.316+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.101 seconds
+[2025-09-10T17:55:19.674+0545] {processor.py:186} INFO - Started process (PID=97821) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:55:19.676+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T17:55:19.678+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:55:19.678+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:55:19.691+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:55:19.714+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:55:19.713+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:55:19.726+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:55:19.726+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T17:55:19.766+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.099 seconds
+[2025-09-10T17:56:33.675+0545] {processor.py:186} INFO - Started process (PID=97931) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:56:33.677+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T17:56:33.679+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:56:33.679+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:56:33.693+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:56:33.715+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:56:33.714+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:56:33.727+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:56:33.727+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T17:56:33.767+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.099 seconds
+[2025-09-10T17:57:46.734+0545] {processor.py:186} INFO - Started process (PID=98044) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:57:46.736+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T17:57:46.738+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:57:46.738+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:57:46.751+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:57:46.772+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:57:46.771+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:57:46.784+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:57:46.784+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T17:57:46.827+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.100 seconds
+[2025-09-10T17:58:58.752+0545] {processor.py:186} INFO - Started process (PID=98153) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:58:58.753+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T17:58:58.756+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:58:58.755+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:58:58.768+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T17:58:58.790+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:58:58.789+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:58:58.801+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:58:58.801+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T17:58:58.839+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.095 seconds
+[2025-09-10T18:00:12.289+0545] {processor.py:186} INFO - Started process (PID=98264) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:00:12.291+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T18:00:12.293+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:00:12.293+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:00:12.306+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:00:12.328+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:00:12.328+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:00:12.340+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:00:12.340+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T18:00:12.382+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.099 seconds
+[2025-09-10T18:01:25.382+0545] {processor.py:186} INFO - Started process (PID=98432) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:01:25.384+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T18:01:25.386+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:01:25.386+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:01:25.398+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:01:25.420+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:01:25.420+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:01:25.433+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:01:25.433+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T18:01:25.476+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.101 seconds
+[2025-09-10T18:02:37.424+0545] {processor.py:186} INFO - Started process (PID=98537) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:02:37.426+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T18:02:37.428+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:02:37.428+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:02:37.441+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:02:37.461+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:02:37.461+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:02:37.473+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:02:37.473+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T18:02:37.511+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.094 seconds
+[2025-09-10T18:03:51.803+0545] {processor.py:186} INFO - Started process (PID=98649) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:03:51.805+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T18:03:51.808+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:03:51.807+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:03:51.818+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:03:51.837+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:03:51.837+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:03:51.849+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:03:51.849+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T18:03:51.888+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.091 seconds
+[2025-09-10T18:05:07.686+0545] {processor.py:186} INFO - Started process (PID=98777) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:05:07.687+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T18:05:07.690+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:05:07.689+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:05:07.707+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:05:07.741+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:05:07.741+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:05:07.764+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:05:07.764+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T18:05:07.831+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.155 seconds
+[2025-09-10T18:06:21.067+0545] {processor.py:186} INFO - Started process (PID=98898) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:06:21.068+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T18:06:21.070+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:06:21.070+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:06:21.082+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:06:21.102+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:06:21.102+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:06:21.113+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:06:21.113+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T18:06:21.153+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.093 seconds
+[2025-09-10T18:07:38.978+0545] {processor.py:186} INFO - Started process (PID=99009) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:07:38.979+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T18:07:38.981+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:07:38.981+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:07:38.994+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:07:39.019+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:07:39.019+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:07:39.040+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:07:39.039+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T18:07:39.094+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.122 seconds
+[2025-09-10T18:08:47.276+0545] {processor.py:186} INFO - Started process (PID=99117) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:08:47.277+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T18:08:47.280+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:08:47.279+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:08:47.293+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:08:47.314+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:08:47.313+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:08:47.326+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:08:47.326+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T18:08:47.367+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.098 seconds
+[2025-09-10T18:10:01.665+0545] {processor.py:186} INFO - Started process (PID=99224) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:10:01.669+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T18:10:01.671+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:10:01.671+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:10:01.683+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:10:01.704+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:10:01.703+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:10:01.716+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:10:01.715+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T18:10:01.755+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.097 seconds
+[2025-09-10T18:11:13.667+0545] {processor.py:186} INFO - Started process (PID=99334) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:11:13.669+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T18:11:13.671+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:11:13.671+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:11:13.684+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:11:13.706+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:11:13.706+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:11:13.719+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:11:13.719+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T18:11:13.764+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.105 seconds
+[2025-09-10T18:12:26.119+0545] {processor.py:186} INFO - Started process (PID=99441) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:12:26.121+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T18:12:26.123+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:12:26.122+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:12:26.136+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:12:26.156+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:12:26.156+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:12:26.168+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:12:26.168+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T18:12:26.210+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.098 seconds
+[2025-09-10T18:13:39.473+0545] {processor.py:186} INFO - Started process (PID=99551) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:13:39.475+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T18:13:39.478+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:13:39.477+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:13:39.491+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:13:39.512+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:13:39.512+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:13:39.525+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:13:39.524+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T18:13:39.569+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.103 seconds
+[2025-09-10T18:14:50.689+0545] {processor.py:186} INFO - Started process (PID=99660) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:14:50.690+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T18:14:50.693+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:14:50.692+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:14:50.706+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:14:50.728+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:14:50.727+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:14:50.740+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:14:50.740+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T18:14:50.782+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.101 seconds
+[2025-09-10T18:16:03.644+0545] {processor.py:186} INFO - Started process (PID=99776) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:16:03.646+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T18:16:03.648+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:16:03.648+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:16:03.661+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:16:03.682+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:16:03.682+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:16:03.695+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:16:03.694+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T18:16:03.733+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.094 seconds
+[2025-09-10T18:17:10.148+0545] {processor.py:186} INFO - Started process (PID=99880) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:17:10.150+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T18:17:10.152+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:17:10.151+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:17:10.165+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:17:10.185+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:17:10.185+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:17:10.197+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:17:10.197+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T18:17:10.242+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.101 seconds
+[2025-09-10T18:18:20.812+0545] {processor.py:186} INFO - Started process (PID=99991) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:18:20.814+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T18:18:20.816+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:18:20.815+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:18:20.828+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:18:20.851+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:18:20.850+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:18:20.864+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:18:20.863+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T18:18:20.905+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.100 seconds
+[2025-09-10T18:19:33.555+0545] {processor.py:186} INFO - Started process (PID=100101) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:19:33.556+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T18:19:33.558+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:19:33.558+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:19:33.572+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:19:33.592+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:19:33.592+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:19:33.604+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:19:33.604+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T18:19:33.644+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.097 seconds
+[2025-09-10T18:20:41.658+0545] {processor.py:186} INFO - Started process (PID=100211) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:20:41.660+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T18:20:41.662+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:20:41.662+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:20:41.672+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:20:41.692+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:20:41.692+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:20:41.704+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:20:41.704+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T18:20:41.749+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.098 seconds
+[2025-09-10T18:21:56.155+0545] {processor.py:186} INFO - Started process (PID=100320) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:21:56.157+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T18:21:56.159+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:21:56.158+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:21:56.172+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:21:56.194+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:21:56.194+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:21:56.207+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:21:56.207+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T18:21:56.247+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.100 seconds
+[2025-09-10T18:23:14.781+0545] {processor.py:186} INFO - Started process (PID=100439) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:23:14.783+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T18:23:14.785+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:23:14.785+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:23:14.799+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:23:14.820+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:23:14.820+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:23:14.832+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:23:14.832+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T18:23:14.878+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.104 seconds
+[2025-09-10T18:24:25.941+0545] {processor.py:186} INFO - Started process (PID=100550) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:24:25.943+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T18:24:25.945+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:24:25.945+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:24:25.958+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:24:25.979+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:24:25.979+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:24:25.991+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:24:25.990+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T18:24:26.033+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.099 seconds
+[2025-09-10T18:25:40.142+0545] {processor.py:186} INFO - Started process (PID=100670) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:25:40.144+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T18:25:40.146+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:25:40.146+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:25:40.158+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:25:40.179+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:25:40.179+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:25:40.190+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:25:40.190+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T18:25:40.232+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.097 seconds
+[2025-09-10T18:26:53.905+0545] {processor.py:186} INFO - Started process (PID=100780) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:26:53.907+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T18:26:53.909+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:26:53.909+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:26:53.921+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:26:53.941+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:26:53.941+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:26:53.954+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:26:53.954+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T18:26:53.995+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.097 seconds
+[2025-09-10T18:28:04.912+0545] {processor.py:186} INFO - Started process (PID=100885) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:28:04.914+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T18:28:04.916+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:28:04.916+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:28:04.929+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:28:04.952+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:28:04.951+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:28:04.963+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:28:04.963+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T18:28:05.006+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.102 seconds
+[2025-09-10T18:29:21.347+0545] {processor.py:186} INFO - Started process (PID=100993) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:29:21.349+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T18:29:21.351+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:29:21.351+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:29:21.364+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:29:21.386+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:29:21.386+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:29:21.399+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:29:21.399+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T18:29:21.441+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.101 seconds
+[2025-09-10T18:30:40.080+0545] {processor.py:186} INFO - Started process (PID=101114) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:30:40.082+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T18:30:40.084+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:30:40.084+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:30:40.097+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:30:40.119+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:30:40.119+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:30:40.132+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:30:40.132+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T18:30:40.169+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.095 seconds
+[2025-09-10T18:31:54.291+0545] {processor.py:186} INFO - Started process (PID=101224) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:31:54.293+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T18:31:54.295+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:31:54.294+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:31:54.308+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:31:54.330+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:31:54.330+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:31:54.343+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:31:54.342+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T18:31:54.475+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.191 seconds
+[2025-09-10T18:33:17.181+0545] {processor.py:186} INFO - Started process (PID=101346) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:33:17.183+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T18:33:17.185+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:33:17.184+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:33:17.198+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:33:17.319+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:33:17.319+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:33:17.330+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:33:17.330+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T18:33:17.371+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.198 seconds
+[2025-09-10T18:34:38.050+0545] {processor.py:186} INFO - Started process (PID=101461) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:34:38.052+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T18:34:38.055+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:34:38.054+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:34:38.068+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:34:38.090+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:34:38.090+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:34:38.102+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:34:38.102+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T18:34:38.140+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.098 seconds
+[2025-09-10T18:35:52.489+0545] {processor.py:186} INFO - Started process (PID=101577) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:35:52.490+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T18:35:52.492+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:35:52.492+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:35:52.504+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:35:52.525+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:35:52.525+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:35:52.538+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:35:52.537+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T18:35:52.575+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.093 seconds
+[2025-09-10T18:37:03.765+0545] {processor.py:186} INFO - Started process (PID=101685) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:37:03.767+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T18:37:03.769+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:37:03.769+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:37:03.782+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:37:03.804+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:37:03.804+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:37:03.816+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:37:03.815+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T18:37:03.859+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.101 seconds
+[2025-09-10T18:38:20.198+0545] {processor.py:186} INFO - Started process (PID=101799) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:38:20.200+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T18:38:20.202+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:38:20.202+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:38:20.215+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:38:20.238+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:38:20.237+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:38:20.251+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:38:20.251+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T18:38:20.294+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.103 seconds
+[2025-09-10T18:39:33.379+0545] {processor.py:186} INFO - Started process (PID=101908) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:39:33.381+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T18:39:33.383+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:39:33.382+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:39:33.395+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:39:33.416+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:39:33.416+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:39:33.429+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:39:33.428+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T18:39:33.470+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.098 seconds
+[2025-09-10T18:40:45.310+0545] {processor.py:186} INFO - Started process (PID=102021) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:40:45.313+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T18:40:45.315+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:40:45.315+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:40:45.328+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:40:45.350+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:40:45.349+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:40:45.361+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:40:45.360+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T18:40:45.407+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.103 seconds
+[2025-09-10T18:41:56.244+0545] {processor.py:186} INFO - Started process (PID=102127) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:41:56.246+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T18:41:56.248+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:41:56.248+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:41:56.261+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:41:56.284+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:41:56.284+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:41:56.295+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:41:56.295+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T18:41:56.345+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.108 seconds
+[2025-09-10T18:43:07.588+0545] {processor.py:186} INFO - Started process (PID=102238) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:43:07.590+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T18:43:07.592+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:43:07.592+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:43:07.604+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:43:07.625+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:43:07.625+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:43:07.637+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:43:07.637+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T18:43:07.677+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.097 seconds
+[2025-09-10T18:44:19.093+0545] {processor.py:186} INFO - Started process (PID=102342) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:44:19.094+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T18:44:19.096+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:44:19.096+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:44:19.109+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:44:19.130+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:44:19.129+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:44:19.142+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:44:19.142+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T18:44:19.182+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.096 seconds
+[2025-09-10T18:45:32.486+0545] {processor.py:186} INFO - Started process (PID=102462) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:45:32.487+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T18:45:32.490+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:45:32.490+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:45:32.502+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:45:32.527+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:45:32.527+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:45:32.540+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:45:32.540+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T18:45:32.581+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.102 seconds
+[2025-09-10T18:46:48.210+0545] {processor.py:186} INFO - Started process (PID=102570) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:46:48.212+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T18:46:48.214+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:46:48.214+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:46:48.227+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:46:48.248+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:46:48.248+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:46:48.260+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:46:48.259+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T18:46:48.301+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.098 seconds
+[2025-09-10T18:48:02.769+0545] {processor.py:186} INFO - Started process (PID=102684) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:48:02.771+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T18:48:02.773+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:48:02.773+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:48:02.786+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:48:02.807+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:48:02.806+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:48:02.819+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:48:02.819+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T18:48:02.859+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.097 seconds
+[2025-09-10T18:49:18.905+0545] {processor.py:186} INFO - Started process (PID=102809) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:49:18.907+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T18:49:18.909+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:49:18.908+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:49:18.921+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:49:18.952+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:49:18.952+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:49:18.970+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:49:18.970+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T18:49:19.022+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.124 seconds
+[2025-09-10T18:50:36.112+0545] {processor.py:186} INFO - Started process (PID=102992) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:50:36.114+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-09-10T18:50:36.117+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:50:36.116+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:50:36.132+0545] {processor.py:925} INFO - DAG(s) 'example_sensors' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py
+[2025-09-10T18:50:36.152+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:50:36.151+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:50:36.163+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:50:36.163+0545] {dag.py:4180} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-09-10T18:50:36.201+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_sensors.py took 0.097 seconds

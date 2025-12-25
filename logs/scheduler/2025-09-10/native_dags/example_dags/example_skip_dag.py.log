@@ -1,0 +1,932 @@
+[2025-09-10T14:32:53.537+0545] {processor.py:186} INFO - Started process (PID=71885) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:32:53.537+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T14:32:53.541+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:32:53.540+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:32:53.552+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:32:53.686+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:32:53.685+0545] {override.py:1901} INFO - Created Permission View: can delete on DAG:example_skip_dag
+[2025-09-10T14:32:53.718+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:32:53.717+0545] {override.py:1901} INFO - Created Permission View: can edit on DAG:example_skip_dag
+[2025-09-10T14:32:53.745+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:32:53.745+0545] {override.py:1901} INFO - Created Permission View: can read on DAG:example_skip_dag
+[2025-09-10T14:32:53.811+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:32:53.810+0545] {override.py:1901} INFO - Created Permission View: can delete on DAG Run:example_skip_dag
+[2025-09-10T14:32:53.845+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:32:53.844+0545] {override.py:1901} INFO - Created Permission View: can create on DAG Run:example_skip_dag
+[2025-09-10T14:32:53.880+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:32:53.879+0545] {override.py:1901} INFO - Created Permission View: menu access on DAG Run:example_skip_dag
+[2025-09-10T14:32:53.912+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:32:53.911+0545] {override.py:1901} INFO - Created Permission View: can read on DAG Run:example_skip_dag
+[2025-09-10T14:32:53.913+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:32:53.913+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:32:53.939+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:32:53.939+0545] {dag.py:3262} INFO - Creating ORM DAG for example_skip_dag
+[2025-09-10T14:32:53.955+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:32:53.954+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T14:32:54.096+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.568 seconds
+[2025-09-10T14:34:19.007+0545] {processor.py:186} INFO - Started process (PID=72136) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:34:19.009+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T14:34:19.012+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:34:19.011+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:34:19.020+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:34:19.037+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:34:19.037+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:34:19.056+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:34:19.055+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T14:34:19.098+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.097 seconds
+[2025-09-10T14:35:21.724+0545] {processor.py:186} INFO - Started process (PID=72286) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:35:21.726+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T14:35:21.728+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:35:21.728+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:35:21.735+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:35:21.751+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:35:21.751+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:35:21.771+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:35:21.771+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T14:35:21.816+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.100 seconds
+[2025-09-10T14:36:26.289+0545] {processor.py:186} INFO - Started process (PID=72500) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:36:26.290+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T14:36:26.292+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:36:26.292+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:36:26.299+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:36:26.314+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:36:26.314+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:36:26.332+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:36:26.332+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T14:36:26.369+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.094 seconds
+[2025-09-10T14:37:30.878+0545] {processor.py:186} INFO - Started process (PID=72616) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:37:30.879+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T14:37:30.882+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:37:30.881+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:37:30.889+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:37:30.904+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:37:30.904+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:37:30.923+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:37:30.922+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T14:37:30.963+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.097 seconds
+[2025-09-10T14:38:32.845+0545] {processor.py:186} INFO - Started process (PID=74544) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:38:32.847+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T14:38:32.849+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:38:32.848+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:38:32.856+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:38:32.871+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:38:32.871+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:38:32.891+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:38:32.891+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T14:38:32.936+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.099 seconds
+[2025-09-10T14:39:39.637+0545] {processor.py:186} INFO - Started process (PID=74668) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:39:39.639+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T14:39:39.641+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:39:39.640+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:39:39.649+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:39:39.666+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:39:39.666+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:39:39.685+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:39:39.685+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T14:39:39.727+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.101 seconds
+[2025-09-10T14:40:41.582+0545] {processor.py:186} INFO - Started process (PID=74779) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:40:41.584+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T14:40:41.586+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:40:41.585+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:40:41.597+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:40:41.616+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:40:41.616+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:40:41.636+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:40:41.635+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T14:40:41.679+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.106 seconds
+[2025-09-10T14:41:40.671+0545] {processor.py:186} INFO - Started process (PID=74866) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:41:40.673+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T14:41:40.675+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:41:40.675+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:41:40.684+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:41:40.700+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:41:40.700+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:41:40.719+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:41:40.718+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T14:41:40.853+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.194 seconds
+[2025-09-10T14:42:50.549+0545] {processor.py:186} INFO - Started process (PID=75101) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:42:50.553+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T14:42:50.555+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:42:50.555+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:42:50.564+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:42:50.582+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:42:50.582+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:42:50.600+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:42:50.600+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T14:42:50.763+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.226 seconds
+[2025-09-10T14:44:22.628+0545] {processor.py:186} INFO - Started process (PID=75425) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:44:22.630+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T14:44:22.632+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:44:22.632+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:44:22.640+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:44:22.660+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:44:22.659+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:44:22.683+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:44:22.683+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T14:44:22.739+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.118 seconds
+[2025-09-10T14:45:24.090+0545] {processor.py:186} INFO - Started process (PID=75522) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:45:24.092+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T14:45:24.094+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:45:24.094+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:45:24.105+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:45:24.124+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:45:24.124+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:45:24.153+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:45:24.153+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T14:45:24.201+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.116 seconds
+[2025-09-10T14:46:27.028+0545] {processor.py:186} INFO - Started process (PID=75965) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:46:27.030+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T14:46:27.033+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:46:27.032+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:46:27.048+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:46:27.088+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:46:27.087+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:46:27.201+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:46:27.200+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T14:46:27.304+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.289 seconds
+[2025-09-10T14:47:35.842+0545] {processor.py:186} INFO - Started process (PID=76672) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:47:35.849+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T14:47:35.862+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:47:35.859+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:47:35.904+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:47:35.979+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:47:35.979+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:47:36.034+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:47:36.033+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T14:47:36.136+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.320 seconds
+[2025-09-10T14:48:50.444+0545] {processor.py:186} INFO - Started process (PID=77400) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:48:50.446+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T14:48:50.449+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:48:50.449+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:48:50.460+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:48:50.479+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:48:50.479+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:48:50.512+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:48:50.512+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T14:48:50.562+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.124 seconds
+[2025-09-10T14:50:08.586+0545] {processor.py:186} INFO - Started process (PID=78199) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:50:08.587+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T14:50:08.590+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:50:08.590+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:50:08.600+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:50:08.623+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:50:08.622+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:50:08.652+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:50:08.651+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T14:50:08.704+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.127 seconds
+[2025-09-10T14:51:22.114+0545] {processor.py:186} INFO - Started process (PID=79605) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:51:22.123+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T14:51:22.147+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:51:22.143+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:51:22.206+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:51:22.265+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:51:22.263+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:51:22.338+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:51:22.337+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T14:51:22.405+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.327 seconds
+[2025-09-10T14:52:31.453+0545] {processor.py:186} INFO - Started process (PID=80138) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:52:31.455+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T14:52:31.457+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:52:31.457+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:52:31.466+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:52:31.482+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:52:31.482+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:52:31.501+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:52:31.500+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T14:52:31.541+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.096 seconds
+[2025-09-10T14:53:36.615+0545] {processor.py:186} INFO - Started process (PID=80562) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:53:36.617+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T14:53:36.624+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:53:36.623+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:53:36.648+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:53:36.693+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:53:36.693+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:53:36.810+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:53:36.810+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T14:53:36.937+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.335 seconds
+[2025-09-10T14:54:51.358+0545] {processor.py:186} INFO - Started process (PID=81152) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:54:51.360+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T14:54:51.362+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:54:51.362+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:54:51.371+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:54:51.388+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:54:51.387+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:54:51.406+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:54:51.406+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T14:54:51.447+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.095 seconds
+[2025-09-10T14:55:59.347+0545] {processor.py:186} INFO - Started process (PID=81619) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:55:59.348+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T14:55:59.352+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:55:59.351+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:55:59.361+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:55:59.379+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:55:59.379+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:55:59.399+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:55:59.399+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T14:55:59.442+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.102 seconds
+[2025-09-10T14:57:05.892+0545] {processor.py:186} INFO - Started process (PID=81745) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:57:05.894+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T14:57:05.899+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:57:05.898+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:57:05.914+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:57:05.937+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:57:05.936+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:57:05.971+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:57:05.970+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T14:57:06.025+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.140 seconds
+[2025-09-10T14:58:14.356+0545] {processor.py:186} INFO - Started process (PID=82036) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:58:14.358+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T14:58:14.360+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:58:14.360+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:58:14.371+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:58:14.389+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:58:14.388+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:58:14.410+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:58:14.410+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T14:58:14.454+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.105 seconds
+[2025-09-10T14:59:19.445+0545] {processor.py:186} INFO - Started process (PID=82173) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:59:19.447+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T14:59:19.449+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:59:19.449+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:59:19.458+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T14:59:19.474+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:59:19.474+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T14:59:19.494+0545] {logging_mixin.py:190} INFO - [2025-09-10T14:59:19.494+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T14:59:19.534+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.097 seconds
+[2025-09-10T15:00:23.541+0545] {processor.py:186} INFO - Started process (PID=82287) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:00:23.544+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T15:00:23.546+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:00:23.546+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:00:23.559+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:00:23.574+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:00:23.574+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:00:23.600+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:00:23.600+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T15:00:23.642+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.109 seconds
+[2025-09-10T15:01:28.663+0545] {processor.py:186} INFO - Started process (PID=82450) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:01:28.665+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T15:01:28.669+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:01:28.669+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:01:28.684+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:01:28.711+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:01:28.711+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:01:28.747+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:01:28.746+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T15:01:28.823+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.172 seconds
+[2025-09-10T15:02:33.109+0545] {processor.py:186} INFO - Started process (PID=82570) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:02:33.110+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T15:02:33.113+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:02:33.112+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:02:33.121+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:02:33.138+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:02:33.138+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:02:33.165+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:02:33.165+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T15:02:33.207+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.106 seconds
+[2025-09-10T15:03:37.597+0545] {processor.py:186} INFO - Started process (PID=82679) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:03:37.599+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T15:03:37.601+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:03:37.601+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:03:37.610+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:03:37.626+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:03:37.626+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:03:37.645+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:03:37.645+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T15:03:37.685+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.097 seconds
+[2025-09-10T15:04:43.097+0545] {processor.py:186} INFO - Started process (PID=82779) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:04:43.098+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T15:04:43.101+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:04:43.100+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:04:43.109+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:04:43.125+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:04:43.125+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:04:43.144+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:04:43.143+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T15:04:43.185+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.095 seconds
+[2025-09-10T15:05:49.858+0545] {processor.py:186} INFO - Started process (PID=82882) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:05:49.859+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T15:05:49.861+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:05:49.861+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:05:49.870+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:05:49.887+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:05:49.887+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:05:49.908+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:05:49.907+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T15:05:49.949+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.098 seconds
+[2025-09-10T15:06:53.899+0545] {processor.py:186} INFO - Started process (PID=83129) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:06:53.902+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T15:06:53.908+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:06:53.906+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:06:53.929+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:06:53.965+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:06:53.965+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:06:54.023+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:06:54.023+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T15:06:54.095+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.206 seconds
+[2025-09-10T15:07:59.447+0545] {processor.py:186} INFO - Started process (PID=83264) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:07:59.448+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T15:07:59.451+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:07:59.451+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:07:59.470+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:07:59.507+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:07:59.506+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:07:59.549+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:07:59.548+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T15:07:59.610+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.177 seconds
+[2025-09-10T15:09:04.963+0545] {processor.py:186} INFO - Started process (PID=83483) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:09:04.964+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T15:09:04.966+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:09:04.965+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:09:04.973+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:09:04.987+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:09:04.987+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:09:05.008+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:09:05.007+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T15:09:05.052+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.095 seconds
+[2025-09-10T15:10:11.314+0545] {processor.py:186} INFO - Started process (PID=83668) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:10:11.316+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T15:10:11.321+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:10:11.320+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:10:11.330+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:10:11.354+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:10:11.354+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:10:11.388+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:10:11.388+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T15:10:11.441+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.137 seconds
+[2025-09-10T15:11:20.221+0545] {processor.py:186} INFO - Started process (PID=83838) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:11:20.223+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T15:11:20.227+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:11:20.226+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:11:20.235+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:11:20.257+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:11:20.257+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:11:20.283+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:11:20.282+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T15:11:20.327+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.113 seconds
+[2025-09-10T15:12:20.071+0545] {processor.py:186} INFO - Started process (PID=84010) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:12:20.072+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T15:12:20.074+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:12:20.074+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:12:20.082+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:12:20.109+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:12:20.108+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:12:20.141+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:12:20.140+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T15:12:20.187+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.122 seconds
+[2025-09-10T15:13:26.297+0545] {processor.py:186} INFO - Started process (PID=84245) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:13:26.300+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T15:13:26.303+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:13:26.302+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:13:26.311+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:13:26.328+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:13:26.328+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:13:26.349+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:13:26.349+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T15:13:26.394+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.105 seconds
+[2025-09-10T15:14:31.453+0545] {processor.py:186} INFO - Started process (PID=84345) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:14:31.456+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T15:14:31.458+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:14:31.458+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:14:31.467+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:14:31.490+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:14:31.489+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:14:31.514+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:14:31.514+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T15:14:31.561+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.116 seconds
+[2025-09-10T15:15:31.073+0545] {processor.py:186} INFO - Started process (PID=84489) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:15:31.074+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T15:15:31.077+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:15:31.076+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:15:31.084+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:15:31.099+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:15:31.099+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:15:31.118+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:15:31.117+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T15:15:31.159+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.093 seconds
+[2025-09-10T15:16:35.942+0545] {processor.py:186} INFO - Started process (PID=84617) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:16:35.944+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T15:16:35.947+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:16:35.946+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:16:35.958+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:16:35.983+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:16:35.982+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:16:36.009+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:16:36.009+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T15:16:36.057+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.120 seconds
+[2025-09-10T15:17:52.852+0545] {processor.py:186} INFO - Started process (PID=84766) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:17:52.855+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T15:17:52.862+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:17:52.861+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:17:52.880+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:17:52.909+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:17:52.909+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:17:52.943+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:17:52.942+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T15:17:52.994+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.149 seconds
+[2025-09-10T15:18:58.838+0545] {processor.py:186} INFO - Started process (PID=84930) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:18:58.839+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T15:18:58.841+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:18:58.841+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:18:58.851+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:18:58.878+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:18:58.877+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:18:58.903+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:18:58.902+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T15:18:58.946+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.119 seconds
+[2025-09-10T15:20:00.348+0545] {processor.py:186} INFO - Started process (PID=85052) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:20:00.351+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T15:20:00.356+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:20:00.355+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:20:00.372+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:20:00.409+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:20:00.408+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:20:00.446+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:20:00.446+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T15:20:00.499+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.164 seconds
+[2025-09-10T15:21:08.751+0545] {processor.py:186} INFO - Started process (PID=85186) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:21:08.753+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T15:21:08.757+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:21:08.756+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:21:08.769+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:21:08.800+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:21:08.800+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:21:08.826+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:21:08.825+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T15:21:08.865+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.124 seconds
+[2025-09-10T15:22:13.612+0545] {processor.py:186} INFO - Started process (PID=85483) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:22:13.614+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T15:22:13.618+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:22:13.618+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:22:13.630+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:22:13.660+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:22:13.660+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:22:13.693+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:22:13.693+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T15:22:13.745+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.143 seconds
+[2025-09-10T15:23:25.305+0545] {processor.py:186} INFO - Started process (PID=85600) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:23:25.307+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T15:23:25.310+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:23:25.309+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:23:25.322+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:23:25.347+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:23:25.347+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:23:25.375+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:23:25.375+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T15:23:25.431+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.135 seconds
+[2025-09-10T15:24:28.102+0545] {processor.py:186} INFO - Started process (PID=85688) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:24:28.104+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T15:24:28.107+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:24:28.106+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:24:28.116+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:24:28.133+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:24:28.132+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:24:28.152+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:24:28.152+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T15:24:28.190+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.095 seconds
+[2025-09-10T15:25:30.991+0545] {processor.py:186} INFO - Started process (PID=85789) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:25:30.993+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T15:25:30.995+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:25:30.995+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:25:31.005+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:25:31.022+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:25:31.021+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:25:31.045+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:25:31.044+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T15:25:31.085+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.101 seconds
+[2025-09-10T15:26:45.016+0545] {processor.py:186} INFO - Started process (PID=85924) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:26:45.019+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T15:26:45.022+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:26:45.022+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:26:45.035+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:26:45.060+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:26:45.059+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:26:45.100+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:26:45.099+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T15:26:45.156+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.149 seconds
+[2025-09-10T15:27:48.051+0545] {processor.py:186} INFO - Started process (PID=86077) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:27:48.053+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T15:27:48.056+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:27:48.055+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:27:48.068+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:27:48.090+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:27:48.090+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:27:48.129+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:27:48.128+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T15:27:48.180+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.139 seconds
+[2025-09-10T15:28:50.391+0545] {processor.py:186} INFO - Started process (PID=86185) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:28:50.393+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T15:28:50.395+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:28:50.395+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:28:50.405+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:28:50.423+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:28:50.423+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:28:50.443+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:28:50.443+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T15:28:50.491+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.106 seconds
+[2025-09-10T15:29:50.839+0545] {processor.py:186} INFO - Started process (PID=86280) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:29:50.841+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T15:29:50.845+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:29:50.844+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:29:50.856+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:29:50.879+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:29:50.879+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:29:50.912+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:29:50.912+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T15:29:50.957+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.129 seconds
+[2025-09-10T15:30:54.762+0545] {processor.py:186} INFO - Started process (PID=86413) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:30:54.764+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T15:30:54.766+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:30:54.765+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:30:54.774+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:30:54.796+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:30:54.794+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:30:54.821+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:30:54.821+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T15:30:54.870+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.116 seconds
+[2025-09-10T15:31:58.951+0545] {processor.py:186} INFO - Started process (PID=86540) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:31:58.952+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T15:31:58.955+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:31:58.954+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:31:58.965+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:31:58.983+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:31:58.983+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:31:59.004+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:31:59.003+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T15:31:59.042+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.099 seconds
+[2025-09-10T15:33:07.634+0545] {processor.py:186} INFO - Started process (PID=86667) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:33:07.636+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T15:33:07.638+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:33:07.637+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:33:07.649+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:33:07.668+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:33:07.668+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:33:07.698+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:33:07.698+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T15:33:07.743+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.115 seconds
+[2025-09-10T15:34:11.905+0545] {processor.py:186} INFO - Started process (PID=86762) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:34:11.907+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T15:34:11.910+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:34:11.910+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:34:11.920+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:34:11.941+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:34:11.940+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:34:11.968+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:34:11.968+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T15:34:12.012+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.114 seconds
+[2025-09-10T15:35:15.602+0545] {processor.py:186} INFO - Started process (PID=86859) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:35:15.604+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T15:35:15.607+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:35:15.606+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:35:15.620+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:35:15.640+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:35:15.640+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:35:15.673+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:35:15.673+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T15:35:15.732+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.140 seconds
+[2025-09-10T15:36:22.511+0545] {processor.py:186} INFO - Started process (PID=86962) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:36:22.514+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T15:36:22.518+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:36:22.517+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:36:22.529+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:36:22.552+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:36:22.552+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:36:22.575+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:36:22.575+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T15:36:22.626+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.124 seconds
+[2025-09-10T15:37:40.949+0545] {processor.py:186} INFO - Started process (PID=87103) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:37:40.951+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T15:37:40.953+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:37:40.953+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:37:40.962+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:37:40.979+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:37:40.978+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:37:40.997+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:37:40.997+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T15:37:41.038+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.096 seconds
+[2025-09-10T15:38:46.359+0545] {processor.py:186} INFO - Started process (PID=87263) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:38:46.362+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T15:38:46.365+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:38:46.364+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:38:46.379+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:38:46.416+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:38:46.415+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:38:46.460+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:38:46.459+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T15:38:46.519+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.173 seconds
+[2025-09-10T15:39:55.512+0545] {processor.py:186} INFO - Started process (PID=87426) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:39:55.515+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T15:39:55.518+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:39:55.517+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:39:55.531+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:39:55.556+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:39:55.555+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:39:55.586+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:39:55.586+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T15:39:55.633+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.128 seconds
+[2025-09-10T15:41:03.452+0545] {processor.py:186} INFO - Started process (PID=87620) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:41:03.454+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T15:41:03.457+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:41:03.456+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:41:03.470+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:41:03.496+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:41:03.495+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:41:03.528+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:41:03.526+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T15:41:03.572+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.130 seconds
+[2025-09-10T15:42:10.896+0545] {processor.py:186} INFO - Started process (PID=87724) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:42:10.898+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T15:42:10.902+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:42:10.901+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:42:10.912+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T15:42:10.936+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:42:10.936+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T15:42:10.971+0545] {logging_mixin.py:190} INFO - [2025-09-10T15:42:10.971+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T15:42:11.021+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.134 seconds
+[2025-09-10T17:22:34.828+0545] {processor.py:186} INFO - Started process (PID=93948) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:22:34.829+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T17:22:34.832+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:22:34.831+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:22:34.841+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:22:34.861+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:22:34.860+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:22:34.880+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:22:34.880+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T17:22:34.926+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.106 seconds
+[2025-09-10T17:23:37.608+0545] {processor.py:186} INFO - Started process (PID=94045) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:23:37.610+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T17:23:37.614+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:23:37.613+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:23:37.625+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:23:37.652+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:23:37.651+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:23:37.690+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:23:37.689+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T17:23:37.737+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.136 seconds
+[2025-09-10T17:24:40.782+0545] {processor.py:186} INFO - Started process (PID=94144) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:24:40.783+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T17:24:40.786+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:24:40.786+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:24:40.794+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:24:40.812+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:24:40.811+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:24:40.840+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:24:40.839+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T17:24:40.884+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.109 seconds
+[2025-09-10T17:25:46.577+0545] {processor.py:186} INFO - Started process (PID=94239) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:25:46.579+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T17:25:46.581+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:25:46.581+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:25:46.589+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:25:46.606+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:25:46.606+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:25:46.628+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:25:46.627+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T17:25:46.667+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.095 seconds
+[2025-09-10T17:26:51.838+0545] {processor.py:186} INFO - Started process (PID=94338) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:26:51.840+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T17:26:51.843+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:26:51.843+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:26:51.857+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:26:51.883+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:26:51.883+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:26:51.902+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:26:51.902+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T17:26:51.943+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.112 seconds
+[2025-09-10T17:27:58.078+0545] {processor.py:186} INFO - Started process (PID=94479) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:27:58.079+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T17:27:58.082+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:27:58.081+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:27:58.094+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:27:58.118+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:27:58.118+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:27:58.152+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:27:58.151+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T17:27:58.201+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.129 seconds
+[2025-09-10T17:29:04.962+0545] {processor.py:186} INFO - Started process (PID=94660) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:29:04.964+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T17:29:04.967+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:29:04.967+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:29:04.979+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:29:04.998+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:29:04.998+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:29:05.022+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:29:05.022+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T17:29:05.066+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.110 seconds
+[2025-09-10T17:30:13.365+0545] {processor.py:186} INFO - Started process (PID=94776) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:30:13.366+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T17:30:13.372+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:30:13.372+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:30:13.381+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:30:13.402+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:30:13.402+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:30:13.420+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:30:13.420+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T17:30:13.460+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.103 seconds
+[2025-09-10T17:31:17.899+0545] {processor.py:186} INFO - Started process (PID=94884) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:31:17.901+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T17:31:17.904+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:31:17.903+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:31:17.911+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:31:17.927+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:31:17.927+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:31:17.946+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:31:17.946+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T17:31:17.984+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.091 seconds
+[2025-09-10T17:34:01.291+0545] {processor.py:186} INFO - Started process (PID=95188) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:34:01.292+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T17:34:01.294+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:34:01.294+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:34:01.301+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:34:01.324+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:34:01.324+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:34:01.355+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:34:01.355+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T17:34:01.398+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.113 seconds
+[2025-09-10T17:35:04.668+0545] {processor.py:186} INFO - Started process (PID=95512) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:35:04.670+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T17:35:04.672+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:35:04.672+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:35:04.681+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:35:04.698+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:35:04.698+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:35:04.718+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:35:04.717+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T17:35:04.756+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.094 seconds
+[2025-09-10T17:37:18.263+0545] {processor.py:186} INFO - Started process (PID=95853) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:37:18.264+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T17:37:18.267+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:37:18.266+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:37:18.277+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:37:18.296+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:37:18.296+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:37:18.317+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:37:18.317+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T17:37:18.359+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.104 seconds
+[2025-09-10T17:41:06.189+0545] {processor.py:186} INFO - Started process (PID=96240) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:41:06.191+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T17:41:06.193+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:41:06.192+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:41:06.201+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:41:06.218+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:41:06.217+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:41:06.240+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:41:06.239+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T17:41:06.281+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.098 seconds
+[2025-09-10T17:42:12.593+0545] {processor.py:186} INFO - Started process (PID=96351) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:42:12.595+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T17:42:12.598+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:42:12.598+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:42:12.607+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:42:12.632+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:42:12.632+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:42:12.659+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:42:12.659+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T17:42:12.704+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.119 seconds
+[2025-09-10T17:43:25.077+0545] {processor.py:186} INFO - Started process (PID=96456) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:43:25.079+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T17:43:25.082+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:43:25.082+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:43:25.090+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:43:25.107+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:43:25.106+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:43:25.125+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:43:25.125+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T17:43:25.166+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.095 seconds
+[2025-09-10T17:44:38.063+0545] {processor.py:186} INFO - Started process (PID=96566) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:44:38.065+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T17:44:38.068+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:44:38.067+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:44:38.076+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:44:38.092+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:44:38.092+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:44:38.111+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:44:38.111+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T17:44:38.153+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.097 seconds
+[2025-09-10T17:46:32.365+0545] {processor.py:186} INFO - Started process (PID=96963) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:46:32.366+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T17:46:32.369+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:46:32.368+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:46:32.378+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:46:32.395+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:46:32.395+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:46:32.414+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:46:32.414+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T17:46:32.456+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.097 seconds
+[2025-09-10T17:47:40.061+0545] {processor.py:186} INFO - Started process (PID=97068) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:47:40.063+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T17:47:40.065+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:47:40.065+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:47:40.072+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:47:40.090+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:47:40.090+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:47:40.112+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:47:40.111+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T17:47:40.152+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.099 seconds
+[2025-09-10T17:49:06.713+0545] {processor.py:186} INFO - Started process (PID=97241) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:49:06.714+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T17:49:06.717+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:49:06.717+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:49:06.727+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:49:06.746+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:49:06.746+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:49:06.769+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:49:06.769+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T17:49:06.814+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.108 seconds
+[2025-09-10T17:50:22.490+0545] {processor.py:186} INFO - Started process (PID=97355) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:50:22.491+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T17:50:22.495+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:50:22.494+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:50:22.503+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:50:22.519+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:50:22.519+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:50:22.539+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:50:22.539+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T17:50:22.583+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.099 seconds
+[2025-09-10T17:51:31.847+0545] {processor.py:186} INFO - Started process (PID=97463) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:51:31.849+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T17:51:31.852+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:51:31.851+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:51:31.858+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:51:31.877+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:51:31.877+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:51:31.904+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:51:31.903+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T17:51:31.942+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.104 seconds
+[2025-09-10T17:52:47.105+0545] {processor.py:186} INFO - Started process (PID=97588) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:52:47.107+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T17:52:47.110+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:52:47.110+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:52:47.119+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:52:47.137+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:52:47.137+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:52:47.157+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:52:47.156+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T17:52:47.199+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.102 seconds
+[2025-09-10T17:53:59.863+0545] {processor.py:186} INFO - Started process (PID=97699) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:53:59.865+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T17:53:59.868+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:53:59.868+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:53:59.878+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:53:59.897+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:53:59.896+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:53:59.916+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:53:59.915+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T17:53:59.958+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.103 seconds
+[2025-09-10T17:55:14.450+0545] {processor.py:186} INFO - Started process (PID=97814) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:55:14.452+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T17:55:14.455+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:55:14.455+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:55:14.464+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:55:14.480+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:55:14.480+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:55:14.501+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:55:14.501+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T17:55:14.541+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.098 seconds
+[2025-09-10T17:56:28.882+0545] {processor.py:186} INFO - Started process (PID=97923) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:56:28.883+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T17:56:28.886+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:56:28.886+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:56:28.895+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:56:28.911+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:56:28.911+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:56:28.931+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:56:28.930+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T17:56:28.972+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.097 seconds
+[2025-09-10T17:57:41.670+0545] {processor.py:186} INFO - Started process (PID=98036) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:57:41.672+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T17:57:41.674+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:57:41.674+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:57:41.681+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:57:41.697+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:57:41.696+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:57:41.715+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:57:41.715+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T17:57:41.757+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.092 seconds
+[2025-09-10T17:58:53.677+0545] {processor.py:186} INFO - Started process (PID=98144) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:58:53.679+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T17:58:53.681+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:58:53.681+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:58:53.690+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T17:58:53.709+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:58:53.708+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T17:58:53.729+0545] {logging_mixin.py:190} INFO - [2025-09-10T17:58:53.728+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T17:58:53.766+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.096 seconds
+[2025-09-10T18:00:06.919+0545] {processor.py:186} INFO - Started process (PID=98258) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:00:06.921+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T18:00:06.924+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:00:06.923+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:00:06.933+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:00:06.951+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:00:06.951+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:00:06.970+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:00:06.970+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T18:00:07.010+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.098 seconds
+[2025-09-10T18:01:20.188+0545] {processor.py:186} INFO - Started process (PID=98426) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:01:20.189+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T18:01:20.192+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:01:20.192+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:01:20.200+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:01:20.216+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:01:20.216+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:01:20.236+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:01:20.236+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T18:01:20.276+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.096 seconds
+[2025-09-10T18:02:32.190+0545] {processor.py:186} INFO - Started process (PID=98530) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:02:32.192+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T18:02:32.194+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:02:32.194+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:02:32.203+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:02:32.219+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:02:32.219+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:02:32.238+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:02:32.238+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T18:02:32.273+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.090 seconds
+[2025-09-10T18:03:46.117+0545] {processor.py:186} INFO - Started process (PID=98641) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:03:46.119+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T18:03:46.122+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:03:46.121+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:03:46.130+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:03:46.148+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:03:46.148+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:03:46.167+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:03:46.167+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T18:03:46.210+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.099 seconds
+[2025-09-10T18:05:02.490+0545] {processor.py:186} INFO - Started process (PID=98763) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:05:02.492+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T18:05:02.495+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:05:02.495+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:05:02.504+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:05:02.522+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:05:02.521+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:05:02.541+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:05:02.541+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T18:05:02.580+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.098 seconds
+[2025-09-10T18:06:16.828+0545] {processor.py:186} INFO - Started process (PID=98892) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:06:16.830+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T18:06:16.833+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:06:16.832+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:06:16.841+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:06:16.857+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:06:16.857+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:06:16.877+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:06:16.877+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T18:06:16.919+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.098 seconds
+[2025-09-10T18:07:35.062+0545] {processor.py:186} INFO - Started process (PID=99001) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:07:35.064+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T18:07:35.067+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:07:35.066+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:07:35.077+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:07:35.095+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:07:35.094+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:07:35.114+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:07:35.114+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T18:07:35.153+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.099 seconds
+[2025-09-10T18:08:41.926+0545] {processor.py:186} INFO - Started process (PID=99108) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:08:41.928+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T18:08:41.930+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:08:41.930+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:08:41.939+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:08:41.957+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:08:41.957+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:08:41.978+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:08:41.978+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T18:08:42.032+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.112 seconds
+[2025-09-10T18:09:56.424+0545] {processor.py:186} INFO - Started process (PID=99212) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:09:56.426+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T18:09:56.428+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:09:56.428+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:09:56.437+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:09:56.455+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:09:56.455+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:09:56.476+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:09:56.476+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T18:09:56.514+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.097 seconds
+[2025-09-10T18:11:08.665+0545] {processor.py:186} INFO - Started process (PID=99327) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:11:08.667+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T18:11:08.669+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:11:08.669+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:11:08.678+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:11:08.697+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:11:08.697+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:11:08.717+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:11:08.717+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T18:11:08.755+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.096 seconds
+[2025-09-10T18:12:20.902+0545] {processor.py:186} INFO - Started process (PID=99435) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:12:20.904+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T18:12:20.906+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:12:20.906+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:12:20.916+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:12:20.933+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:12:20.932+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:12:20.952+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:12:20.952+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T18:12:20.994+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.099 seconds
+[2025-09-10T18:13:34.228+0545] {processor.py:186} INFO - Started process (PID=99544) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:13:34.230+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T18:13:34.232+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:13:34.232+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:13:34.239+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:13:34.255+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:13:34.255+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:13:34.275+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:13:34.274+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T18:13:34.314+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.092 seconds
+[2025-09-10T18:14:45.537+0545] {processor.py:186} INFO - Started process (PID=99653) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:14:45.538+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T18:14:45.540+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:14:45.540+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:14:45.548+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:14:45.564+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:14:45.564+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:14:45.586+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:14:45.585+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T18:14:45.627+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.097 seconds
+[2025-09-10T18:15:58.641+0545] {processor.py:186} INFO - Started process (PID=99765) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:15:58.643+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T18:15:58.646+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:15:58.645+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:15:58.655+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:15:58.672+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:15:58.672+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:15:58.692+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:15:58.691+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T18:15:58.732+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.098 seconds
+[2025-09-10T18:17:04.699+0545] {processor.py:186} INFO - Started process (PID=99871) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:17:04.701+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T18:17:04.705+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:17:04.704+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:17:04.713+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:17:04.730+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:17:04.730+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:17:04.749+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:17:04.749+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T18:17:04.791+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.099 seconds
+[2025-09-10T18:18:14.627+0545] {processor.py:186} INFO - Started process (PID=99981) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:18:14.629+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T18:18:14.632+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:18:14.631+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:18:14.640+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:18:14.657+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:18:14.657+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:18:14.677+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:18:14.677+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T18:18:14.718+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.098 seconds
+[2025-09-10T18:19:28.316+0545] {processor.py:186} INFO - Started process (PID=100092) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:19:28.318+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T18:19:28.321+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:19:28.320+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:19:28.331+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:19:28.349+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:19:28.349+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:19:28.369+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:19:28.369+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T18:19:28.410+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.101 seconds
+[2025-09-10T18:20:37.958+0545] {processor.py:186} INFO - Started process (PID=100205) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:20:37.960+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T18:20:37.963+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:20:37.962+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:20:37.971+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:20:37.989+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:20:37.988+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:20:38.009+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:20:38.009+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T18:20:38.051+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.100 seconds
+[2025-09-10T18:21:51.793+0545] {processor.py:186} INFO - Started process (PID=100315) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:21:51.794+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T18:21:51.798+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:21:51.797+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:21:51.806+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:21:51.822+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:21:51.822+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:21:51.841+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:21:51.841+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T18:21:51.883+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.096 seconds
+[2025-09-10T18:23:09.555+0545] {processor.py:186} INFO - Started process (PID=100431) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:23:09.557+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T18:23:09.560+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:23:09.559+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:23:09.567+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:23:09.583+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:23:09.583+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:23:09.602+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:23:09.601+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T18:23:09.642+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.095 seconds
+[2025-09-10T18:24:20.809+0545] {processor.py:186} INFO - Started process (PID=100543) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:24:20.811+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T18:24:20.814+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:24:20.813+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:24:20.822+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:24:20.838+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:24:20.837+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:24:20.856+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:24:20.856+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T18:24:20.894+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.093 seconds
+[2025-09-10T18:25:34.776+0545] {processor.py:186} INFO - Started process (PID=100663) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:25:34.778+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T18:25:34.780+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:25:34.780+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:25:34.789+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:25:34.807+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:25:34.806+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:25:34.826+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:25:34.826+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T18:25:34.866+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.098 seconds
+[2025-09-10T18:26:48.685+0545] {processor.py:186} INFO - Started process (PID=100772) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:26:48.687+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T18:26:48.690+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:26:48.689+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:26:48.699+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:26:48.716+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:26:48.716+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:26:48.736+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:26:48.736+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T18:26:48.774+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.096 seconds
+[2025-09-10T18:27:59.587+0545] {processor.py:186} INFO - Started process (PID=100877) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:27:59.589+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T18:27:59.591+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:27:59.591+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:27:59.600+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:27:59.616+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:27:59.616+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:27:59.635+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:27:59.635+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T18:27:59.775+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.195 seconds
+[2025-09-10T18:29:16.136+0545] {processor.py:186} INFO - Started process (PID=100985) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:29:16.138+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T18:29:16.140+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:29:16.140+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:29:16.148+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:29:16.164+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:29:16.164+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:29:16.184+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:29:16.184+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T18:29:16.230+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.100 seconds
+[2025-09-10T18:30:34.400+0545] {processor.py:186} INFO - Started process (PID=101107) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:30:34.402+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T18:30:34.404+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:30:34.404+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:30:34.414+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:30:34.431+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:30:34.431+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:30:34.450+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:30:34.450+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T18:30:34.493+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.101 seconds
+[2025-09-10T18:31:49.543+0545] {processor.py:186} INFO - Started process (PID=101216) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:31:49.545+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T18:31:49.547+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:31:49.547+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:31:49.556+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:31:49.573+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:31:49.573+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:31:49.592+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:31:49.592+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T18:31:49.726+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.189 seconds
+[2025-09-10T18:33:11.940+0545] {processor.py:186} INFO - Started process (PID=101337) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:33:11.942+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T18:33:11.944+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:33:11.944+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:33:11.953+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:33:11.967+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:33:11.967+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:33:12.081+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:33:12.081+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T18:33:12.121+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.187 seconds
+[2025-09-10T18:34:32.168+0545] {processor.py:186} INFO - Started process (PID=101453) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:34:32.170+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T18:34:32.172+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:34:32.171+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:34:32.181+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:34:32.199+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:34:32.198+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:34:32.218+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:34:32.218+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T18:34:32.263+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.102 seconds
+[2025-09-10T18:35:47.301+0545] {processor.py:186} INFO - Started process (PID=101569) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:35:47.302+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T18:35:47.305+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:35:47.305+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:35:47.314+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:35:47.331+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:35:47.331+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:35:47.351+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:35:47.350+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T18:35:47.391+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.098 seconds
+[2025-09-10T18:36:58.535+0545] {processor.py:186} INFO - Started process (PID=101676) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:36:58.537+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T18:36:58.540+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:36:58.539+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:36:58.548+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:36:58.565+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:36:58.565+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:36:58.585+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:36:58.584+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T18:36:58.629+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.100 seconds
+[2025-09-10T18:38:14.973+0545] {processor.py:186} INFO - Started process (PID=101789) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:38:14.975+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T18:38:14.977+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:38:14.977+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:38:14.986+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:38:15.003+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:38:15.002+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:38:15.023+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:38:15.023+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T18:38:15.068+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.102 seconds
+[2025-09-10T18:39:28.018+0545] {processor.py:186} INFO - Started process (PID=101901) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:39:28.020+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T18:39:28.022+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:39:28.022+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:39:28.031+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:39:28.047+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:39:28.047+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:39:28.066+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:39:28.066+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T18:39:28.113+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.101 seconds
+[2025-09-10T18:40:39.338+0545] {processor.py:186} INFO - Started process (PID=102014) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:40:39.340+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T18:40:39.343+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:40:39.342+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:40:39.352+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:40:39.368+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:40:39.368+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:40:39.388+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:40:39.388+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T18:40:39.431+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.100 seconds
+[2025-09-10T18:41:50.911+0545] {processor.py:186} INFO - Started process (PID=102119) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:41:50.913+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T18:41:50.916+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:41:50.915+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:41:50.925+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:41:50.944+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:41:50.943+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:41:50.964+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:41:50.964+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T18:41:51.002+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.099 seconds
+[2025-09-10T18:43:02.240+0545] {processor.py:186} INFO - Started process (PID=102231) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:43:02.242+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T18:43:02.244+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:43:02.244+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:43:02.254+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:43:02.273+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:43:02.273+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:43:02.293+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:43:02.292+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T18:43:02.334+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.101 seconds
+[2025-09-10T18:44:13.789+0545] {processor.py:186} INFO - Started process (PID=102335) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:44:13.791+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T18:44:13.793+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:44:13.793+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:44:13.803+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:44:13.820+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:44:13.820+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:44:13.839+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:44:13.839+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T18:44:13.880+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.099 seconds
+[2025-09-10T18:45:27.103+0545] {processor.py:186} INFO - Started process (PID=102452) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:45:27.105+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T18:45:27.107+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:45:27.107+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:45:27.115+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:45:27.131+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:45:27.131+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:45:27.151+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:45:27.150+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T18:45:27.199+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.103 seconds
+[2025-09-10T18:46:42.329+0545] {processor.py:186} INFO - Started process (PID=102563) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:46:42.331+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T18:46:42.333+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:46:42.332+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:46:42.340+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:46:42.357+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:46:42.356+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:46:42.379+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:46:42.379+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T18:46:42.420+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.098 seconds
+[2025-09-10T18:47:56.869+0545] {processor.py:186} INFO - Started process (PID=102675) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:47:56.871+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T18:47:56.873+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:47:56.873+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:47:56.883+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:47:56.900+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:47:56.900+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:47:56.920+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:47:56.920+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T18:47:56.961+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.098 seconds
+[2025-09-10T18:49:13.887+0545] {processor.py:186} INFO - Started process (PID=102795) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:49:13.889+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T18:49:13.891+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:49:13.891+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:49:13.898+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:49:13.914+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:49:13.914+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:49:13.938+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:49:13.938+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T18:49:13.985+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.105 seconds
+[2025-09-10T18:50:29.808+0545] {processor.py:186} INFO - Started process (PID=102982) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:50:29.810+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-09-10T18:50:29.812+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:50:29.812+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:50:29.822+0545] {processor.py:925} INFO - DAG(s) 'example_skip_dag' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-09-10T18:50:29.839+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:50:29.839+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-10T18:50:29.858+0545] {logging_mixin.py:190} INFO - [2025-09-10T18:50:29.858+0545] {dag.py:4180} INFO - Setting next_dagrun for example_skip_dag to 2025-09-09 00:00:00+00:00, run_after=2025-09-10 00:00:00+00:00
+[2025-09-10T18:50:29.899+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_skip_dag.py took 0.098 seconds

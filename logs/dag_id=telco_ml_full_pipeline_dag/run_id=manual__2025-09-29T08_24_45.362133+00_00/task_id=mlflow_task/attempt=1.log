@@ -1,0 +1,28 @@
+[2025-09-29T14:10:21.077+0545] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-09-29T14:10:21.092+0545] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: telco_ml_full_pipeline_dag.mlflow_task manual__2025-09-29T08:24:45.362133+00:00 [queued]>
+[2025-09-29T14:10:21.100+0545] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: telco_ml_full_pipeline_dag.mlflow_task manual__2025-09-29T08:24:45.362133+00:00 [queued]>
+[2025-09-29T14:10:21.100+0545] {taskinstance.py:2867} INFO - Starting attempt 1 of 2
+[2025-09-29T14:10:21.135+0545] {taskinstance.py:2890} INFO - Executing <Task(BashOperator): mlflow_task> on 2025-09-29 08:24:45.362133+00:00
+[2025-09-29T14:10:21.145+0545] {standard_task_runner.py:72} INFO - Started process 23443 to run task
+[2025-09-29T14:10:21.150+0545] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'telco_ml_full_pipeline_dag', 'mlflow_task', 'manual__2025-09-29T08:24:45.362133+00:00', '--job-id', '896', '--raw', '--subdir', 'DAGS_FOLDER/telco.py', '--cfg-path', '/tmp/tmpoagkpicn']
+[2025-09-29T14:10:21.151+0545] {standard_task_runner.py:105} INFO - Job 896: Subtask mlflow_task
+[2025-09-29T14:10:21.212+0545] {task_command.py:467} INFO - Running <TaskInstance: telco_ml_full_pipeline_dag.mlflow_task manual__2025-09-29T08:24:45.362133+00:00 [running]> on host kali-MacBookPro12-1
+[2025-09-29T14:10:21.320+0545] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_EMAIL='dipesh_24152362@sunway.edu.np' AIRFLOW_CTX_DAG_OWNER='dipesh' AIRFLOW_CTX_DAG_ID='telco_ml_full_pipeline_dag' AIRFLOW_CTX_TASK_ID='mlflow_task' AIRFLOW_CTX_EXECUTION_DATE='2025-09-29T08:24:45.362133+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-09-29T08:24:45.362133+00:00'
+[2025-09-29T14:10:21.321+0545] {logging_mixin.py:190} INFO - Task instance is in running state
+[2025-09-29T14:10:21.321+0545] {logging_mixin.py:190} INFO -  Previous state of the Task instance: queued
+[2025-09-29T14:10:21.322+0545] {logging_mixin.py:190} INFO - Current task name:mlflow_task state:running start_date:2025-09-29 08:25:21.092726+00:00
+[2025-09-29T14:10:21.322+0545] {logging_mixin.py:190} INFO - Dag name:telco_ml_full_pipeline_dag and current dag run status:running
+[2025-09-29T14:10:21.322+0545] {taskinstance.py:732} INFO - ::endgroup::
+[2025-09-29T14:10:21.323+0545] {subprocess.py:78} INFO - Tmp dir root location: /tmp
+[2025-09-29T14:10:21.324+0545] {subprocess.py:88} INFO - Running command: ['/usr/bin/bash', '-c', 'nohup conda run -n churnenv mlflow ui --host 0.0.0.0 --port 5000 --backend-store-uri file:///home/kali/airflow/projects/MLops/mlflow/mlruns --default-artifact-root /home/kali/airflow/projects/MLops/mlflow/artifacts > ~/mlflow.log 2>&1 & echo $! > /tmp/mlflow_ui_pid.txt']
+[2025-09-29T14:10:21.349+0545] {subprocess.py:99} INFO - Output:
+[2025-09-29T14:10:21.351+0545] {subprocess.py:110} INFO - Command exited with return code 0
+[2025-09-29T14:10:21.392+0545] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2025-09-29T14:10:21.392+0545] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=telco_ml_full_pipeline_dag, task_id=mlflow_task, run_id=manual__2025-09-29T08:24:45.362133+00:00, execution_date=20250929T082445, start_date=20250929T082521, end_date=20250929T082521
+[2025-09-29T14:10:21.453+0545] {logging_mixin.py:190} INFO - Task instance in success state
+[2025-09-29T14:10:21.453+0545] {logging_mixin.py:190} INFO -  Previous state of the Task instance: running
+[2025-09-29T14:10:21.453+0545] {logging_mixin.py:190} INFO - Dag name:telco_ml_full_pipeline_dag queued_at:2025-09-29 08:24:45.385543+00:00
+[2025-09-29T14:10:21.454+0545] {logging_mixin.py:190} INFO - Task hostname:kali-MacBookPro12-1 operator:BashOperator
+[2025-09-29T14:10:21.481+0545] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2025-09-29T14:10:21.508+0545] {taskinstance.py:3901} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-09-29T14:10:21.534+0545] {local_task_job_runner.py:245} INFO - ::endgroup::

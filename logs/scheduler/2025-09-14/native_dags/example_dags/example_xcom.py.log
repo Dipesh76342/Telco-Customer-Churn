@@ -1,0 +1,7 @@
+[2025-09-14T11:33:36.550+0545] {processor.py:186} INFO - Started process (PID=12010) to work on /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T11:33:36.552+0545] {processor.py:914} INFO - Processing file /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-09-14T11:33:36.565+0545] {logging_mixin.py:190} INFO - [2025-09-14T11:33:36.562+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T11:33:36.597+0545] {processor.py:925} INFO - DAG(s) 'example_xcom' retrieved from /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcom.py
+[2025-09-14T11:33:36.665+0545] {logging_mixin.py:190} INFO - [2025-09-14T11:33:36.664+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-14T11:33:36.703+0545] {logging_mixin.py:190} INFO - [2025-09-14T11:33:36.702+0545] {dag.py:4180} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-09-14T11:33:36.757+0545] {processor.py:208} INFO - Processing /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/example_dags/example_xcom.py took 0.219 seconds

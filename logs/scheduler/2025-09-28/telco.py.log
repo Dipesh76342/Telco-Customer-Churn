@@ -1,0 +1,279 @@
+[2025-09-28T15:06:51.576+0545] {processor.py:186} INFO - Started process (PID=7691) to work on /home/kali/airflow/dags/telco.py
+[2025-09-28T15:06:51.577+0545] {processor.py:914} INFO - Processing file /home/kali/airflow/dags/telco.py for tasks to queue
+[2025-09-28T15:06:51.579+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:06:51.579+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:06:54.065+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:06:54.065+0545] {warnings.py:109} WARNING - /home/kali/airflow/dags/telco.py:639: RemovedInAirflow3Warning: Param `schedule_interval` is deprecated and will be removed in a future release. Please use `schedule` instead. 
+  with DAG(
+[2025-09-28T15:06:54.072+0545] {processor.py:925} INFO - DAG(s) 'telco_ml_full_pipeline_dag' retrieved from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:06:54.090+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:06:54.090+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-28T15:06:54.107+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:06:54.107+0545] {dag.py:4180} INFO - Setting next_dagrun for telco_ml_full_pipeline_dag to 2025-09-27 00:00:00+00:00, run_after=2025-09-28 00:00:00+00:00
+[2025-09-28T15:06:54.147+0545] {processor.py:208} INFO - Processing /home/kali/airflow/dags/telco.py took 2.575 seconds
+[2025-09-28T15:10:07.031+0545] {processor.py:186} INFO - Started process (PID=8901) to work on /home/kali/airflow/dags/telco.py
+[2025-09-28T15:10:07.033+0545] {processor.py:914} INFO - Processing file /home/kali/airflow/dags/telco.py for tasks to queue
+[2025-09-28T15:10:07.036+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:10:07.035+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:10:09.992+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:10:09.992+0545] {warnings.py:109} WARNING - /home/kali/airflow/dags/telco.py:639: RemovedInAirflow3Warning: Param `schedule_interval` is deprecated and will be removed in a future release. Please use `schedule` instead. 
+  with DAG(
+[2025-09-28T15:10:10.001+0545] {processor.py:925} INFO - DAG(s) 'telco_ml_full_pipeline_dag' retrieved from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:10:10.017+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:10:10.017+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-28T15:10:10.038+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:10:10.038+0545] {dag.py:4180} INFO - Setting next_dagrun for telco_ml_full_pipeline_dag to 2025-09-28 00:00:00+00:00, run_after=2025-09-29 00:00:00+00:00
+[2025-09-28T15:10:10.075+0545] {processor.py:208} INFO - Processing /home/kali/airflow/dags/telco.py took 3.052 seconds
+[2025-09-28T15:11:03.369+0545] {processor.py:186} INFO - Started process (PID=9047) to work on /home/kali/airflow/dags/telco.py
+[2025-09-28T15:11:03.371+0545] {processor.py:914} INFO - Processing file /home/kali/airflow/dags/telco.py for tasks to queue
+[2025-09-28T15:11:03.373+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:11:03.373+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:11:05.986+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:11:05.986+0545] {warnings.py:109} WARNING - /home/kali/airflow/dags/telco.py:639: RemovedInAirflow3Warning: Param `schedule_interval` is deprecated and will be removed in a future release. Please use `schedule` instead. 
+  with DAG(
+[2025-09-28T15:11:05.993+0545] {processor.py:925} INFO - DAG(s) 'telco_ml_full_pipeline_dag' retrieved from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:11:06.008+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:11:06.008+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-28T15:11:06.026+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:11:06.026+0545] {dag.py:4180} INFO - Setting next_dagrun for telco_ml_full_pipeline_dag to 2025-09-28 00:00:00+00:00, run_after=2025-09-29 00:00:00+00:00
+[2025-09-28T15:11:06.065+0545] {processor.py:208} INFO - Processing /home/kali/airflow/dags/telco.py took 2.703 seconds
+[2025-09-28T15:11:57.934+0545] {processor.py:186} INFO - Started process (PID=9840) to work on /home/kali/airflow/dags/telco.py
+[2025-09-28T15:11:57.936+0545] {processor.py:914} INFO - Processing file /home/kali/airflow/dags/telco.py for tasks to queue
+[2025-09-28T15:11:57.938+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:11:57.937+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:12:00.669+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:12:00.669+0545] {warnings.py:109} WARNING - /home/kali/airflow/dags/telco.py:639: RemovedInAirflow3Warning: Param `schedule_interval` is deprecated and will be removed in a future release. Please use `schedule` instead. 
+  with DAG(
+[2025-09-28T15:12:00.675+0545] {processor.py:925} INFO - DAG(s) 'telco_ml_full_pipeline_dag' retrieved from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:12:00.688+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:12:00.688+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-28T15:12:00.706+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:12:00.706+0545] {dag.py:4180} INFO - Setting next_dagrun for telco_ml_full_pipeline_dag to 2025-09-28 00:00:00+00:00, run_after=2025-09-29 00:00:00+00:00
+[2025-09-28T15:12:00.749+0545] {processor.py:208} INFO - Processing /home/kali/airflow/dags/telco.py took 2.822 seconds
+[2025-09-28T15:12:40.557+0545] {processor.py:186} INFO - Started process (PID=9890) to work on /home/kali/airflow/dags/telco.py
+[2025-09-28T15:12:40.559+0545] {processor.py:914} INFO - Processing file /home/kali/airflow/dags/telco.py for tasks to queue
+[2025-09-28T15:12:40.562+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:12:40.561+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:12:43.081+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:12:43.080+0545] {warnings.py:109} WARNING - /home/kali/airflow/dags/telco.py:639: RemovedInAirflow3Warning: Param `schedule_interval` is deprecated and will be removed in a future release. Please use `schedule` instead. 
+  with DAG(
+[2025-09-28T15:12:43.086+0545] {processor.py:925} INFO - DAG(s) 'telco_ml_full_pipeline_dag' retrieved from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:12:43.099+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:12:43.099+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-28T15:12:43.117+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:12:43.117+0545] {dag.py:4180} INFO - Setting next_dagrun for telco_ml_full_pipeline_dag to 2025-09-28 00:00:00+00:00, run_after=2025-09-29 00:00:00+00:00
+[2025-09-28T15:12:43.156+0545] {processor.py:208} INFO - Processing /home/kali/airflow/dags/telco.py took 2.606 seconds
+[2025-09-28T15:13:16.203+0545] {processor.py:186} INFO - Started process (PID=9939) to work on /home/kali/airflow/dags/telco.py
+[2025-09-28T15:13:16.205+0545] {processor.py:914} INFO - Processing file /home/kali/airflow/dags/telco.py for tasks to queue
+[2025-09-28T15:13:16.207+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:13:16.207+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:13:18.711+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:13:18.711+0545] {warnings.py:109} WARNING - /home/kali/airflow/dags/telco.py:639: RemovedInAirflow3Warning: Param `schedule_interval` is deprecated and will be removed in a future release. Please use `schedule` instead. 
+  with DAG(
+[2025-09-28T15:13:18.717+0545] {processor.py:925} INFO - DAG(s) 'telco_ml_full_pipeline_dag' retrieved from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:13:18.730+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:13:18.730+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-28T15:13:18.747+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:13:18.747+0545] {dag.py:4180} INFO - Setting next_dagrun for telco_ml_full_pipeline_dag to 2025-09-28 00:00:00+00:00, run_after=2025-09-29 00:00:00+00:00
+[2025-09-28T15:13:18.787+0545] {processor.py:208} INFO - Processing /home/kali/airflow/dags/telco.py took 2.589 seconds
+[2025-09-28T15:13:53.497+0545] {processor.py:186} INFO - Started process (PID=9988) to work on /home/kali/airflow/dags/telco.py
+[2025-09-28T15:13:53.499+0545] {processor.py:914} INFO - Processing file /home/kali/airflow/dags/telco.py for tasks to queue
+[2025-09-28T15:13:53.501+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:13:53.501+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:13:55.996+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:13:55.996+0545] {warnings.py:109} WARNING - /home/kali/airflow/dags/telco.py:639: RemovedInAirflow3Warning: Param `schedule_interval` is deprecated and will be removed in a future release. Please use `schedule` instead. 
+  with DAG(
+[2025-09-28T15:13:56.002+0545] {processor.py:925} INFO - DAG(s) 'telco_ml_full_pipeline_dag' retrieved from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:13:56.016+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:13:56.015+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-28T15:13:56.033+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:13:56.033+0545] {dag.py:4180} INFO - Setting next_dagrun for telco_ml_full_pipeline_dag to 2025-09-28 00:00:00+00:00, run_after=2025-09-29 00:00:00+00:00
+[2025-09-28T15:13:56.072+0545] {processor.py:208} INFO - Processing /home/kali/airflow/dags/telco.py took 2.582 seconds
+[2025-09-28T15:14:31.837+0545] {processor.py:186} INFO - Started process (PID=10032) to work on /home/kali/airflow/dags/telco.py
+[2025-09-28T15:14:31.839+0545] {processor.py:914} INFO - Processing file /home/kali/airflow/dags/telco.py for tasks to queue
+[2025-09-28T15:14:31.842+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:14:31.841+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:14:34.319+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:14:34.319+0545] {warnings.py:109} WARNING - /home/kali/airflow/dags/telco.py:639: RemovedInAirflow3Warning: Param `schedule_interval` is deprecated and will be removed in a future release. Please use `schedule` instead. 
+  with DAG(
+[2025-09-28T15:14:34.326+0545] {processor.py:925} INFO - DAG(s) 'telco_ml_full_pipeline_dag' retrieved from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:14:34.338+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:14:34.338+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-28T15:14:34.355+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:14:34.355+0545] {dag.py:4180} INFO - Setting next_dagrun for telco_ml_full_pipeline_dag to 2025-09-28 00:00:00+00:00, run_after=2025-09-29 00:00:00+00:00
+[2025-09-28T15:14:34.395+0545] {processor.py:208} INFO - Processing /home/kali/airflow/dags/telco.py took 2.568 seconds
+[2025-09-28T15:15:10.494+0545] {processor.py:186} INFO - Started process (PID=10086) to work on /home/kali/airflow/dags/telco.py
+[2025-09-28T15:15:10.496+0545] {processor.py:914} INFO - Processing file /home/kali/airflow/dags/telco.py for tasks to queue
+[2025-09-28T15:15:10.498+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:15:10.498+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:15:12.987+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:15:12.987+0545] {warnings.py:109} WARNING - /home/kali/airflow/dags/telco.py:639: RemovedInAirflow3Warning: Param `schedule_interval` is deprecated and will be removed in a future release. Please use `schedule` instead. 
+  with DAG(
+[2025-09-28T15:15:12.993+0545] {processor.py:925} INFO - DAG(s) 'telco_ml_full_pipeline_dag' retrieved from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:15:13.006+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:15:13.006+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-28T15:15:13.023+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:15:13.023+0545] {dag.py:4180} INFO - Setting next_dagrun for telco_ml_full_pipeline_dag to 2025-09-28 00:00:00+00:00, run_after=2025-09-29 00:00:00+00:00
+[2025-09-28T15:15:13.063+0545] {processor.py:208} INFO - Processing /home/kali/airflow/dags/telco.py took 2.576 seconds
+[2025-09-28T15:15:47.889+0545] {processor.py:186} INFO - Started process (PID=10132) to work on /home/kali/airflow/dags/telco.py
+[2025-09-28T15:15:47.891+0545] {processor.py:914} INFO - Processing file /home/kali/airflow/dags/telco.py for tasks to queue
+[2025-09-28T15:15:47.893+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:15:47.893+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:15:50.371+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:15:50.370+0545] {warnings.py:109} WARNING - /home/kali/airflow/dags/telco.py:639: RemovedInAirflow3Warning: Param `schedule_interval` is deprecated and will be removed in a future release. Please use `schedule` instead. 
+  with DAG(
+[2025-09-28T15:15:50.376+0545] {processor.py:925} INFO - DAG(s) 'telco_ml_full_pipeline_dag' retrieved from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:15:50.389+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:15:50.389+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-28T15:15:50.408+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:15:50.407+0545] {dag.py:4180} INFO - Setting next_dagrun for telco_ml_full_pipeline_dag to 2025-09-28 00:00:00+00:00, run_after=2025-09-29 00:00:00+00:00
+[2025-09-28T15:15:50.447+0545] {processor.py:208} INFO - Processing /home/kali/airflow/dags/telco.py took 2.564 seconds
+[2025-09-28T15:16:26.720+0545] {processor.py:186} INFO - Started process (PID=10181) to work on /home/kali/airflow/dags/telco.py
+[2025-09-28T15:16:26.722+0545] {processor.py:914} INFO - Processing file /home/kali/airflow/dags/telco.py for tasks to queue
+[2025-09-28T15:16:26.724+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:16:26.724+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:16:29.269+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:16:29.269+0545] {warnings.py:109} WARNING - /home/kali/airflow/dags/telco.py:639: RemovedInAirflow3Warning: Param `schedule_interval` is deprecated and will be removed in a future release. Please use `schedule` instead. 
+  with DAG(
+[2025-09-28T15:16:29.275+0545] {processor.py:925} INFO - DAG(s) 'telco_ml_full_pipeline_dag' retrieved from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:16:29.288+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:16:29.288+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-28T15:16:29.308+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:16:29.308+0545] {dag.py:4180} INFO - Setting next_dagrun for telco_ml_full_pipeline_dag to 2025-09-28 00:00:00+00:00, run_after=2025-09-29 00:00:00+00:00
+[2025-09-28T15:16:29.349+0545] {processor.py:208} INFO - Processing /home/kali/airflow/dags/telco.py took 2.635 seconds
+[2025-09-28T15:17:04.382+0545] {processor.py:186} INFO - Started process (PID=10251) to work on /home/kali/airflow/dags/telco.py
+[2025-09-28T15:17:04.384+0545] {processor.py:914} INFO - Processing file /home/kali/airflow/dags/telco.py for tasks to queue
+[2025-09-28T15:17:04.386+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:17:04.386+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:17:06.842+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:17:06.842+0545] {warnings.py:109} WARNING - /home/kali/airflow/dags/telco.py:639: RemovedInAirflow3Warning: Param `schedule_interval` is deprecated and will be removed in a future release. Please use `schedule` instead. 
+  with DAG(
+[2025-09-28T15:17:06.848+0545] {processor.py:925} INFO - DAG(s) 'telco_ml_full_pipeline_dag' retrieved from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:17:06.861+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:17:06.860+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-28T15:17:06.878+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:17:06.878+0545] {dag.py:4180} INFO - Setting next_dagrun for telco_ml_full_pipeline_dag to 2025-09-28 00:00:00+00:00, run_after=2025-09-29 00:00:00+00:00
+[2025-09-28T15:17:06.918+0545] {processor.py:208} INFO - Processing /home/kali/airflow/dags/telco.py took 2.543 seconds
+[2025-09-28T15:18:11.817+0545] {processor.py:186} INFO - Started process (PID=10338) to work on /home/kali/airflow/dags/telco.py
+[2025-09-28T15:18:11.818+0545] {processor.py:914} INFO - Processing file /home/kali/airflow/dags/telco.py for tasks to queue
+[2025-09-28T15:18:11.821+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:18:11.820+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:18:14.269+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:18:14.269+0545] {warnings.py:109} WARNING - /home/kali/airflow/dags/telco.py:639: RemovedInAirflow3Warning: Param `schedule_interval` is deprecated and will be removed in a future release. Please use `schedule` instead. 
+  with DAG(
+[2025-09-28T15:18:14.275+0545] {processor.py:925} INFO - DAG(s) 'telco_ml_full_pipeline_dag' retrieved from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:18:14.287+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:18:14.287+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-28T15:18:14.305+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:18:14.305+0545] {dag.py:4180} INFO - Setting next_dagrun for telco_ml_full_pipeline_dag to 2025-09-28 00:00:00+00:00, run_after=2025-09-29 00:00:00+00:00
+[2025-09-28T15:18:14.341+0545] {processor.py:208} INFO - Processing /home/kali/airflow/dags/telco.py took 2.531 seconds
+[2025-09-28T15:18:48.400+0545] {processor.py:186} INFO - Started process (PID=10385) to work on /home/kali/airflow/dags/telco.py
+[2025-09-28T15:18:48.402+0545] {processor.py:914} INFO - Processing file /home/kali/airflow/dags/telco.py for tasks to queue
+[2025-09-28T15:18:48.404+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:18:48.404+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:18:50.860+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:18:50.860+0545] {warnings.py:109} WARNING - /home/kali/airflow/dags/telco.py:639: RemovedInAirflow3Warning: Param `schedule_interval` is deprecated and will be removed in a future release. Please use `schedule` instead. 
+  with DAG(
+[2025-09-28T15:18:50.866+0545] {processor.py:925} INFO - DAG(s) 'telco_ml_full_pipeline_dag' retrieved from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:18:50.879+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:18:50.878+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-28T15:18:50.897+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:18:50.897+0545] {dag.py:4180} INFO - Setting next_dagrun for telco_ml_full_pipeline_dag to 2025-09-28 00:00:00+00:00, run_after=2025-09-29 00:00:00+00:00
+[2025-09-28T15:18:50.933+0545] {processor.py:208} INFO - Processing /home/kali/airflow/dags/telco.py took 2.540 seconds
+[2025-09-28T15:19:27.675+0545] {processor.py:186} INFO - Started process (PID=10429) to work on /home/kali/airflow/dags/telco.py
+[2025-09-28T15:19:27.677+0545] {processor.py:914} INFO - Processing file /home/kali/airflow/dags/telco.py for tasks to queue
+[2025-09-28T15:19:27.679+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:19:27.678+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:19:30.158+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:19:30.157+0545] {warnings.py:109} WARNING - /home/kali/airflow/dags/telco.py:639: RemovedInAirflow3Warning: Param `schedule_interval` is deprecated and will be removed in a future release. Please use `schedule` instead. 
+  with DAG(
+[2025-09-28T15:19:30.163+0545] {processor.py:925} INFO - DAG(s) 'telco_ml_full_pipeline_dag' retrieved from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:19:30.177+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:19:30.177+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-28T15:19:30.194+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:19:30.194+0545] {dag.py:4180} INFO - Setting next_dagrun for telco_ml_full_pipeline_dag to 2025-09-28 00:00:00+00:00, run_after=2025-09-29 00:00:00+00:00
+[2025-09-28T15:19:30.233+0545] {processor.py:208} INFO - Processing /home/kali/airflow/dags/telco.py took 2.566 seconds
+[2025-09-28T15:20:06.540+0545] {processor.py:186} INFO - Started process (PID=10482) to work on /home/kali/airflow/dags/telco.py
+[2025-09-28T15:20:06.542+0545] {processor.py:914} INFO - Processing file /home/kali/airflow/dags/telco.py for tasks to queue
+[2025-09-28T15:20:06.544+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:20:06.544+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:20:08.996+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:20:08.996+0545] {warnings.py:109} WARNING - /home/kali/airflow/dags/telco.py:639: RemovedInAirflow3Warning: Param `schedule_interval` is deprecated and will be removed in a future release. Please use `schedule` instead. 
+  with DAG(
+[2025-09-28T15:20:09.003+0545] {processor.py:925} INFO - DAG(s) 'telco_ml_full_pipeline_dag' retrieved from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:20:09.147+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:20:09.147+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-28T15:20:09.164+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:20:09.164+0545] {dag.py:4180} INFO - Setting next_dagrun for telco_ml_full_pipeline_dag to 2025-09-28 00:00:00+00:00, run_after=2025-09-29 00:00:00+00:00
+[2025-09-28T15:20:09.203+0545] {processor.py:208} INFO - Processing /home/kali/airflow/dags/telco.py took 2.670 seconds
+[2025-09-28T15:20:45.162+0545] {processor.py:186} INFO - Started process (PID=10535) to work on /home/kali/airflow/dags/telco.py
+[2025-09-28T15:20:45.164+0545] {processor.py:914} INFO - Processing file /home/kali/airflow/dags/telco.py for tasks to queue
+[2025-09-28T15:20:45.166+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:20:45.166+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:20:47.743+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:20:47.742+0545] {warnings.py:109} WARNING - /home/kali/airflow/dags/telco.py:639: RemovedInAirflow3Warning: Param `schedule_interval` is deprecated and will be removed in a future release. Please use `schedule` instead. 
+  with DAG(
+[2025-09-28T15:20:47.748+0545] {processor.py:925} INFO - DAG(s) 'telco_ml_full_pipeline_dag' retrieved from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:20:47.763+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:20:47.762+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-28T15:20:47.780+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:20:47.780+0545] {dag.py:4180} INFO - Setting next_dagrun for telco_ml_full_pipeline_dag to 2025-09-28 00:00:00+00:00, run_after=2025-09-29 00:00:00+00:00
+[2025-09-28T15:20:47.817+0545] {processor.py:208} INFO - Processing /home/kali/airflow/dags/telco.py took 2.662 seconds
+[2025-09-28T15:21:23.511+0545] {processor.py:186} INFO - Started process (PID=10584) to work on /home/kali/airflow/dags/telco.py
+[2025-09-28T15:21:23.512+0545] {processor.py:914} INFO - Processing file /home/kali/airflow/dags/telco.py for tasks to queue
+[2025-09-28T15:21:23.514+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:21:23.514+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:21:26.089+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:21:26.088+0545] {warnings.py:109} WARNING - /home/kali/airflow/dags/telco.py:639: RemovedInAirflow3Warning: Param `schedule_interval` is deprecated and will be removed in a future release. Please use `schedule` instead. 
+  with DAG(
+[2025-09-28T15:21:26.094+0545] {processor.py:925} INFO - DAG(s) 'telco_ml_full_pipeline_dag' retrieved from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:21:26.108+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:21:26.108+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-28T15:21:26.125+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:21:26.125+0545] {dag.py:4180} INFO - Setting next_dagrun for telco_ml_full_pipeline_dag to 2025-09-28 00:00:00+00:00, run_after=2025-09-29 00:00:00+00:00
+[2025-09-28T15:21:26.165+0545] {processor.py:208} INFO - Processing /home/kali/airflow/dags/telco.py took 2.661 seconds
+[2025-09-28T15:22:01.180+0545] {processor.py:186} INFO - Started process (PID=10632) to work on /home/kali/airflow/dags/telco.py
+[2025-09-28T15:22:01.182+0545] {processor.py:914} INFO - Processing file /home/kali/airflow/dags/telco.py for tasks to queue
+[2025-09-28T15:22:01.185+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:22:01.184+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:22:03.781+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:22:03.781+0545] {warnings.py:109} WARNING - /home/kali/airflow/dags/telco.py:639: RemovedInAirflow3Warning: Param `schedule_interval` is deprecated and will be removed in a future release. Please use `schedule` instead. 
+  with DAG(
+[2025-09-28T15:22:03.787+0545] {processor.py:925} INFO - DAG(s) 'telco_ml_full_pipeline_dag' retrieved from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:22:03.799+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:22:03.799+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-28T15:22:03.817+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:22:03.816+0545] {dag.py:4180} INFO - Setting next_dagrun for telco_ml_full_pipeline_dag to 2025-09-28 00:00:00+00:00, run_after=2025-09-29 00:00:00+00:00
+[2025-09-28T15:22:03.857+0545] {processor.py:208} INFO - Processing /home/kali/airflow/dags/telco.py took 2.683 seconds
+[2025-09-28T15:22:38.109+0545] {processor.py:186} INFO - Started process (PID=10680) to work on /home/kali/airflow/dags/telco.py
+[2025-09-28T15:22:38.111+0545] {processor.py:914} INFO - Processing file /home/kali/airflow/dags/telco.py for tasks to queue
+[2025-09-28T15:22:38.113+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:22:38.113+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:22:40.689+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:22:40.688+0545] {warnings.py:109} WARNING - /home/kali/airflow/dags/telco.py:639: RemovedInAirflow3Warning: Param `schedule_interval` is deprecated and will be removed in a future release. Please use `schedule` instead. 
+  with DAG(
+[2025-09-28T15:22:40.694+0545] {processor.py:925} INFO - DAG(s) 'telco_ml_full_pipeline_dag' retrieved from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:22:40.707+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:22:40.707+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-28T15:22:40.724+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:22:40.724+0545] {dag.py:4180} INFO - Setting next_dagrun for telco_ml_full_pipeline_dag to 2025-09-28 00:00:00+00:00, run_after=2025-09-29 00:00:00+00:00
+[2025-09-28T15:22:40.765+0545] {processor.py:208} INFO - Processing /home/kali/airflow/dags/telco.py took 2.662 seconds
+[2025-09-28T15:23:15.553+0545] {processor.py:186} INFO - Started process (PID=10727) to work on /home/kali/airflow/dags/telco.py
+[2025-09-28T15:23:15.555+0545] {processor.py:914} INFO - Processing file /home/kali/airflow/dags/telco.py for tasks to queue
+[2025-09-28T15:23:15.557+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:23:15.557+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:23:18.126+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:23:18.126+0545] {warnings.py:109} WARNING - /home/kali/airflow/dags/telco.py:639: RemovedInAirflow3Warning: Param `schedule_interval` is deprecated and will be removed in a future release. Please use `schedule` instead. 
+  with DAG(
+[2025-09-28T15:23:18.132+0545] {processor.py:925} INFO - DAG(s) 'telco_ml_full_pipeline_dag' retrieved from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:23:18.144+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:23:18.144+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-28T15:23:18.162+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:23:18.162+0545] {dag.py:4180} INFO - Setting next_dagrun for telco_ml_full_pipeline_dag to 2025-09-28 00:00:00+00:00, run_after=2025-09-29 00:00:00+00:00
+[2025-09-28T15:23:18.202+0545] {processor.py:208} INFO - Processing /home/kali/airflow/dags/telco.py took 2.656 seconds
+[2025-09-28T15:23:53.472+0545] {processor.py:186} INFO - Started process (PID=10777) to work on /home/kali/airflow/dags/telco.py
+[2025-09-28T15:23:53.474+0545] {processor.py:914} INFO - Processing file /home/kali/airflow/dags/telco.py for tasks to queue
+[2025-09-28T15:23:53.476+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:23:53.476+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:23:56.086+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:23:56.086+0545] {warnings.py:109} WARNING - /home/kali/airflow/dags/telco.py:639: RemovedInAirflow3Warning: Param `schedule_interval` is deprecated and will be removed in a future release. Please use `schedule` instead. 
+  with DAG(
+[2025-09-28T15:23:56.092+0545] {processor.py:925} INFO - DAG(s) 'telco_ml_full_pipeline_dag' retrieved from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:23:56.105+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:23:56.105+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-28T15:23:56.124+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:23:56.124+0545] {dag.py:4180} INFO - Setting next_dagrun for telco_ml_full_pipeline_dag to 2025-09-28 00:00:00+00:00, run_after=2025-09-29 00:00:00+00:00
+[2025-09-28T15:23:56.163+0545] {processor.py:208} INFO - Processing /home/kali/airflow/dags/telco.py took 2.698 seconds
+[2025-09-28T15:24:32.319+0545] {processor.py:186} INFO - Started process (PID=10822) to work on /home/kali/airflow/dags/telco.py
+[2025-09-28T15:24:32.321+0545] {processor.py:914} INFO - Processing file /home/kali/airflow/dags/telco.py for tasks to queue
+[2025-09-28T15:24:32.323+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:24:32.323+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:24:34.884+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:24:34.884+0545] {warnings.py:109} WARNING - /home/kali/airflow/dags/telco.py:639: RemovedInAirflow3Warning: Param `schedule_interval` is deprecated and will be removed in a future release. Please use `schedule` instead. 
+  with DAG(
+[2025-09-28T15:24:34.890+0545] {processor.py:925} INFO - DAG(s) 'telco_ml_full_pipeline_dag' retrieved from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:24:34.903+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:24:34.903+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-28T15:24:34.920+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:24:34.920+0545] {dag.py:4180} INFO - Setting next_dagrun for telco_ml_full_pipeline_dag to 2025-09-28 00:00:00+00:00, run_after=2025-09-29 00:00:00+00:00
+[2025-09-28T15:24:34.957+0545] {processor.py:208} INFO - Processing /home/kali/airflow/dags/telco.py took 2.644 seconds
+[2025-09-28T15:25:12.179+0545] {processor.py:186} INFO - Started process (PID=10876) to work on /home/kali/airflow/dags/telco.py
+[2025-09-28T15:25:12.181+0545] {processor.py:914} INFO - Processing file /home/kali/airflow/dags/telco.py for tasks to queue
+[2025-09-28T15:25:12.183+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:25:12.183+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:25:14.680+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:25:14.680+0545] {warnings.py:109} WARNING - /home/kali/airflow/dags/telco.py:639: RemovedInAirflow3Warning: Param `schedule_interval` is deprecated and will be removed in a future release. Please use `schedule` instead. 
+  with DAG(
+[2025-09-28T15:25:14.687+0545] {processor.py:925} INFO - DAG(s) 'telco_ml_full_pipeline_dag' retrieved from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:25:14.699+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:25:14.699+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-28T15:25:14.717+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:25:14.716+0545] {dag.py:4180} INFO - Setting next_dagrun for telco_ml_full_pipeline_dag to 2025-09-28 00:00:00+00:00, run_after=2025-09-29 00:00:00+00:00
+[2025-09-28T15:25:14.755+0545] {processor.py:208} INFO - Processing /home/kali/airflow/dags/telco.py took 2.581 seconds
+[2025-09-28T15:25:51.597+0545] {processor.py:186} INFO - Started process (PID=10925) to work on /home/kali/airflow/dags/telco.py
+[2025-09-28T15:25:51.598+0545] {processor.py:914} INFO - Processing file /home/kali/airflow/dags/telco.py for tasks to queue
+[2025-09-28T15:25:51.599+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:25:51.599+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:25:54.131+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:25:54.131+0545] {warnings.py:109} WARNING - /home/kali/airflow/dags/telco.py:639: RemovedInAirflow3Warning: Param `schedule_interval` is deprecated and will be removed in a future release. Please use `schedule` instead. 
+  with DAG(
+[2025-09-28T15:25:54.137+0545] {processor.py:925} INFO - DAG(s) 'telco_ml_full_pipeline_dag' retrieved from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:25:54.149+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:25:54.149+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-28T15:25:54.167+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:25:54.167+0545] {dag.py:4180} INFO - Setting next_dagrun for telco_ml_full_pipeline_dag to 2025-09-28 00:00:00+00:00, run_after=2025-09-29 00:00:00+00:00
+[2025-09-28T15:25:54.209+0545] {processor.py:208} INFO - Processing /home/kali/airflow/dags/telco.py took 2.617 seconds
+[2025-09-28T15:26:29.255+0545] {processor.py:186} INFO - Started process (PID=10973) to work on /home/kali/airflow/dags/telco.py
+[2025-09-28T15:26:29.256+0545] {processor.py:914} INFO - Processing file /home/kali/airflow/dags/telco.py for tasks to queue
+[2025-09-28T15:26:29.259+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:26:29.258+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:26:31.754+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:26:31.754+0545] {warnings.py:109} WARNING - /home/kali/airflow/dags/telco.py:639: RemovedInAirflow3Warning: Param `schedule_interval` is deprecated and will be removed in a future release. Please use `schedule` instead. 
+  with DAG(
+[2025-09-28T15:26:31.760+0545] {processor.py:925} INFO - DAG(s) 'telco_ml_full_pipeline_dag' retrieved from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:26:31.772+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:26:31.772+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-28T15:26:31.791+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:26:31.790+0545] {dag.py:4180} INFO - Setting next_dagrun for telco_ml_full_pipeline_dag to 2025-09-28 00:00:00+00:00, run_after=2025-09-29 00:00:00+00:00
+[2025-09-28T15:26:31.829+0545] {processor.py:208} INFO - Processing /home/kali/airflow/dags/telco.py took 2.581 seconds
+[2025-09-28T15:27:05.353+0545] {processor.py:186} INFO - Started process (PID=11022) to work on /home/kali/airflow/dags/telco.py
+[2025-09-28T15:27:05.355+0545] {processor.py:914} INFO - Processing file /home/kali/airflow/dags/telco.py for tasks to queue
+[2025-09-28T15:27:05.357+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:27:05.357+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:27:07.854+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:27:07.854+0545] {warnings.py:109} WARNING - /home/kali/airflow/dags/telco.py:639: RemovedInAirflow3Warning: Param `schedule_interval` is deprecated and will be removed in a future release. Please use `schedule` instead. 
+  with DAG(
+[2025-09-28T15:27:07.860+0545] {processor.py:925} INFO - DAG(s) 'telco_ml_full_pipeline_dag' retrieved from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:27:07.872+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:27:07.872+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-28T15:27:07.891+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:27:07.890+0545] {dag.py:4180} INFO - Setting next_dagrun for telco_ml_full_pipeline_dag to 2025-09-28 00:00:00+00:00, run_after=2025-09-29 00:00:00+00:00
+[2025-09-28T15:27:07.926+0545] {processor.py:208} INFO - Processing /home/kali/airflow/dags/telco.py took 2.580 seconds
+[2025-09-28T15:27:43.959+0545] {processor.py:186} INFO - Started process (PID=11074) to work on /home/kali/airflow/dags/telco.py
+[2025-09-28T15:27:43.961+0545] {processor.py:914} INFO - Processing file /home/kali/airflow/dags/telco.py for tasks to queue
+[2025-09-28T15:27:43.963+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:27:43.962+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:27:46.455+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:27:46.455+0545] {warnings.py:109} WARNING - /home/kali/airflow/dags/telco.py:639: RemovedInAirflow3Warning: Param `schedule_interval` is deprecated and will be removed in a future release. Please use `schedule` instead. 
+  with DAG(
+[2025-09-28T15:27:46.461+0545] {processor.py:925} INFO - DAG(s) 'telco_ml_full_pipeline_dag' retrieved from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:27:46.474+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:27:46.474+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-28T15:27:46.492+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:27:46.491+0545] {dag.py:4180} INFO - Setting next_dagrun for telco_ml_full_pipeline_dag to 2025-09-28 00:00:00+00:00, run_after=2025-09-29 00:00:00+00:00
+[2025-09-28T15:27:46.529+0545] {processor.py:208} INFO - Processing /home/kali/airflow/dags/telco.py took 2.575 seconds
+[2025-09-28T15:28:23.573+0545] {processor.py:186} INFO - Started process (PID=11125) to work on /home/kali/airflow/dags/telco.py
+[2025-09-28T15:28:23.574+0545] {processor.py:914} INFO - Processing file /home/kali/airflow/dags/telco.py for tasks to queue
+[2025-09-28T15:28:23.576+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:28:23.576+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:28:26.099+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:28:26.099+0545] {warnings.py:109} WARNING - /home/kali/airflow/dags/telco.py:639: RemovedInAirflow3Warning: Param `schedule_interval` is deprecated and will be removed in a future release. Please use `schedule` instead. 
+  with DAG(
+[2025-09-28T15:28:26.105+0545] {processor.py:925} INFO - DAG(s) 'telco_ml_full_pipeline_dag' retrieved from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:28:26.119+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:28:26.118+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-28T15:28:26.136+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:28:26.136+0545] {dag.py:4180} INFO - Setting next_dagrun for telco_ml_full_pipeline_dag to 2025-09-28 00:00:00+00:00, run_after=2025-09-29 00:00:00+00:00
+[2025-09-28T15:28:26.177+0545] {processor.py:208} INFO - Processing /home/kali/airflow/dags/telco.py took 2.611 seconds
+[2025-09-28T15:29:02.683+0545] {processor.py:186} INFO - Started process (PID=11175) to work on /home/kali/airflow/dags/telco.py
+[2025-09-28T15:29:02.685+0545] {processor.py:914} INFO - Processing file /home/kali/airflow/dags/telco.py for tasks to queue
+[2025-09-28T15:29:02.687+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:29:02.687+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:29:05.176+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:29:05.176+0545] {warnings.py:109} WARNING - /home/kali/airflow/dags/telco.py:639: RemovedInAirflow3Warning: Param `schedule_interval` is deprecated and will be removed in a future release. Please use `schedule` instead. 
+  with DAG(
+[2025-09-28T15:29:05.182+0545] {processor.py:925} INFO - DAG(s) 'telco_ml_full_pipeline_dag' retrieved from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:29:05.195+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:29:05.194+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-28T15:29:05.212+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:29:05.212+0545] {dag.py:4180} INFO - Setting next_dagrun for telco_ml_full_pipeline_dag to 2025-09-28 00:00:00+00:00, run_after=2025-09-29 00:00:00+00:00
+[2025-09-28T15:29:05.248+0545] {processor.py:208} INFO - Processing /home/kali/airflow/dags/telco.py took 2.572 seconds
+[2025-09-28T15:29:41.070+0545] {processor.py:186} INFO - Started process (PID=11221) to work on /home/kali/airflow/dags/telco.py
+[2025-09-28T15:29:41.072+0545] {processor.py:914} INFO - Processing file /home/kali/airflow/dags/telco.py for tasks to queue
+[2025-09-28T15:29:41.074+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:29:41.073+0545] {dagbag.py:588} INFO - Filling up the DagBag from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:29:43.568+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:29:43.567+0545] {warnings.py:109} WARNING - /home/kali/airflow/dags/telco.py:639: RemovedInAirflow3Warning: Param `schedule_interval` is deprecated and will be removed in a future release. Please use `schedule` instead. 
+  with DAG(
+[2025-09-28T15:29:43.573+0545] {processor.py:925} INFO - DAG(s) 'telco_ml_full_pipeline_dag' retrieved from /home/kali/airflow/dags/telco.py
+[2025-09-28T15:29:43.586+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:29:43.586+0545] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-28T15:29:43.604+0545] {logging_mixin.py:190} INFO - [2025-09-28T15:29:43.604+0545] {dag.py:4180} INFO - Setting next_dagrun for telco_ml_full_pipeline_dag to 2025-09-28 00:00:00+00:00, run_after=2025-09-29 00:00:00+00:00
+[2025-09-28T15:29:43.644+0545] {processor.py:208} INFO - Processing /home/kali/airflow/dags/telco.py took 2.581 seconds

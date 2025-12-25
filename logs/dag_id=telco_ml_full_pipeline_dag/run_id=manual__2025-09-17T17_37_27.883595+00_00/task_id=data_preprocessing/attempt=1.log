@@ -1,0 +1,229 @@
+[2025-09-17T23:23:29.144+0545] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-09-17T23:23:29.159+0545] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: telco_ml_full_pipeline_dag.data_preprocessing manual__2025-09-17T17:37:27.883595+00:00 [queued]>
+[2025-09-17T23:23:29.169+0545] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: telco_ml_full_pipeline_dag.data_preprocessing manual__2025-09-17T17:37:27.883595+00:00 [queued]>
+[2025-09-17T23:23:29.169+0545] {taskinstance.py:2867} INFO - Starting attempt 1 of 2
+[2025-09-17T23:23:29.205+0545] {taskinstance.py:2890} INFO - Executing <Task(PythonOperator): data_preprocessing> on 2025-09-17 17:37:27.883595+00:00
+[2025-09-17T23:23:29.219+0545] {standard_task_runner.py:72} INFO - Started process 6395 to run task
+[2025-09-17T23:23:29.228+0545] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'telco_ml_full_pipeline_dag', 'data_preprocessing', 'manual__2025-09-17T17:37:27.883595+00:00', '--job-id', '369', '--raw', '--subdir', 'DAGS_FOLDER/telco.py', '--cfg-path', '/tmp/tmpmqr5kjem']
+[2025-09-17T23:23:29.229+0545] {standard_task_runner.py:105} INFO - Job 369: Subtask data_preprocessing
+[2025-09-17T23:23:29.305+0545] {task_command.py:467} INFO - Running <TaskInstance: telco_ml_full_pipeline_dag.data_preprocessing manual__2025-09-17T17:37:27.883595+00:00 [running]> on host kali-MacBookPro12-1
+[2025-09-17T23:23:29.408+0545] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_EMAIL='dipesh_24152362@sunway.edu.np' AIRFLOW_CTX_DAG_OWNER='dipesh' AIRFLOW_CTX_DAG_ID='telco_ml_full_pipeline_dag' AIRFLOW_CTX_TASK_ID='data_preprocessing' AIRFLOW_CTX_EXECUTION_DATE='2025-09-17T17:37:27.883595+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-09-17T17:37:27.883595+00:00'
+[2025-09-17T23:23:29.409+0545] {logging_mixin.py:190} INFO - Task instance is in running state
+[2025-09-17T23:23:29.409+0545] {logging_mixin.py:190} INFO -  Previous state of the Task instance: queued
+[2025-09-17T23:23:29.409+0545] {logging_mixin.py:190} INFO - Current task name:data_preprocessing state:running start_date:2025-09-17 17:38:29.160096+00:00
+[2025-09-17T23:23:29.410+0545] {logging_mixin.py:190} INFO - Dag name:telco_ml_full_pipeline_dag and current dag run status:running
+[2025-09-17T23:23:29.410+0545] {taskinstance.py:732} INFO - ::endgroup::
+[2025-09-17T23:23:29.410+0545] {telco.py:220} INFO - Starting preprocessing on Telco dataset
+[2025-09-17T23:23:29.411+0545] {telco.py:227} INFO - Clearing Redis cache
+[2025-09-17T23:23:29.534+0545] {telco.py:237} INFO - Cached raw data in Redis with key telco_data:FactCustomer
+[2025-09-17T23:23:29.539+0545] {telco.py:314} ERROR - Preprocessing failed: Input y contains NaN.
+[2025-09-17T23:23:29.543+0545] {taskinstance.py:3313} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/kali/airflow/dags/telco.py", line 254, in preprocessing
+    X_train, X_test, y_train, y_test = train_test_split(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/sklearn/utils/_param_validation.py", line 214, in wrapper
+    return func(*args, **kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/sklearn/model_selection/_split.py", line 2670, in train_test_split
+    train, test = next(cv.split(X=arrays[0], y=stratify))
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/sklearn/model_selection/_split.py", line 2229, in split
+    y = check_array(y, input_name="y", ensure_2d=False, dtype=None)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/sklearn/utils/validation.py", line 957, in check_array
+    _assert_all_finite(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/sklearn/utils/validation.py", line 122, in _assert_all_finite
+    _assert_all_finite_element_wise(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/sklearn/utils/validation.py", line 171, in _assert_all_finite_element_wise
+    raise ValueError(msg_err)
+ValueError: Input y contains NaN.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 768, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 734, in _execute_callable
+    return ExecutionCallableRunner(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/baseoperator.py", line 424, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/operators/python.py", line 238, in execute
+    return_value = self.execute_callable()
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/operators/python.py", line 256, in execute_callable
+    return runner.run(*self.op_args, **self.op_kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+  File "/home/kali/airflow/dags/telco.py", line 315, in preprocessing
+    raise AirflowException(f"Preprocessing error: {str(e)}")
+airflow.exceptions.AirflowException: Preprocessing error: Input y contains NaN.
+[2025-09-17T23:23:29.552+0545] {logging_mixin.py:190} INFO - Task instance in failure state
+[2025-09-17T23:23:29.552+0545] {logging_mixin.py:190} INFO - Task start:2025-09-17 17:38:29.160096+00:00 end:2025-09-17 17:38:29.552297+00:00 duration:0.392201
+[2025-09-17T23:23:29.553+0545] {logging_mixin.py:190} INFO - Task:<Task(PythonOperator): data_preprocessing> dag:<DAG: telco_ml_full_pipeline_dag> dagrun:<DagRun telco_ml_full_pipeline_dag @ 2025-09-17 17:37:27.883595+00:00: manual__2025-09-17T17:37:27.883595+00:00, state:running, queued_at: 2025-09-17 17:37:27.907631+00:00. externally triggered: True>
+[2025-09-17T23:23:29.553+0545] {logging_mixin.py:190} INFO - Failure caused by Preprocessing error: Input y contains NaN.
+[2025-09-17T23:23:29.553+0545] {taskinstance.py:1226} INFO - Marking task as UP_FOR_RETRY. dag_id=telco_ml_full_pipeline_dag, task_id=data_preprocessing, run_id=manual__2025-09-17T17:37:27.883595+00:00, execution_date=20250917T173727, start_date=20250917T173829, end_date=20250917T173829
+[2025-09-17T23:23:29.568+0545] {logging_mixin.py:190} WARNING - /home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/email.py:155 RemovedInAirflow3Warning: Fetching SMTP credentials from configuration variables will be deprecated in a future release. Please set credentials using a connection instead.
+[2025-09-17T23:23:29.569+0545] {configuration.py:1074} WARNING - section/key [smtp/smtp_user] not found in config
+[2025-09-17T23:23:29.569+0545] {email.py:272} INFO - Email alerting: attempt 1
+[2025-09-17T23:23:29.572+0545] {configuration.py:1074} WARNING - section/key [smtp/smtp_user] not found in config
+[2025-09-17T23:23:29.572+0545] {email.py:272} INFO - Email alerting: attempt 1
+[2025-09-17T23:23:29.573+0545] {taskinstance.py:1235} ERROR - Failed to send email to: ['dipesh_24152362@sunway.edu.np']
+Traceback (most recent call last):
+  File "/home/kali/airflow/dags/telco.py", line 254, in preprocessing
+    X_train, X_test, y_train, y_test = train_test_split(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/sklearn/utils/_param_validation.py", line 214, in wrapper
+    return func(*args, **kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/sklearn/model_selection/_split.py", line 2670, in train_test_split
+    train, test = next(cv.split(X=arrays[0], y=stratify))
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/sklearn/model_selection/_split.py", line 2229, in split
+    y = check_array(y, input_name="y", ensure_2d=False, dtype=None)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/sklearn/utils/validation.py", line 957, in check_array
+    _assert_all_finite(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/sklearn/utils/validation.py", line 122, in _assert_all_finite
+    _assert_all_finite_element_wise(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/sklearn/utils/validation.py", line 171, in _assert_all_finite_element_wise
+    raise ValueError(msg_err)
+ValueError: Input y contains NaN.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 274, in _run_raw_task
+    TaskInstance._execute_task_with_callbacks(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 3161, in _execute_task_with_callbacks
+    result = self._execute_task(context, task_orig)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 3185, in _execute_task
+    return _execute_task(self, context, task_orig)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 768, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 734, in _execute_callable
+    return ExecutionCallableRunner(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/baseoperator.py", line 424, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/operators/python.py", line 238, in execute
+    return_value = self.execute_callable()
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/operators/python.py", line 256, in execute_callable
+    return runner.run(*self.op_args, **self.op_kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+  File "/home/kali/airflow/dags/telco.py", line 315, in preprocessing
+    raise AirflowException(f"Preprocessing error: {str(e)}")
+airflow.exceptions.AirflowException: Preprocessing error: Input y contains NaN.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 1443, in _email_alert
+    send_email(task.email, subject, html_content)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/email.py", line 80, in send_email
+    return backend(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/email.py", line 155, in send_email_smtp
+    send_mime_email(e_from=mail_from, e_to=recipients, mime_msg=msg, conn_id=conn_id, dryrun=dryrun)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/email.py", line 274, in send_mime_email
+    smtp_conn = _get_smtp_connection(smtp_host, smtp_port, smtp_timeout, smtp_ssl)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/email.py", line 318, in _get_smtp_connection
+    return smtplib.SMTP(host=host, port=port, timeout=timeout)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/smtplib.py", line 339, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/smtplib.py", line 310, in _get_socket
+    return socket.create_connection((host, port), timeout,
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/socket.py", line 820, in create_connection
+    raise err
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/socket.py", line 808, in create_connection
+    sock.connect(sa)
+ConnectionRefusedError: [Errno 111] Connection refused
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 1233, in _handle_failure
+    task_instance.email_alert(error, failure_context["task"])
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 3611, in email_alert
+    _email_alert(task_instance=self, exception=exception, task=task)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 1445, in _email_alert
+    send_email(task.email, subject, html_content_err)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/email.py", line 80, in send_email
+    return backend(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/email.py", line 155, in send_email_smtp
+    send_mime_email(e_from=mail_from, e_to=recipients, mime_msg=msg, conn_id=conn_id, dryrun=dryrun)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/email.py", line 274, in send_mime_email
+    smtp_conn = _get_smtp_connection(smtp_host, smtp_port, smtp_timeout, smtp_ssl)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/email.py", line 318, in _get_smtp_connection
+    return smtplib.SMTP(host=host, port=port, timeout=timeout)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/smtplib.py", line 255, in __init__
+    (code, msg) = self.connect(host, port)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/smtplib.py", line 339, in connect
+    self.sock = self._get_socket(host, port, self.timeout)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/smtplib.py", line 310, in _get_socket
+    return socket.create_connection((host, port), timeout,
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/socket.py", line 820, in create_connection
+    raise err
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/socket.py", line 808, in create_connection
+    sock.connect(sa)
+ConnectionRefusedError: [Errno 111] Connection refused
+[2025-09-17T23:23:29.610+0545] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2025-09-17T23:23:29.611+0545] {standard_task_runner.py:124} ERROR - Failed to execute job 369 for task data_preprocessing (Preprocessing error: Input y contains NaN.; 6395)
+Traceback (most recent call last):
+  File "/home/kali/airflow/dags/telco.py", line 254, in preprocessing
+    X_train, X_test, y_train, y_test = train_test_split(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/sklearn/utils/_param_validation.py", line 214, in wrapper
+    return func(*args, **kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/sklearn/model_selection/_split.py", line 2670, in train_test_split
+    train, test = next(cv.split(X=arrays[0], y=stratify))
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/sklearn/model_selection/_split.py", line 2229, in split
+    y = check_array(y, input_name="y", ensure_2d=False, dtype=None)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/sklearn/utils/validation.py", line 957, in check_array
+    _assert_all_finite(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/sklearn/utils/validation.py", line 122, in _assert_all_finite
+    _assert_all_finite_element_wise(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/sklearn/utils/validation.py", line 171, in _assert_all_finite_element_wise
+    raise ValueError(msg_err)
+ValueError: Input y contains NaN.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/task/task_runner/standard_task_runner.py", line 117, in _start_by_fork
+    ret = args.func(args, dag=self.dag)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/cli/cli_config.py", line 49, in command
+    return func(*args, **kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/cli.py", line 116, in wrapper
+    return f(*args, **kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/cli/commands/task_command.py", line 483, in task_run
+    task_return_code = _run_task_by_selected_method(args, _dag, ti)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/cli/commands/task_command.py", line 256, in _run_task_by_selected_method
+    return _run_raw_task(args, ti)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/cli/commands/task_command.py", line 341, in _run_raw_task
+    return ti._run_raw_task(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/session.py", line 97, in wrapper
+    return func(*args, session=session, **kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 3006, in _run_raw_task
+    return _run_raw_task(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 274, in _run_raw_task
+    TaskInstance._execute_task_with_callbacks(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 3161, in _execute_task_with_callbacks
+    result = self._execute_task(context, task_orig)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 3185, in _execute_task
+    return _execute_task(self, context, task_orig)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 768, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 734, in _execute_callable
+    return ExecutionCallableRunner(
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/models/baseoperator.py", line 424, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/operators/python.py", line 238, in execute
+    return_value = self.execute_callable()
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/operators/python.py", line 256, in execute_callable
+    return runner.run(*self.op_args, **self.op_kwargs)
+  File "/home/kali/miniconda3/envs/churnenv/lib/python3.8/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+  File "/home/kali/airflow/dags/telco.py", line 315, in preprocessing
+    raise AirflowException(f"Preprocessing error: {str(e)}")
+airflow.exceptions.AirflowException: Preprocessing error: Input y contains NaN.
+[2025-09-17T23:23:29.640+0545] {local_task_job_runner.py:266} INFO - Task exited with return code 1
+[2025-09-17T23:23:29.670+0545] {taskinstance.py:3901} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-09-17T23:23:29.671+0545] {local_task_job_runner.py:245} INFO - ::endgroup::

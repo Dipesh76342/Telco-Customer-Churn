@@ -1,0 +1,26 @@
+[2025-09-25T12:09:40.054+0545] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-09-25T12:09:40.068+0545] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: telco_ml_full_pipeline_dag.create_star_schema scheduled__2025-09-24T00:00:00+00:00 [queued]>
+[2025-09-25T12:09:40.075+0545] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: telco_ml_full_pipeline_dag.create_star_schema scheduled__2025-09-24T00:00:00+00:00 [queued]>
+[2025-09-25T12:09:40.075+0545] {taskinstance.py:2867} INFO - Starting attempt 1 of 2
+[2025-09-25T12:09:40.111+0545] {taskinstance.py:2890} INFO - Executing <Task(PythonOperator): create_star_schema> on 2025-09-24 00:00:00+00:00
+[2025-09-25T12:09:40.122+0545] {standard_task_runner.py:72} INFO - Started process 11355 to run task
+[2025-09-25T12:09:40.126+0545] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'telco_ml_full_pipeline_dag', 'create_star_schema', 'scheduled__2025-09-24T00:00:00+00:00', '--job-id', '739', '--raw', '--subdir', 'DAGS_FOLDER/telco.py', '--cfg-path', '/tmp/tmpojrqk525']
+[2025-09-25T12:09:40.127+0545] {standard_task_runner.py:105} INFO - Job 739: Subtask create_star_schema
+[2025-09-25T12:09:40.182+0545] {task_command.py:467} INFO - Running <TaskInstance: telco_ml_full_pipeline_dag.create_star_schema scheduled__2025-09-24T00:00:00+00:00 [running]> on host kali-MacBookPro12-1
+[2025-09-25T12:09:40.283+0545] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_EMAIL='dipesh_24152362@sunway.edu.np' AIRFLOW_CTX_DAG_OWNER='dipesh' AIRFLOW_CTX_DAG_ID='telco_ml_full_pipeline_dag' AIRFLOW_CTX_TASK_ID='create_star_schema' AIRFLOW_CTX_EXECUTION_DATE='2025-09-24T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-09-24T00:00:00+00:00'
+[2025-09-25T12:09:40.284+0545] {logging_mixin.py:190} INFO - Task instance is in running state
+[2025-09-25T12:09:40.284+0545] {logging_mixin.py:190} INFO -  Previous state of the Task instance: queued
+[2025-09-25T12:09:40.285+0545] {logging_mixin.py:190} INFO - Current task name:create_star_schema state:running start_date:2025-09-25 06:24:40.068852+00:00
+[2025-09-25T12:09:40.285+0545] {logging_mixin.py:190} INFO - Dag name:telco_ml_full_pipeline_dag and current dag run status:running
+[2025-09-25T12:09:40.285+0545] {taskinstance.py:732} INFO - ::endgroup::
+[2025-09-25T12:09:40.323+0545] {logging_mixin.py:190} INFO - New Star Schema with normalized dimensions created successfully.
+[2025-09-25T12:09:40.323+0545] {python.py:240} INFO - Done. Returned value was: None
+[2025-09-25T12:09:40.328+0545] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2025-09-25T12:09:40.329+0545] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=telco_ml_full_pipeline_dag, task_id=create_star_schema, run_id=scheduled__2025-09-24T00:00:00+00:00, execution_date=20250924T000000, start_date=20250925T062440, end_date=20250925T062440
+[2025-09-25T12:09:40.386+0545] {logging_mixin.py:190} INFO - Task instance in success state
+[2025-09-25T12:09:40.386+0545] {logging_mixin.py:190} INFO -  Previous state of the Task instance: running
+[2025-09-25T12:09:40.387+0545] {logging_mixin.py:190} INFO - Dag name:telco_ml_full_pipeline_dag queued_at:2025-09-25 05:26:50.725100+00:00
+[2025-09-25T12:09:40.387+0545] {logging_mixin.py:190} INFO - Task hostname:kali-MacBookPro12-1 operator:PythonOperator
+[2025-09-25T12:09:40.418+0545] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2025-09-25T12:09:40.444+0545] {taskinstance.py:3901} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-09-25T12:09:40.470+0545] {local_task_job_runner.py:245} INFO - ::endgroup::
